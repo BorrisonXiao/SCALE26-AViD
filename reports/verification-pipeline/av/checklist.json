@@ -1230,15 +1230,15 @@
     {
       "id": 62,
       "title": "Compare speaker confidence and relation scoring separately",
-      "status": "in_progress",
+      "status": "done",
       "items": [
         {
           "text": "Compared the hard speaker check, nearest voice, and two AMI-trained confidence models on the same ICSI windows.",
           "done": true
         },
         {
-          "text": "Compare frozen and learned option-relation scores on the same verified speaker spans. Goal is to measure relation learning when the requested speech is available.",
-          "done": false
+          "text": "Compared frozen and learned option-relation scores on the same checked speaker spans from 12 ICSI recordings.",
+          "done": true
         }
       ],
       "note": "The revised confidence fit matches the hard speaker check on all 59 ICSI decisions. Only 5 of 12 requested speakers have labeled audio."
@@ -1282,18 +1282,42 @@
     {
       "id": 66,
       "title": "Compare relation scorers on checked speaker spans",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Give frozen Qwen and the learned option scorer the same checked transcript spans. Goal is to find out whether relation learning helps once the relevant words and speaker are available.",
-        "Compare Whisper with the manual transcript on the same spans. Goal is to separate transcription errors from relation-scoring errors."
-      ]
+        {
+          "text": "Compared Whisper and manual text on the same times and reference speakers. Ran the saved option-attention models and frozen Qwen.",
+          "done": true
+        }
+      ],
+      "note": "Whole-claim scoring gives 42/48 with either transcript. On manual text, adding frozen Qwen gives 36/48 and adding the originally reported option-attention fit gives 39/48. Both combined checks filter out the highest-scoring false option."
     },
     {
       "id": 67,
       "title": "Keep visual context while marking the target",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared plain whole frames with manually marked and automatic outlines using the same question and time points.",
+          "done": true
+        }
+      ],
+      "note": "Whole frames give 10/12. Marked outlines give 9/12. Automatic outlines match the plain frames at 7/8 on pairs that have two automatic boxes."
+    },
+    {
+      "id": 68,
+      "title": "Compare speech scores at matched false-support rates",
       "status": "planned",
       "items": [
-        "Compare full frames with the exact same frames and question plus target outlines. Goal is to test whether localization helps without discarding position and surrounding objects."
+        "Use separate calibration and test recordings. Compare the whole-claim score, the product, and a small classifier that combines the scores. Goal is to see whether the extra relation evidence recovers valid claims at the same false-support rate.",
+        "Include same-utterance controls with changed options, qualifiers and conditions. Goal is to measure which meaning each scorer can distinguish."
+      ]
+    },
+    {
+      "id": 69,
+      "title": "Compare two frames with a short sequence",
+      "status": "planned",
+      "items": [
+        "Use the same identity claims and add only intervening frames. Goal is to test whether visual continuity helps when two objects look alike."
       ]
     },
     {
@@ -1307,7 +1331,7 @@
       ]
     }
   ],
-  "intro": "The current work compares speech enrollment and video identity on fixed evidence. Earlier compiler and inference milestones remain available below.",
+  "intro": "The current work compares transcript inputs and visual outlines on fixed evidence. Earlier compiler and inference milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1392,5 +1416,6 @@
   "evidence_recovery_run": "exp/probabilistic_verification/evidence_recovery_20261128",
   "temporal_binding_run": "exp/probabilistic_verification/temporal_binding_20261128",
   "automatic_binding_run": "exp/probabilistic_verification/automatic_binding_20261128",
-  "identity_binding_run": "exp/probabilistic_verification/identity_binding_20261128"
+  "identity_binding_run": "exp/probabilistic_verification/identity_binding_20261128",
+  "fixed_evidence_run": "exp/probabilistic_verification/fixed_evidence_20261128"
 }

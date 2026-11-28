@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Held the reference speaker and times fixed for 12 speech spans. Whole-claim scoring gives 42 of 48 correct with both Whisper and manual text. On manual text, the learned relation check ranks 20 of 24 valid claims above all false controls when combined with the whole-claim score, compared with 12 for the whole-claim score alone.",
+          "href": "#fixed-speaker-examples",
+          "label": "Speech with two transcripts on the same spans"
+        },
+        {
+          "text": "Held the frames and identity question fixed and added outlines around the objects. Plain frames give 10 of 12 correct and marked outlines give 9. Automatic outlines tie plain frames at 7 of 8 on pairs with two automatic boxes.",
+          "href": "#outlined-frame-examples",
+          "label": "Whole frames with and without outlines"
+        },
+        {
           "text": "Compared two enrollment intervals on 12 new ICSI recordings. Extending enrollment from 115 to 295 seconds gives 11 of 12 labeled voices, up from 9. The hard and probabilistic speaker checks each support 15 of 24 valid queries, up from 13, with zero false acceptances.",
           "href": "#extended-enrollment-examples",
           "label": "Speaker enrollment on new recordings"
