@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Added 12 ICSI calibration recordings and froze thresholds before scoring 12 separate recordings. At the same one false support, whole-claim scoring accepts 19 valid claims and the Qwen product accepts 16.",
+          "href": "#new-speech-threshold-examples",
+          "label": "Fixed thresholds on new speech recordings"
+        },
+        {
+          "text": "Compared point matching across endpoints with point tracks through raw video. Dense tracks rank the matching region first in all six clips and leave six of twelve identity decisions unclear.",
+          "href": "#explicit-track-examples",
+          "label": "Explicit visual tracks"
+        },
+        {
           "text": "Compared score combination at the same false support and with thresholds fitted on separate recordings. The Qwen product ranks more valid claims above all false controls on both ICSI evaluation sets. Its calibration threshold admits 9 of 30 false controls on the earlier set.",
           "href": "#speech-calibration-examples",
           "label": "Speech score calibration and matched false support"

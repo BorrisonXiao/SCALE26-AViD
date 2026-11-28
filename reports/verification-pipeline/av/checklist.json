@@ -1334,17 +1334,41 @@
     {
       "id": 70,
       "title": "Test a fixed speech threshold on more recordings",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Gather more ICSI calibration recordings with hard option and qualifier controls, then freeze the threshold before scoring a separate test set. Goal is to see whether the Qwen product retains its ranking advantage at a low false-support rate in new recordings."
-      ]
+        {
+          "text": "Added 12 calibration recordings and froze the thresholds before scoring 12 separate test recordings.",
+          "done": true
+        }
+      ],
+      "note": "At the 10% calibration target both methods accept 1/24 false controls on the new test. Whole-claim scoring accepts 19/24 valid and the Qwen product accepts 16/24."
     },
     {
       "id": 71,
       "title": "Track the visual candidates between endpoint frames",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared two-frame point matching and denser point tracks with the same supplied endpoint boxes. Also scored the Qwen endpoint reference.",
+          "done": true
+        }
+      ],
+      "note": "Dense tracks rank the correct candidate first in 6/6 clips and give 6/12 correct three-way decisions. Qwen gets 11/12 three-way decisions."
+    },
+    {
+      "id": 72,
+      "title": "Evaluate speech checks by the meaning that changes",
       "status": "planned",
       "items": [
-        "Compare linking regions across frames with the two-frame verifier on clips with crossings and occlusion. Goal is to test whether explicit object tracks help verify identity when extra images alone do not."
+        "Keep whole-claim scoring as the reference. Report errors by changed option, relation and qualifier on a frozen test split. Goal is to identify where the extra relation check helps and where it rejects valid reports."
+      ]
+    },
+    {
+      "id": 73,
+      "title": "Evaluate track association with automatic candidates",
+      "status": "planned",
+      "items": [
+        "Include cases with missing and extra candidate boxes. Goal is to measure detection coverage, identity association and abstention when the matching region is not guaranteed."
       ]
     },
     {
@@ -1358,7 +1382,7 @@
       ]
     }
   ],
-  "intro": "The current work compares speech scores at the same false-support rate and checks whether more video frames help. Earlier milestones are listed below.",
+  "intro": "The current work tests speech thresholds on new recordings and follows points between visual candidates. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1445,5 +1469,6 @@
   "automatic_binding_run": "exp/probabilistic_verification/automatic_binding_20261128",
   "identity_binding_run": "exp/probabilistic_verification/identity_binding_20261128",
   "fixed_evidence_run": "exp/probabilistic_verification/fixed_evidence_20261128",
-  "calibration_and_frames_run": "exp/probabilistic_verification/calibration_and_frames_20261128"
+  "calibration_and_frames_run": "exp/probabilistic_verification/calibration_and_frames_20261128",
+  "calibration_and_tracking_run": "exp/probabilistic_verification/calibration_and_tracking_20261128"
 }
