@@ -1132,18 +1132,58 @@
     {
       "id": 50,
       "title": "Compare speaker enrollment with the same candidate windows",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Compare speaker names derived from short and longer labeled examples on saved turns. Goal is to see whether better enrollment can make complete windows available to the requested speaker."
-      ]
+        {
+          "text": "Kept the diarizer and candidate windows fixed while comparing speaker assignment by labeled times with short and longer voice examples.",
+          "done": true
+        }
+      ],
+      "note": "Longer labeled speech gives eligible windows for 15 of 24 target speakers. Short labeled speech gives 5 and the earlier overlap method gives 4."
     },
     {
       "id": 58,
       "title": "Recover complete speech excerpts within the same evidence budget",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared claim-based ranking and joining short gaps on the same 24 recordings with three windows per query.",
+          "done": true
+        },
+        {
+          "text": "Compared exact support across all windows with using only the strongest window. Inspected transcription errors and wrong-speaker controls.",
+          "done": true
+        }
+      ],
+      "note": "Claim ranking supports 11 of 48 valid queries using the strongest window, compared with 2 before. Combining overlapping windows gives 13. The new Whisper condition accepts zero wrong-speaker controls."
+    },
+    {
+      "id": 59,
+      "title": "Compare frames where the same objects become clearer",
+      "status": "done",
+      "items": [
+        {
+          "text": "Scored the same objects in up to three frames per clip and compared single-frame selection with per-object selection.",
+          "done": true
+        }
+      ],
+      "note": "The center frame and averaged views give 6/8 correct. Selecting one frame or one view per object gives 8/8."
+    },
+    {
+      "id": 60,
+      "title": "Test the frozen speech settings on new recordings",
       "status": "planned",
       "items": [
-        "Compare claim-based retrieval and a window that can span a short speaker-turn boundary. Goal is to recover the whole reported statement with at most three windows.",
-        "Hold out recording groups and keep the frozen scorer and wrong-speaker controls fixed. Goal is to measure gains in valid report coverage without granting support to the wrong person."
+        "Freeze speaker assignment and claim ranking, and compare with the earlier method on separate recording groups. Goal is to measure whether complete reports and valid claims are recovered on new audio.",
+        "Score identical candidate windows with and without speaker and relation checks, including an overlap-aware comparison. Goal is to isolate the effect of binding and repeated evidence."
+      ]
+    },
+    {
+      "id": 61,
+      "title": "Test clip-level and same-time visual claims",
+      "status": "planned",
+      "items": [
+        "Compare the best single frame with matched views of each object on additional clips. Include a control whose objects appear at different times. Goal is to measure when combining frames helps and when the claim requires simultaneous evidence."
       ]
     },
     {
@@ -1157,7 +1197,7 @@
       ]
     }
   ],
-  "intro": "The frozen speech scorers lose support when the evidence windows and speaker names are selected from audio. Speaker assignment and span recovery are the next priorities. The eight-scene video comparison has the same decisions when using neighboring frames.",
+  "intro": "Longer labeled speaker examples and claim-based ranking recover more evidence within the same budget. The next comparison will test these settings on new recordings. Nearby frames recover two missed claims on four selected AViD clips.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1238,5 +1278,6 @@
   "speech_relation_training_run": "exp/probabilistic_verification/speech_relation_training_20261127",
   "speech_relation_classifier_run": "exp/probabilistic_verification/speech_relation_classifier_20261127",
   "speech_option_alignment_run": "exp/probabilistic_verification/speech_option_alignment_20261127",
-  "evidence_selection_run": "exp/probabilistic_verification/evidence_selection_20261128"
+  "evidence_selection_run": "exp/probabilistic_verification/evidence_selection_20261128",
+  "evidence_recovery_run": "exp/probabilistic_verification/evidence_recovery_20261128"
 }

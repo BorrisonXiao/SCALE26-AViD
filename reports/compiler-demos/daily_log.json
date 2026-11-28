@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Compared longer speaker examples, claim ranking and joining nearby turns on the same 120 AMI queries. A named window is available for 15 of 24 target speakers. Claim ranking gets 11 of 48 valid queries using the strongest window, compared with 2 before.",
+          "href": "#speech-retrieval-examples",
+          "label": "Speaker assignment and claim retrieval"
+        },
+        {
+          "text": "Compared three times in four AViD clips with changing visibility. Picking the highest-scoring frame or a view per object both recover the runners and the robots, improving from 6 to 8 correct decisions.",
+          "href": "#visibility-comparison",
+          "label": "Frames with changing visibility"
+        },
+        {
           "text": "Compared speech evidence on 120 AMI queries. Annotated excerpts support 39 of 48 valid queries, diarized windows named using labels in the query interval support 14, and earlier-name Whisper windows support 2.",
           "href": "#speech-window-comparison",
           "label": "Speech windows and speaker assignment"
