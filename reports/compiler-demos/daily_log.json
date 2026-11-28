@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Reviewed speech decisions by edit. The product blocks the changed option and accepts a changed relation. It accepts eight valid paraphrases and the whole-claim score accepts eleven.",
+          "href": "#speech-edits-examples",
+          "label": "Speech error types"
+        },
+        {
+          "text": "Tested optical-flow tracking with Qwen region proposals. The dense tracker ranks the right box first on all four clips with both endpoints covered. It makes two clear matches and stays unclear on seven no-match controls.",
+          "href": "#automatic-track-examples",
+          "label": "Tracking with automatic boxes"
+        },
+        {
           "text": "Added 12 ICSI calibration recordings and froze thresholds before scoring 12 separate recordings. At the same one false support, whole-claim scoring accepts 19 valid claims and the Qwen product accepts 16.",
           "href": "#new-speech-threshold-examples",
           "label": "Fixed thresholds on new speech recordings"

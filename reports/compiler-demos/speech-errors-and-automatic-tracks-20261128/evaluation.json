@@ -1,0 +1,2676 @@
+{
+  "speech": {
+    "results": {
+      "0": {
+        "thresholds": {
+          "whole": 0.995744287967682,
+          "qwen_product": 0.9953721427835276
+        },
+        "by_edit": {
+          "reference": {
+            "total": 12,
+            "supported": {
+              "whole": 3,
+              "qwen_product": 4
+            },
+            "rank_reference": {},
+            "rank_both_wordings": {}
+          },
+          "paraphrase": {
+            "total": 12,
+            "supported": {
+              "whole": 8,
+              "qwen_product": 4
+            },
+            "rank_reference": {},
+            "rank_both_wordings": {}
+          },
+          "changed_option": {
+            "total": 12,
+            "supported": {
+              "whole": 0,
+              "qwen_product": 0
+            },
+            "rank_reference": {
+              "whole": 12,
+              "qwen_product": 12
+            },
+            "rank_both_wordings": {
+              "whole": 11,
+              "qwen_product": 12
+            }
+          },
+          "changed_relation": {
+            "total": 8,
+            "supported": {
+              "whole": 0,
+              "qwen_product": 0
+            },
+            "rank_reference": {
+              "whole": 8,
+              "qwen_product": 8
+            },
+            "rank_both_wordings": {
+              "whole": 8,
+              "qwen_product": 8
+            }
+          },
+          "changed_qualifier": {
+            "total": 4,
+            "supported": {
+              "whole": 0,
+              "qwen_product": 0
+            },
+            "rank_reference": {
+              "whole": 3,
+              "qwen_product": 4
+            },
+            "rank_both_wordings": {
+              "whole": 3,
+              "qwen_product": 3
+            }
+          }
+        },
+        "changes": [
+          {
+            "id": "Bmr025:569:reference",
+            "variant": "reference",
+            "expected": true,
+            "query": "The speaker contrasts placing participant information under description with placing participant information under participants.",
+            "text": "And then uh also in a couple of places instead of filling the participants under \"participants\" they were filled in under \"description\".",
+            "scores": {
+              "whole": 0.9956989288330078,
+              "qwen_product": 0.9956917136339459
+            },
+            "relation_score": 0.9999927536338014,
+            "decisions": {
+              "whole": false,
+              "qwen_product": true
+            }
+          },
+          {
+            "id": "Bmr026:62:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker describes the initial SmartKom data as short sessions of about five or seven minutes.",
+            "text": "transcribe uh some of the initial data we got from the SmartKom data collection, which is these short like five or seven minute sessions.",
+            "scores": {
+              "whole": 0.9975487589836121,
+              "qwen_product": 0.535960802513263
+            },
+            "relation_score": 0.5372777998935567,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bmr008:628:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker asks whether people would leave an optional field blank rather than lie.",
+            "text": "But if you put \"Optional\", won't they just leave it blank rather than lie?",
+            "scores": {
+              "whole": 0.9976523518562317,
+              "qwen_product": 0.8306761149580068
+            },
+            "relation_score": 0.8326308392021038,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bro019:731:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker asks whether spectral subtraction usually comes after mel scaling or takes place on the FFT bins.",
+            "text": "Is it - is spectral subtraction typically done on the - after the mel, uh, scaling or is it done on the F_F_T bins?",
+            "scores": {
+              "whole": 0.9981694221496582,
+              "qwen_product": 0.49906202629342106
+            },
+            "relation_score": 0.4999772736161771,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bro025:719:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker asks whether the network will be trained after spectral subtraction or after Wiener filtering.",
+            "text": "will you train the net on - after you've done the spectral subtraction or the Wiener filtering?",
+            "scores": {
+              "whole": 0.9979684948921204,
+              "qwen_product": 0.21813870210652236
+            },
+            "relation_score": 0.21858275408794642,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          }
+        ]
+      },
+      "10": {
+        "thresholds": {
+          "whole": 0.9920217394828797,
+          "qwen_product": 0.6120668059093992
+        },
+        "by_edit": {
+          "reference": {
+            "total": 12,
+            "supported": {
+              "whole": 8,
+              "qwen_product": 8
+            },
+            "rank_reference": {},
+            "rank_both_wordings": {}
+          },
+          "paraphrase": {
+            "total": 12,
+            "supported": {
+              "whole": 11,
+              "qwen_product": 8
+            },
+            "rank_reference": {},
+            "rank_both_wordings": {}
+          },
+          "changed_option": {
+            "total": 12,
+            "supported": {
+              "whole": 1,
+              "qwen_product": 0
+            },
+            "rank_reference": {
+              "whole": 12,
+              "qwen_product": 12
+            },
+            "rank_both_wordings": {
+              "whole": 11,
+              "qwen_product": 12
+            }
+          },
+          "changed_relation": {
+            "total": 8,
+            "supported": {
+              "whole": 0,
+              "qwen_product": 1
+            },
+            "rank_reference": {
+              "whole": 8,
+              "qwen_product": 8
+            },
+            "rank_both_wordings": {
+              "whole": 8,
+              "qwen_product": 8
+            }
+          },
+          "changed_qualifier": {
+            "total": 4,
+            "supported": {
+              "whole": 0,
+              "qwen_product": 0
+            },
+            "rank_reference": {
+              "whole": 3,
+              "qwen_product": 4
+            },
+            "rank_both_wordings": {
+              "whole": 3,
+              "qwen_product": 3
+            }
+          }
+        },
+        "changes": [
+          {
+            "id": "Bmr015:227:changed_option",
+            "variant": "changed_option",
+            "expected": false,
+            "query": "The speaker presents telling them always to say zero and telling them always to say one as alternatives.",
+            "text": "Although we could switch it back and tell them always to say \"zero\" or always to say \"O_\".",
+            "scores": {
+              "whole": 0.9944504499435425,
+              "qwen_product": 0.001301427537405601
+            },
+            "relation_score": 0.0013086901790627038,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bmr015:227:changed_relation",
+            "variant": "changed_relation",
+            "expected": false,
+            "query": "The speaker presents telling them always to say zero together with telling them always to say O, as a combination.",
+            "text": "Although we could switch it back and tell them always to say \"zero\" or always to say \"O_\".",
+            "scores": {
+              "whole": 0.9418588876724243,
+              "qwen_product": 0.7100762026175287
+            },
+            "relation_score": 0.7539093296367461,
+            "decisions": {
+              "whole": false,
+              "qwen_product": true
+            }
+          },
+          {
+            "id": "Bmr029:858:reference",
+            "variant": "reference",
+            "expected": true,
+            "query": "The speaker presents the listener talking to the person and the speaker talking to the person as alternatives.",
+            "text": "So will you talk to him about that, or do you want me to talk to him?",
+            "scores": {
+              "whole": 0.9910756349563599,
+              "qwen_product": 0.9910746281021587
+            },
+            "relation_score": 0.9999989840793522,
+            "decisions": {
+              "whole": false,
+              "qwen_product": true
+            }
+          },
+          {
+            "id": "Bmr026:62:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker describes the initial SmartKom data as short sessions of about five or seven minutes.",
+            "text": "transcribe uh some of the initial data we got from the SmartKom data collection, which is these short like five or seven minute sessions.",
+            "scores": {
+              "whole": 0.9975487589836121,
+              "qwen_product": 0.535960802513263
+            },
+            "relation_score": 0.5372777998935567,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bro019:731:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker asks whether spectral subtraction usually comes after mel scaling or takes place on the FFT bins.",
+            "text": "Is it - is spectral subtraction typically done on the - after the mel, uh, scaling or is it done on the F_F_T bins?",
+            "scores": {
+              "whole": 0.9981694221496582,
+              "qwen_product": 0.49906202629342106
+            },
+            "relation_score": 0.4999772736161771,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bro025:719:reference",
+            "variant": "reference",
+            "expected": true,
+            "query": "The speaker presents training the network after spectral subtraction and training the network after Wiener filtering as alternatives.",
+            "text": "will you train the net on - after you've done the spectral subtraction or the Wiener filtering?",
+            "scores": {
+              "whole": 0.9929934144020081,
+              "qwen_product": 0.2170512353111844
+            },
+            "relation_score": 0.21858275408794642,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          },
+          {
+            "id": "Bro025:719:paraphrase",
+            "variant": "paraphrase",
+            "expected": true,
+            "query": "The speaker asks whether the network will be trained after spectral subtraction or after Wiener filtering.",
+            "text": "will you train the net on - after you've done the spectral subtraction or the Wiener filtering?",
+            "scores": {
+              "whole": 0.9979684948921204,
+              "qwen_product": 0.21813870210652236
+            },
+            "relation_score": 0.21858275408794642,
+            "decisions": {
+              "whole": true,
+              "qwen_product": false
+            }
+          }
+        ]
+      }
+    },
+    "source_sha256": "bc275c4cd2cee71727b4d94a289e127b2b7adaf4dc8980fb4b3ed4971954c05e",
+    "total_queries": 48,
+    "recordings": 12
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "KiR_zt-HoU_8ECrE_0000:visible",
+        "video": "KiR_zt-HoU_8ECrE_0000",
+        "name": "Parked SUVs",
+        "kind": "visible",
+        "category": "SUV",
+        "start_description": "the nearer white SUV",
+        "marked_start": [
+          143,
+          171,
+          533,
+          360
+        ],
+        "marked_match": [
+          0,
+          189,
+          306,
+          360
+        ],
+        "cached_seed": {
+          "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [223, 475, 832, 997]}\n]\n```",
+          "issues": [],
+          "box": [
+            143,
+            171,
+            532,
+            359
+          ]
+        },
+        "times": [
+          4,
+          6
+        ],
+        "frames": [
+          {
+            "time": 4,
+            "path": "exp/phase2/media_cache_1fps/frames/KiR_zt-HoU_8ECrE_0000/frame_004.jpg",
+            "sha256": "913c9de8b08f0b79b0d5f2972382b4d5a2e0863b18d42eb9b2a843ac683c0145"
+          },
+          {
+            "time": 6,
+            "path": "exp/phase2/media_cache_1fps/frames/KiR_zt-HoU_8ECrE_0000/frame_006.jpg",
+            "sha256": "c455f231c67427d23256263d628de987b69f50f860990d5e57f736038008ff0f"
+          }
+        ],
+        "audit": "The camera passes the nearer SUV. Its rear stays on the left while the SUV behind it comes into view on the right.",
+        "proposal": {
+          "id": "KiR_zt-HoU_8ECrE_0000:visible",
+          "seed": {
+            "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [223, 475, 832, 997]}\n]\n```",
+            "issues": [],
+            "box": [
+              143,
+              171,
+              532,
+              359
+            ],
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              205,
+              199,
+              475,
+              352
+            ],
+            [
+              0,
+              186,
+              315,
+              359
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [320, 553, 742, 979], \"label\": \"SUV\"},\n\t{\"bbox_2d\": [0, 517, 492, 997], \"label\": \"SUV\"}\n]\n```",
+          "prompt": "Locate every visible SUV in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            121,
+            125,
+            129,
+            133,
+            137,
+            141,
+            145,
+            149,
+            153,
+            157,
+            161,
+            165,
+            169,
+            173,
+            177,
+            181
+          ],
+          "raw_fps": 30.00024414854636,
+          "sampled_endpoint_indices": [
+            4,
+            6
+          ],
+          "nominal_times": [
+            4.033300509184788,
+            4.166632757422302,
+            4.299965005659815,
+            4.433297253897329,
+            4.566629502134843,
+            4.699961750372356,
+            4.83329399860987,
+            4.966626246847384,
+            5.0999584950848975,
+            5.233290743322411,
+            5.366622991559924,
+            5.499955239797439,
+            5.633287488034952,
+            5.766619736272466,
+            5.899951984509979,
+            6.033284232747493
+          ],
+          "endpoint_pixel_delta": [
+            0.6883463541666667,
+            0.6502517361111111
+          ],
+          "video_sha256": "a430998a62401bc23b5d450f9a6b18388bd9364e94232dc60241fd980b5cd346"
+        },
+        "seed_iou": 0.9921584588251255,
+        "candidate_ious": [
+          0.19765166340508805,
+          0.9492527508622105
+        ],
+        "matching_boxes": [
+          1
+        ],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0
+                ],
+                "unclear": 95,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  6,
+                  12
+                ],
+                "unclear": 78,
+                "seeded": 96,
+                "ranked": 1,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0
+                ],
+                "unclear": 95,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  6,
+                  12
+                ],
+                "unclear": 78,
+                "seeded": 96,
+                "ranked": 1,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            }
+          },
+          "removed_match": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  1
+                ],
+                "unclear": 95,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  7
+                ],
+                "unclear": 89,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  1
+                ],
+                "unclear": 95,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  7
+                ],
+                "unclear": 89,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "fL10OCi32kIP52bQ_0000:visible",
+        "video": "fL10OCi32kIP52bQ_0000",
+        "name": "Racing robots",
+        "kind": "visible",
+        "category": "running robot on the track",
+        "start_description": "the leftmost robot on the track",
+        "marked_start": [
+          332,
+          213,
+          368,
+          284
+        ],
+        "marked_match": [
+          261,
+          195,
+          302,
+          272
+        ],
+        "cached_seed": {
+          "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [506, 562, 542, 731], \"confidence\": 0.98}\n]\n```",
+          "issues": [],
+          "box": [
+            340,
+            212,
+            364,
+            276
+          ]
+        },
+        "times": [
+          12,
+          14
+        ],
+        "frames": [
+          {
+            "time": 12,
+            "path": "exp/phase2/media_cache_1fps/frames/fL10OCi32kIP52bQ_0000/frame_012.jpg",
+            "sha256": "9db6a967dba78dd3e481460d542167d0982a20c4f3c7609da43e877d1a4dd9b3"
+          },
+          {
+            "time": 14,
+            "path": "exp/phase2/media_cache_1fps/frames/fL10OCi32kIP52bQ_0000/frame_014.jpg",
+            "sha256": "06dfb6f8a6f29858c75e6a82e79e67d0fa2ebb14ecfd573345590024dc00f42f"
+          }
+        ],
+        "audit": "The robots stay in separate lanes through the intervening frame. The leftmost robot and its neighbor keep their lane order.",
+        "proposal": {
+          "id": "fL10OCi32kIP52bQ_0000:visible",
+          "seed": {
+            "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [506, 562, 542, 731], \"confidence\": 0.98}\n]\n```",
+            "issues": [],
+            "box": [
+              340,
+              212,
+              364,
+              276
+            ],
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              394,
+              188,
+              429,
+              262
+            ],
+            [
+              476,
+              197,
+              506,
+              256
+            ],
+            [
+              548,
+              205,
+              575,
+              262
+            ],
+            [
+              267,
+              195,
+              297,
+              256
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [587, 497, 638, 694], \"label\": \"running robot on the track\"},\n\t{\"bbox_2d\": [708, 520, 753, 677], \"label\": \"running robot on the track\"},\n\t{\"bbox_2d\": [815, 542, 856, 694], \"label\": \"running robot on the track\"},\n\t{\"bbox_2d\": [398, 517, 442, 677], \"label\": \"running robot on the track\"}\n]\n```",
+          "prompt": "Locate every visible running robot on the track in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            368,
+            372,
+            376,
+            380,
+            384,
+            388,
+            392,
+            396,
+            400,
+            404,
+            408,
+            412,
+            416,
+            420,
+            424,
+            428,
+            429
+          ],
+          "raw_fps": 29.97002997002997,
+          "sampled_endpoint_indices": [
+            12,
+            14
+          ],
+          "nominal_times": [
+            12.278933333333333,
+            12.4124,
+            12.545866666666667,
+            12.679333333333334,
+            12.812800000000001,
+            12.946266666666666,
+            13.079733333333333,
+            13.2132,
+            13.346666666666668,
+            13.480133333333333,
+            13.6136,
+            13.747066666666667,
+            13.880533333333334,
+            14.014000000000001,
+            14.147466666666666,
+            14.280933333333333,
+            14.314300000000001
+          ],
+          "endpoint_pixel_delta": [
+            1.593781494079113,
+            1.505755542957924
+          ],
+          "video_sha256": "686ecb710a1beb0af6fc5e2cf552d45576b0b10502b1a62ff69dd1cfb00ef9ef"
+        },
+        "seed_iou": 0.586046511627907,
+        "candidate_ious": [
+          0.0,
+          0.0,
+          0.0,
+          0.5796642382008236
+        ],
+        "matching_boxes": [
+          3
+        ],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 23,
+                "seeded": 23,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  0,
+                  0,
+                  18
+                ],
+                "unclear": 5,
+                "seeded": 23,
+                "ranked": 3,
+                "selected": 3,
+                "correct_choice": true,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 33,
+                "seeded": 33,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  0,
+                  0,
+                  20
+                ],
+                "unclear": 13,
+                "seeded": 33,
+                "ranked": 3,
+                "selected": 3,
+                "correct_choice": true,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            }
+          },
+          "removed_match": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 23,
+                "seeded": 23,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 23,
+                "seeded": 23,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 33,
+                "seeded": 33,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 33,
+                "seeded": 33,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "3uIxkwM1NMZmVEgd_0000:visible",
+        "video": "3uIxkwM1NMZmVEgd_0000",
+        "name": "Boxing robots",
+        "kind": "visible",
+        "category": "humanoid boxing robot",
+        "start_description": "the robot on the left",
+        "marked_start": [
+          13,
+          80,
+          96,
+          274
+        ],
+        "marked_match": [
+          30,
+          95,
+          85,
+          215
+        ],
+        "cached_seed": {
+          "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [84, 238, 406, 744]}\n]\n```",
+          "issues": [],
+          "box": [
+            18,
+            90,
+            86,
+            281
+          ]
+        },
+        "times": [
+          0,
+          2
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "path": "exp/phase2/media_cache_1fps/frames/3uIxkwM1NMZmVEgd_0000/frame_000.jpg",
+            "sha256": "73fe4803249ddc09b0be5b61db06bb5cb8881e2881a6ef6bc28ff84ab9ebb738"
+          },
+          {
+            "time": 2,
+            "path": "exp/phase2/media_cache_1fps/frames/3uIxkwM1NMZmVEgd_0000/frame_002.jpg",
+            "sha256": "2ee06ae0e90b1e80f9a68bd494e4b3e349802e027f0df4493d64d261055464cb"
+          }
+        ],
+        "audit": "The two white robots remain on opposite sides of the person in black. The right robot wears orange gloves and is partly cut off at 2 seconds.",
+        "proposal": {
+          "id": "3uIxkwM1NMZmVEgd_0000:visible",
+          "seed": {
+            "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [84, 238, 406, 744]}\n]\n```",
+            "issues": [],
+            "box": [
+              18,
+              90,
+              86,
+              281
+            ],
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              21,
+              94,
+              72,
+              217
+            ],
+            [
+              166,
+              94,
+              211,
+              227
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [100, 250, 340, 575], \"label\": \"visible humanoid boxing robot\"},\n\t{\"bbox_2d\": [783, 250, 997, 600], \"label\": \"visible humanoid boxing robot\"}\n]\n```",
+          "prompt": "Locate every visible humanoid boxing robot in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60
+          ],
+          "raw_fps": 30.0,
+          "sampled_endpoint_indices": [
+            0,
+            2
+          ],
+          "nominal_times": [
+            0.0,
+            0.13333333333333333,
+            0.26666666666666666,
+            0.4,
+            0.5333333333333333,
+            0.6666666666666666,
+            0.8,
+            0.9333333333333333,
+            1.0666666666666667,
+            1.2,
+            1.3333333333333333,
+            1.4666666666666666,
+            1.6,
+            1.7333333333333334,
+            1.8666666666666667,
+            2.0
+          ],
+          "endpoint_pixel_delta": [
+            2.6050588998702207,
+            2.357142857142857
+          ],
+          "video_sha256": "3e0e5e7abc0bd94b2b430c2d10bfae4346bf69500826cfee5bb0dc6d122e7f49"
+        },
+        "seed_iou": 0.754735191217276,
+        "candidate_ious": [
+          0.6434316353887399,
+          0.0
+        ],
+        "matching_boxes": [
+          0
+        ],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0
+                ],
+                "unclear": 95,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  5,
+                  0
+                ],
+                "unclear": 91,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0
+                ],
+                "unclear": 95,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  4,
+                  0
+                ],
+                "unclear": 92,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            }
+          },
+          "removed_match": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 96,
+                "seeded": 96,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0
+                ],
+                "unclear": 96,
+                "seeded": 96,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 96,
+                "seeded": 96,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0
+                ],
+                "unclear": 96,
+                "seeded": 96,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "PxRXEWfLiL3w_E7y_0000:visible",
+        "video": "PxRXEWfLiL3w_E7y_0000",
+        "name": "Cars on a street",
+        "kind": "visible",
+        "category": "passenger car on the road",
+        "start_description": "the dark car ahead in the lane",
+        "marked_start": [
+          239,
+          132,
+          366,
+          204
+        ],
+        "marked_match": [
+          372,
+          102,
+          448,
+          155
+        ],
+        "cached_seed": {
+          "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [354, 352, 540, 525]}\n]\n```",
+          "issues": [],
+          "box": [
+            238,
+            133,
+            363,
+            198
+          ]
+        },
+        "times": [
+          2,
+          4
+        ],
+        "frames": [
+          {
+            "time": 2,
+            "path": "exp/phase2/media_cache_1fps/frames/PxRXEWfLiL3w_E7y_0000/frame_002.jpg",
+            "sha256": "9be050645075924ecc19eafb0dd733b7f3c9ec51eda11da1565ad6699da9af31"
+          },
+          {
+            "time": 4,
+            "path": "exp/phase2/media_cache_1fps/frames/PxRXEWfLiL3w_E7y_0000/frame_004.jpg",
+            "sha256": "48c4c8c213ef8f33fcda030712d61584e55be9e686f7f9790023a0d5a5293155"
+          }
+        ],
+        "audit": "The dark car leads the red car past the same roadside markers. The two detections at 4 seconds are of separate vehicles.",
+        "proposal": {
+          "id": "PxRXEWfLiL3w_E7y_0000:visible",
+          "seed": {
+            "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [354, 352, 540, 525]}\n]\n```",
+            "issues": [],
+            "box": [
+              238,
+              133,
+              363,
+              198
+            ],
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              294,
+              130,
+              394,
+              189
+            ],
+            [
+              378,
+              108,
+              444,
+              152
+            ],
+            [
+              581,
+              73,
+              622,
+              94
+            ],
+            [
+              628,
+              70,
+              653,
+              89
+            ],
+            [
+              459,
+              76,
+              500,
+              94
+            ],
+            [
+              521,
+              68,
+              563,
+              89
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [438, 344, 587, 500], \"label\": \"visible passenger car\"},\n\t{\"bbox_2d\": [562, 286, 661, 402], \"label\": \"visible passenger car\"},\n\t{\"bbox_2d\": [865, 194, 925, 250], \"label\": \"visible passenger car\"},\n\t{\"bbox_2d\": [935, 186, 972, 236], \"label\": \"visible passenger car\"},\n\t{\"bbox_2d\": [683, 200, 744, 250], \"label\": \"visible passenger car\"},\n\t{\"bbox_2d\": [775, 179, 838, 236], \"label\": \"visible passenger car\"}\n]\n```",
+          "prompt": "Locate every visible passenger car on the road in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120
+          ],
+          "raw_fps": 29.97002997002997,
+          "sampled_endpoint_indices": [
+            2,
+            4
+          ],
+          "nominal_times": [
+            2.0020000000000002,
+            2.135466666666667,
+            2.2689333333333335,
+            2.4024,
+            2.5358666666666667,
+            2.6693333333333333,
+            2.8028,
+            2.9362666666666666,
+            3.069733333333333,
+            3.2032000000000003,
+            3.336666666666667,
+            3.4701333333333335,
+            3.6036,
+            3.7370666666666668,
+            3.8705333333333334,
+            4.0040000000000004
+          ],
+          "endpoint_pixel_delta": [
+            1.5710703262786596,
+            1.588356638951877
+          ],
+          "video_sha256": "1f789297a648a75d48d165c6cb67ce059c543e97e656294c1009f6d33f64ac0b"
+        },
+        "seed_iou": 0.8752307525247041,
+        "candidate_ious": [
+          0.05864789933887823,
+          0.7209533267130089,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "matching_boxes": [
+          1
+        ],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 41,
+                "seeded": 42,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  27,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 15,
+                "seeded": 42,
+                "ranked": 1,
+                "selected": 1,
+                "correct_choice": true,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 43,
+                "seeded": 44,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  28,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 16,
+                "seeded": 44,
+                "ranked": 1,
+                "selected": 1,
+                "correct_choice": true,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            }
+          },
+          "removed_match": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 41,
+                "seeded": 42,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 41,
+                "seeded": 42,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 43,
+                "seeded": 44,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  1,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 43,
+                "seeded": 44,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "L_sAUZQ1InceQ1vi_0000:visible",
+        "video": "L_sAUZQ1InceQ1vi_0000",
+        "name": "Port vehicles",
+        "kind": "visible",
+        "category": "small industrial vehicle on the open paved dock",
+        "start_description": "the small pale vehicle on the left",
+        "marked_start": [
+          342,
+          127,
+          430,
+          174
+        ],
+        "marked_match": [
+          549,
+          125,
+          613,
+          163
+        ],
+        "cached_seed": {
+          "raw": "[]",
+          "issues": [],
+          "box": null
+        },
+        "times": [
+          0,
+          3
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "path": "exp/phase2/media_cache_1fps/frames/L_sAUZQ1InceQ1vi_0000/frame_000.jpg",
+            "sha256": "b25843bf740e6dbc9a338685b3fbd94c339df01ec5bc4fb1afc5339e420d633d"
+          },
+          {
+            "time": 3,
+            "path": "exp/phase2/media_cache_1fps/frames/L_sAUZQ1InceQ1vi_0000/frame_003.jpg",
+            "sha256": "df50ccfabffdddf5369a3469b053dff1f637af58b18449ac3e3fd8e5e3f10635"
+          }
+        ],
+        "audit": "The cab near the reddish foreground structure moves across to the right. The other vehicle moves left of it. The intermediate frames preserve the nearer cab and its path.",
+        "proposal": {
+          "id": "L_sAUZQ1InceQ1vi_0000:visible",
+          "seed": {
+            "raw": "[]",
+            "issues": [],
+            "box": null,
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              482,
+              108,
+              541,
+              148
+            ],
+            [
+              551,
+              125,
+              608,
+              160
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n    {\"bbox_2d\": [718, 290, 805, 398], \"label\": \"small industrial vehicle on the open paved dock\"},\n    {\"bbox_2d\": [820, 336, 905, 430], \"label\": \"small industrial vehicle on the open paved dock\"}\n]\n```",
+          "prompt": "Locate every visible small industrial vehicle on the open paved dock in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            93
+          ],
+          "raw_fps": 30.01613597493745,
+          "sampled_endpoint_indices": [
+            0,
+            3
+          ],
+          "nominal_times": [
+            0.0,
+            0.13326165644171778,
+            0.26652331288343556,
+            0.39978496932515334,
+            0.5330466257668711,
+            0.666308282208589,
+            0.7995699386503067,
+            0.9328315950920245,
+            1.0660932515337422,
+            1.1993549079754602,
+            1.332616564417178,
+            1.4658782208588956,
+            1.5991398773006134,
+            1.7324015337423313,
+            1.865663190184049,
+            1.9989248466257667,
+            2.1321865030674845,
+            2.2654481595092024,
+            2.3987098159509204,
+            2.531971472392638,
+            2.665233128834356,
+            2.7984947852760733,
+            2.9317564417177913,
+            3.065018098159509,
+            3.0983335122699387
+          ],
+          "endpoint_pixel_delta": [
+            0.6064606472615856,
+            0.5557816290054896
+          ],
+          "video_sha256": "730c18c63010677c0209934ac1a98fac82028d906d8352dbf0ff890daf5348ab"
+        },
+        "seed_iou": 0.0,
+        "candidate_ious": [
+          0.0,
+          0.8203125
+        ],
+        "matching_boxes": [
+          1
+        ],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0
+                ],
+                "unclear": 0,
+                "seeded": 0,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  0
+                ],
+                "unclear": 0,
+                "seeded": 0,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0
+                ],
+                "unclear": 49,
+                "seeded": 49,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  42
+                ],
+                "unclear": 7,
+                "seeded": 49,
+                "ranked": 1,
+                "selected": 1,
+                "correct_choice": true,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "Uh6KJdHdkxNMPsTZ_0000:visible",
+        "video": "Uh6KJdHdkxNMPsTZ_0000",
+        "name": "Boats in floodwater",
+        "kind": "visible",
+        "category": "small boat floating in the floodwater",
+        "start_description": "the red boat in the foreground on the right",
+        "marked_start": [
+          358,
+          155,
+          671,
+          236
+        ],
+        "marked_match": [
+          421,
+          206,
+          671,
+          284
+        ],
+        "cached_seed": {
+          "raw": "[]",
+          "issues": [],
+          "box": null
+        },
+        "times": [
+          12,
+          13
+        ],
+        "frames": [
+          {
+            "time": 12,
+            "path": "exp/phase2/media_cache_1fps/frames/Uh6KJdHdkxNMPsTZ_0000/frame_012.jpg",
+            "sha256": "1d4d6d8a241609e5e9f78f3cd0b204e0168d9e9a60f18c006252f3af4dca2d17"
+          },
+          {
+            "time": 13,
+            "path": "exp/phase2/media_cache_1fps/frames/Uh6KJdHdkxNMPsTZ_0000/frame_013.jpg",
+            "sha256": "1d8033530443698c8b2b96da4c67c66f506cdc2415d3d32029364987bd7535df"
+          }
+        ],
+        "audit": "Both boats are visible at 12 and 13 seconds. The right boat stays beside the blue object and the left boat stays near the other boats.",
+        "proposal": {
+          "id": "Uh6KJdHdkxNMPsTZ_0000:visible",
+          "seed": {
+            "raw": "[]",
+            "issues": [],
+            "box": null,
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              417,
+              209,
+              672,
+              297
+            ],
+            [
+              0,
+              65,
+              187,
+              165
+            ],
+            [
+              187,
+              44,
+              364,
+              94
+            ],
+            [
+              227,
+              113,
+              411,
+              141
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [621, 552, 1000, 786], \"label\": \"visible small boat floating in the floodwater\"},\n\t{\"bbox_2d\": [0, 173, 278, 436], \"label\": \"visible small boat floating in the floodwater\"},\n\t{\"bbox_2d\": [278, 117, 542, 250], \"label\": \"visible small boat floating in the floodwater\"},\n\t{\"bbox_2d\": [338, 300, 612, 373], \"label\": \"visible small boat floating in the floodwater\"}\n]\n```",
+          "prompt": "Locate every visible small boat floating in the floodwater in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            361,
+            365,
+            369,
+            373,
+            377,
+            381,
+            385,
+            389,
+            391
+          ],
+          "raw_fps": 29.96991052513083,
+          "sampled_endpoint_indices": [
+            12,
+            13
+          ],
+          "nominal_times": [
+            12.045414673403469,
+            12.178881872000737,
+            12.312349070598007,
+            12.445816269195275,
+            12.579283467792543,
+            12.71275066638981,
+            12.84621786498708,
+            12.979685063584348,
+            13.046418662882981
+          ],
+          "endpoint_pixel_delta": [
+            0.4778242315444696,
+            0.4488536155202822
+          ],
+          "video_sha256": "0e0db43711e4bb28f0cf0e26c4ed4d8fad7d40a706f758a5f9423bbb86887bbf"
+        },
+        "seed_iou": 0.0,
+        "candidate_ious": [
+          0.8085381630012937,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "matching_boxes": [
+          0
+        ],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 0,
+                "seeded": 0,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 0,
+                "seeded": 0,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": false
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  6,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 34,
+                "seeded": 40,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": true,
+                "missing_match": false
+              },
+              "point_tracks": {
+                "votes": [
+                  23,
+                  0,
+                  0,
+                  0
+                ],
+                "unclear": 17,
+                "seeded": 40,
+                "ranked": 0,
+                "selected": 0,
+                "correct_choice": true,
+                "correct_rank": true,
+                "missing_match": false
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "KiR_zt-HoU_8ECrE_0000:exit",
+        "video": "KiR_zt-HoU_8ECrE_0000",
+        "name": "Parked SUVs",
+        "kind": "exit",
+        "category": "SUV",
+        "start_description": "the nearer white SUV",
+        "marked_start": [
+          143,
+          171,
+          533,
+          360
+        ],
+        "marked_match": null,
+        "cached_seed": {
+          "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [223, 475, 832, 997]}\n]\n```",
+          "issues": [],
+          "box": [
+            143,
+            171,
+            532,
+            359
+          ]
+        },
+        "times": [
+          4,
+          8
+        ],
+        "frames": [
+          {
+            "time": 4,
+            "path": "exp/phase2/media_cache_1fps/frames/KiR_zt-HoU_8ECrE_0000/frame_004.jpg",
+            "sha256": "913c9de8b08f0b79b0d5f2972382b4d5a2e0863b18d42eb9b2a843ac683c0145"
+          },
+          {
+            "time": 8,
+            "path": "exp/phase2/media_cache_1fps/frames/KiR_zt-HoU_8ECrE_0000/frame_008.jpg",
+            "sha256": "f47d0b6a3c82a5a57065be73cfc7c8388ee3158cae64ffde1358745ed6e23fb7"
+          }
+        ],
+        "audit": "The nearer white SUV has passed the camera and is outside the final image.",
+        "proposal": {
+          "id": "KiR_zt-HoU_8ECrE_0000:exit",
+          "seed": {
+            "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [223, 475, 832, 997]}\n]\n```",
+            "issues": [],
+            "box": [
+              143,
+              171,
+              532,
+              359
+            ],
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              0,
+              112,
+              340,
+              356
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [0, 310, 532, 989], \"label\": \"SUV\"}\n]\n```",
+          "prompt": "Locate every visible SUV in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            121,
+            125,
+            129,
+            133,
+            137,
+            141,
+            145,
+            149,
+            153,
+            157,
+            161,
+            165,
+            169,
+            173,
+            177,
+            181,
+            185,
+            189,
+            193,
+            197,
+            201,
+            205,
+            209,
+            213,
+            217,
+            221,
+            225,
+            229,
+            233,
+            237,
+            241,
+            242
+          ],
+          "raw_fps": 30.00024414854636,
+          "sampled_endpoint_indices": [
+            4,
+            8
+          ],
+          "nominal_times": [
+            4.033300509184788,
+            4.166632757422302,
+            4.299965005659815,
+            4.433297253897329,
+            4.566629502134843,
+            4.699961750372356,
+            4.83329399860987,
+            4.966626246847384,
+            5.0999584950848975,
+            5.233290743322411,
+            5.366622991559924,
+            5.499955239797439,
+            5.633287488034952,
+            5.766619736272466,
+            5.899951984509979,
+            6.033284232747493,
+            6.166616480985007,
+            6.29994872922252,
+            6.433280977460034,
+            6.566613225697548,
+            6.6999454739350615,
+            6.833277722172575,
+            6.966609970410088,
+            7.099942218647603,
+            7.233274466885116,
+            7.3666067151226295,
+            7.499938963360143,
+            7.633271211597657,
+            7.766603459835171,
+            7.899935708072684,
+            8.033267956310198,
+            8.066601018369576
+          ],
+          "endpoint_pixel_delta": [
+            0.6883463541666667,
+            0.7022526041666667
+          ],
+          "video_sha256": "a430998a62401bc23b5d450f9a6b18388bd9364e94232dc60241fd980b5cd346"
+        },
+        "seed_iou": 0.9921584588251255,
+        "candidate_ious": [
+          0.0
+        ],
+        "matching_boxes": [],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 96,
+                "seeded": 96,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  5
+                ],
+                "unclear": 91,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 96,
+                "seeded": 96,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  5
+                ],
+                "unclear": 91,
+                "seeded": 96,
+                "ranked": 0,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "3uIxkwM1NMZmVEgd_0000:exit",
+        "video": "3uIxkwM1NMZmVEgd_0000",
+        "name": "Boxing robots",
+        "kind": "exit",
+        "category": "humanoid boxing robot",
+        "start_description": "the boxing robot with orange gloves",
+        "marked_start": [
+          127,
+          79,
+          180,
+          212
+        ],
+        "marked_match": null,
+        "cached_seed": null,
+        "times": [
+          0,
+          4
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "path": "exp/phase2/media_cache_1fps/frames/3uIxkwM1NMZmVEgd_0000/frame_000.jpg",
+            "sha256": "73fe4803249ddc09b0be5b61db06bb5cb8881e2881a6ef6bc28ff84ab9ebb738"
+          },
+          {
+            "time": 4,
+            "path": "exp/phase2/media_cache_1fps/frames/3uIxkwM1NMZmVEgd_0000/frame_004.jpg",
+            "sha256": "0a8c4ac7672ea86c0ecbfc9cd652f6814d1c3a35babd98265f9ddcfaa16cd118"
+          }
+        ],
+        "audit": "The orange-gloved robot exits the right side of the image. The other robot remains visible.",
+        "proposal": {
+          "id": "3uIxkwM1NMZmVEgd_0000:exit",
+          "seed": {
+            "box": [
+              122,
+              90,
+              178,
+              212
+            ],
+            "issues": [],
+            "raw": "```json\n[\n    {\"label\": \"A\", \"bbox_2d\": [575, 238, 838, 562]}\n]\n```",
+            "source": "new"
+          },
+          "final_boxes": [
+            [
+              49,
+              99,
+              74,
+              204
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [230, 262, 350, 540], \"label\": \"visible humanoid boxing robot\"}\n]\n```",
+          "prompt": "Locate every visible humanoid boxing robot in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            121
+          ],
+          "raw_fps": 30.0,
+          "sampled_endpoint_indices": [
+            0,
+            4
+          ],
+          "nominal_times": [
+            0.0,
+            0.13333333333333333,
+            0.26666666666666666,
+            0.4,
+            0.5333333333333333,
+            0.6666666666666666,
+            0.8,
+            0.9333333333333333,
+            1.0666666666666667,
+            1.2,
+            1.3333333333333333,
+            1.4666666666666666,
+            1.6,
+            1.7333333333333334,
+            1.8666666666666667,
+            2.0,
+            2.1333333333333333,
+            2.2666666666666666,
+            2.4,
+            2.533333333333333,
+            2.6666666666666665,
+            2.8,
+            2.933333333333333,
+            3.066666666666667,
+            3.2,
+            3.3333333333333335,
+            3.466666666666667,
+            3.6,
+            3.7333333333333334,
+            3.8666666666666667,
+            4.0,
+            4.033333333333333
+          ],
+          "endpoint_pixel_delta": [
+            2.6050588998702207,
+            2.310871518418688
+          ],
+          "video_sha256": "3e0e5e7abc0bd94b2b430c2d10bfae4346bf69500826cfee5bb0dc6d122e7f49"
+        },
+        "seed_iou": 0.8123775949862906,
+        "candidate_ious": [
+          0.0
+        ],
+        "matching_boxes": [],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 79,
+                "seeded": 79,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0
+                ],
+                "unclear": 79,
+                "seeded": 79,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 81,
+                "seeded": 81,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0
+                ],
+                "unclear": 81,
+                "seeded": 81,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      },
+      {
+        "id": "L_sAUZQ1InceQ1vi_0000:exit",
+        "video": "L_sAUZQ1InceQ1vi_0000",
+        "name": "Port vehicles",
+        "kind": "exit",
+        "category": "small industrial vehicle on the open paved dock",
+        "start_description": "the small pale vehicle on the left",
+        "marked_start": [
+          342,
+          127,
+          430,
+          174
+        ],
+        "marked_match": null,
+        "cached_seed": {
+          "raw": "[]",
+          "issues": [],
+          "box": null
+        },
+        "times": [
+          0,
+          7
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "path": "exp/phase2/media_cache_1fps/frames/L_sAUZQ1InceQ1vi_0000/frame_000.jpg",
+            "sha256": "b25843bf740e6dbc9a338685b3fbd94c339df01ec5bc4fb1afc5339e420d633d"
+          },
+          {
+            "time": 7,
+            "path": "exp/phase2/media_cache_1fps/frames/L_sAUZQ1InceQ1vi_0000/frame_007.jpg",
+            "sha256": "9a9dd044a27f8fbef96c5b14c3662aa844e92588220e0a1db1cd6a7d527420b1"
+          }
+        ],
+        "audit": "The initially nearer vehicle moves out at the right edge by the last frame.",
+        "proposal": {
+          "id": "L_sAUZQ1InceQ1vi_0000:exit",
+          "seed": {
+            "raw": "[]",
+            "issues": [],
+            "box": null,
+            "source": "cached"
+          },
+          "final_boxes": [
+            [
+              489,
+              98,
+              554,
+              138
+            ]
+          ],
+          "issues": [],
+          "raw": "```json\n[\n\t{\"bbox_2d\": [728, 262, 825, 370], \"label\": \"visible small industrial vehicle on the open paved dock\"}\n]\n```",
+          "prompt": "Locate every visible small industrial vehicle on the open paved dock in the image. Use one box per distinct object, up to eight. Return a JSON array of objects with only \"bbox_2d\": [left, top, right, bottom], normalized to the range 0 to 1000. Return [] if none are visible. Output only JSON."
+        },
+        "source": {
+          "raw_indices": [
+            0,
+            4,
+            8,
+            12,
+            16,
+            20,
+            24,
+            28,
+            32,
+            36,
+            40,
+            44,
+            48,
+            52,
+            56,
+            60,
+            64,
+            68,
+            72,
+            76,
+            80,
+            84,
+            88,
+            92,
+            96,
+            100,
+            104,
+            108,
+            112,
+            116,
+            120,
+            124,
+            128,
+            132,
+            136,
+            140,
+            144,
+            148,
+            152,
+            156,
+            160,
+            164,
+            168,
+            172,
+            176,
+            180,
+            184,
+            188,
+            192,
+            196,
+            200,
+            204,
+            208,
+            212,
+            216,
+            217
+          ],
+          "raw_fps": 30.01613597493745,
+          "sampled_endpoint_indices": [
+            0,
+            7
+          ],
+          "nominal_times": [
+            0.0,
+            0.13326165644171778,
+            0.26652331288343556,
+            0.39978496932515334,
+            0.5330466257668711,
+            0.666308282208589,
+            0.7995699386503067,
+            0.9328315950920245,
+            1.0660932515337422,
+            1.1993549079754602,
+            1.332616564417178,
+            1.4658782208588956,
+            1.5991398773006134,
+            1.7324015337423313,
+            1.865663190184049,
+            1.9989248466257667,
+            2.1321865030674845,
+            2.2654481595092024,
+            2.3987098159509204,
+            2.531971472392638,
+            2.665233128834356,
+            2.7984947852760733,
+            2.9317564417177913,
+            3.065018098159509,
+            3.1982797546012267,
+            3.3315414110429447,
+            3.4648030674846626,
+            3.59806472392638,
+            3.731326380368098,
+            3.864588036809816,
+            3.9978496932515335,
+            4.131111349693251,
+            4.264373006134969,
+            4.397634662576687,
+            4.530896319018405,
+            4.664157975460123,
+            4.797419631901841,
+            4.930681288343558,
+            5.063942944785276,
+            5.197204601226994,
+            5.330466257668712,
+            5.46372791411043,
+            5.596989570552147,
+            5.730251226993865,
+            5.8635128834355825,
+            5.9967745398773005,
+            6.130036196319018,
+            6.263297852760736,
+            6.396559509202453,
+            6.529821165644171,
+            6.663082822085889,
+            6.796344478527607,
+            6.929606134969325,
+            7.062867791411042,
+            7.19612944785276,
+            7.22944486196319
+          ],
+          "endpoint_pixel_delta": [
+            0.6064606472615856,
+            0.5701678794842334
+          ],
+          "video_sha256": "730c18c63010677c0209934ac1a98fac82028d906d8352dbf0ff890daf5348ab"
+        },
+        "seed_iou": 0.0,
+        "candidate_ious": [
+          0.0
+        ],
+        "matching_boxes": [],
+        "results": {
+          "natural": {
+            "automatic": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 0,
+                "seeded": 0,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0
+                ],
+                "unclear": 0,
+                "seeded": 0,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            },
+            "marked_seed": {
+              "two_frame_points": {
+                "votes": [
+                  0
+                ],
+                "unclear": 49,
+                "seeded": 49,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              },
+              "point_tracks": {
+                "votes": [
+                  0
+                ],
+                "unclear": 49,
+                "seeded": 49,
+                "ranked": null,
+                "selected": null,
+                "correct_choice": false,
+                "correct_rank": false,
+                "missing_match": true
+              }
+            }
+          }
+        }
+      }
+    ],
+    "summary": {
+      "visible": {
+        "automatic": {
+          "two_frame_points": {
+            "total": 6,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 6,
+            "correct_rank": 1,
+            "wrong_rank": 2,
+            "missing_match": 0,
+            "seeded": 4
+          },
+          "point_tracks": {
+            "total": 6,
+            "correct": 2,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 4,
+            "wrong_rank": 0,
+            "missing_match": 0,
+            "seeded": 4
+          }
+        },
+        "marked_seed": {
+          "two_frame_points": {
+            "total": 6,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 6,
+            "correct_rank": 2,
+            "wrong_rank": 2,
+            "missing_match": 0,
+            "seeded": 6
+          },
+          "point_tracks": {
+            "total": 6,
+            "correct": 4,
+            "wrong": 0,
+            "unknown": 2,
+            "correct_rank": 6,
+            "wrong_rank": 0,
+            "missing_match": 0,
+            "seeded": 6
+          }
+        }
+      },
+      "covered": {
+        "automatic": {
+          "two_frame_points": {
+            "total": 4,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 1,
+            "wrong_rank": 2,
+            "missing_match": 0,
+            "seeded": 4
+          },
+          "point_tracks": {
+            "total": 4,
+            "correct": 2,
+            "wrong": 0,
+            "unknown": 2,
+            "correct_rank": 4,
+            "wrong_rank": 0,
+            "missing_match": 0,
+            "seeded": 4
+          }
+        },
+        "marked_seed": {
+          "two_frame_points": {
+            "total": 4,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 1,
+            "wrong_rank": 2,
+            "missing_match": 0,
+            "seeded": 4
+          },
+          "point_tracks": {
+            "total": 4,
+            "correct": 2,
+            "wrong": 0,
+            "unknown": 2,
+            "correct_rank": 4,
+            "wrong_rank": 0,
+            "missing_match": 0,
+            "seeded": 4
+          }
+        }
+      },
+      "exit": {
+        "automatic": {
+          "two_frame_points": {
+            "total": 3,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 3,
+            "correct_rank": 0,
+            "wrong_rank": 0,
+            "missing_match": 3,
+            "seeded": 2
+          },
+          "point_tracks": {
+            "total": 3,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 3,
+            "correct_rank": 0,
+            "wrong_rank": 1,
+            "missing_match": 3,
+            "seeded": 2
+          }
+        },
+        "marked_seed": {
+          "two_frame_points": {
+            "total": 3,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 3,
+            "correct_rank": 0,
+            "wrong_rank": 0,
+            "missing_match": 3,
+            "seeded": 3
+          },
+          "point_tracks": {
+            "total": 3,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 3,
+            "correct_rank": 0,
+            "wrong_rank": 1,
+            "missing_match": 3,
+            "seeded": 3
+          }
+        }
+      },
+      "removed_match": {
+        "automatic": {
+          "two_frame_points": {
+            "total": 4,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 0,
+            "wrong_rank": 2,
+            "missing_match": 4,
+            "seeded": 4
+          },
+          "point_tracks": {
+            "total": 4,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 0,
+            "wrong_rank": 2,
+            "missing_match": 4,
+            "seeded": 4
+          }
+        },
+        "marked_seed": {
+          "two_frame_points": {
+            "total": 4,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 0,
+            "wrong_rank": 2,
+            "missing_match": 4,
+            "seeded": 4
+          },
+          "point_tracks": {
+            "total": 4,
+            "correct": 0,
+            "wrong": 0,
+            "unknown": 4,
+            "correct_rank": 0,
+            "wrong_rank": 2,
+            "missing_match": 4,
+            "seeded": 4
+          }
+        }
+      }
+    },
+    "coverage": {
+      "initial": 4,
+      "final": 6,
+      "both": 4,
+      "proposed": 20
+    },
+    "match_iou": 0.5
+  },
+  "tests": 740
+}

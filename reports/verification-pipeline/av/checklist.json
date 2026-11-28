@@ -1358,17 +1358,41 @@
     {
       "id": 72,
       "title": "Evaluate speech checks by the meaning that changes",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Keep whole-claim scoring as the reference. Report errors by changed option, relation and qualifier on a frozen test split. Goal is to identify where the extra relation check helps and where it rejects valid reports."
-      ]
+        {
+          "text": "Audited the frozen test by original wording, paraphrase, changed option, changed relation, and changed qualifier.",
+          "done": true
+        }
+      ],
+      "note": "The product rejects one option edit that whole-claim scoring accepts and accepts one relation edit. It supports 8/12 paraphrases, compared with 11/12 for whole-claim scoring."
     },
     {
       "id": 73,
       "title": "Evaluate track association with automatic candidates",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared point matching and dense tracks on the same automatic regions. Tested three exits and four controlled box removals.",
+          "done": true
+        }
+      ],
+      "note": "Dense tracks rank the matching region first in all four clips with both boxes covered. They select two matches and abstain on all seven no-match controls."
+    },
+    {
+      "id": 74,
+      "title": "Check whether the speaker presents alternatives or a combination",
       "status": "planned",
       "items": [
-        "Include cases with missing and extra candidate boxes. Goal is to measure detection coverage, identity association and abstention when the matching region is not guaranteed."
+        "Test an explicit comparison between alternatives and joint requirements on separate speech spans. Keep whole-claim scoring fixed. Goal is to reject changes from OR to AND while retaining valid paraphrases."
+      ]
+    },
+    {
+      "id": 75,
+      "title": "Recover missing initial boxes with category proposals",
+      "status": "planned",
+      "items": [
+        "Compare direct description-based localization with ranking category boxes by the object description on fresh clips. Goal is to cover more starts and retain abstention when the object is absent."
       ]
     },
     {
@@ -1382,7 +1406,7 @@
       ]
     }
   ],
-  "intro": "The current work tests speech thresholds on new recordings and follows points between visual candidates. Earlier milestones are listed below.",
+  "intro": "The current work inspects speech errors at fixed thresholds and evaluates tracking with automatically proposed boxes. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1470,5 +1494,6 @@
   "identity_binding_run": "exp/probabilistic_verification/identity_binding_20261128",
   "fixed_evidence_run": "exp/probabilistic_verification/fixed_evidence_20261128",
   "calibration_and_frames_run": "exp/probabilistic_verification/calibration_and_frames_20261128",
-  "calibration_and_tracking_run": "exp/probabilistic_verification/calibration_and_tracking_20261128"
+  "calibration_and_tracking_run": "exp/probabilistic_verification/calibration_and_tracking_20261128",
+  "speech_errors_and_automatic_tracks_run": "exp/probabilistic_verification/speech_errors_and_automatic_tracks_20261128"
 }
