@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Compared speaker confidence with the hard check on identical ICSI windows. Training with unknown voices removes one wrong attribution from the first confidence fit. The revised model matches the hard check’s decisions.",
+          "href": "#speaker-confidence-evidence",
+          "label": "Speaker confidence on fixed windows"
+        },
+        {
+          "text": "Compiled time from the claim text and compared marked crops, automatic boxes, and whole frames. Compiled timing gives 9 of 12 correct with automatic boxes and 12 of 12 with whole frames.",
+          "href": "#automatic-video-evidence",
+          "label": "Compiler-derived timing and automatic visual evidence"
+        },
+        {
           "text": "Tested frozen speech settings on new ICSI recordings. Voice enrollment and claim ranking accept 8 of 24 valid queries, up from 4. The shared-window comparison finds that speaker checks reject wrong attributions and lose valid reports.",
           "href": "#icsi-binding-examples",
           "label": "New speech recordings and binding checks"

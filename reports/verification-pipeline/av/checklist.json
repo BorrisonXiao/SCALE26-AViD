@@ -1200,18 +1200,45 @@
     {
       "id": 62,
       "title": "Compare speaker confidence and relation scoring separately",
-      "status": "planned",
+      "status": "in_progress",
       "items": [
-        "Compare a hard speaker check with confidence scores and abstention on new recordings. Goal is to keep valid reports while limiting wrong-speaker support.",
-        "Compare frozen and learned option-relation scores on the same verified speaker spans. Goal is to measure relation learning when the requested speech is available."
-      ]
+        {
+          "text": "Compared the hard speaker check, nearest voice, and two AMI-trained confidence models on the same ICSI windows.",
+          "done": true
+        },
+        {
+          "text": "Compare frozen and learned option-relation scores on the same verified speaker spans. Goal is to measure relation learning when the requested speech is available.",
+          "done": false
+        }
+      ],
+      "note": "The revised confidence fit matches the hard speaker check on all 59 ICSI decisions. Only 5 of 12 requested speakers have labeled audio."
     },
     {
       "id": 63,
       "title": "Test time scope with automatic video candidates",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compiled explicit time requirements from 36 wordings and compared marked boxes, automatic boxes, and whole-frame scores at the same frames.",
+          "done": true
+        }
+      ],
+      "note": "On the 12 original claims, the compiled rule gives 9/12 with automatic boxes, 10/12 with marked boxes, and 12/12 with whole frames."
+    },
+    {
+      "id": 64,
+      "title": "Improve coverage of labeled speech on new recordings",
       "status": "planned",
       "items": [
-        "Use automatic region proposals or a whole-frame scorer at the same sampled times. Goal is to measure whether the time comparison works with less manual evidence."
+        "Compare additional labeled audio or speaker cues against the fixed hard check. Goal is to recover reports for speakers missing from the earlier sample."
+      ]
+    },
+    {
+      "id": 65,
+      "title": "Expand the video timing and identity benchmark",
+      "status": "planned",
+      "items": [
+        "Use new clips with similar-looking objects and a wider range of time expressions. Goal is to test the compiler and measure when region evidence improves on whole frames."
       ]
     },
     {
@@ -1225,7 +1252,7 @@
       ]
     }
   ],
-  "intro": "The frozen evidence settings were tested on new ICSI recordings. The largest remaining speech error is missing speaker attribution. In video, honoring the time requirement separates same-frame claims from claims about evidence anywhere in a clip.",
+  "intro": "Speaker confidence does not recover valid claims without enrollment. The compiled visual time rule improves decisions with automatic boxes and with whole-frame scores on six controlled clips.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1308,5 +1335,6 @@
   "speech_option_alignment_run": "exp/probabilistic_verification/speech_option_alignment_20261127",
   "evidence_selection_run": "exp/probabilistic_verification/evidence_selection_20261128",
   "evidence_recovery_run": "exp/probabilistic_verification/evidence_recovery_20261128",
-  "temporal_binding_run": "exp/probabilistic_verification/temporal_binding_20261128"
+  "temporal_binding_run": "exp/probabilistic_verification/temporal_binding_20261128",
+  "automatic_binding_run": "exp/probabilistic_verification/automatic_binding_20261128"
 }
