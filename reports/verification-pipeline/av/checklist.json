@@ -1056,8 +1056,14 @@
       "title": "Score whether a report presents alternatives and test harder visual assignments",
       "status": "done",
       "items": [
-        {"text": "Froze 24 choice and addition excerpts before scoring, with 48 queries and annotated speaker spans. Compared two semantic scores and the earlier wording rules.", "done": true},
-        {"text": "Compared exact inference, the best pair, and independent pairs on five actual frames with manually marked regions.", "done": true}
+        {
+          "text": "Froze 24 choice and addition excerpts before scoring, with 48 queries and annotated speaker spans. Compared two semantic scores and the earlier wording rules.",
+          "done": true
+        },
+        {
+          "text": "Compared exact inference, the best pair, and independent pairs on five actual frames with manually marked regions.",
+          "done": true
+        }
       ],
       "note": "Qwen raises speech accuracy from 39/48 to 44/48. Two changed options still get false support. All visual methods agree on all 20 decisions, even when the support scores differ."
     },
@@ -1066,8 +1072,14 @@
       "title": "Check specific spoken options and add naturally ambiguous visual examples",
       "status": "done",
       "items": [
-        {"text": "Compared separate option checks with scoring the relationship between specific options, on 48 previous and 38 new speech queries with annotated spans.", "done": true},
-        {"text": "Compared exact inference, the best pair, and independent pairs on eight new original frames selected for natural blur, distance, or occlusion.", "done": true}
+        {
+          "text": "Compared separate option checks with scoring the relationship between specific options, on 48 previous and 38 new speech queries with annotated spans.",
+          "done": true
+        },
+        {
+          "text": "Compared exact inference, the best pair, and independent pairs on eight new original frames selected for natural blur, distance, or occlusion.",
+          "done": true
+        }
       ],
       "note": "The specific relationship plus whole claim gives 35/38 correct decisions on new speech queries, compared with 32/38 for the earlier method. All three vision methods score 15/16 at 0.5 and miss the same smoke-obscured shields."
     },
@@ -1076,8 +1088,14 @@
       "title": "Prepare speech relation training and calibration examples",
       "status": "done",
       "items": [
-        {"text": "Reviewed 38 reports and exported 104 training and 62 calibration examples from five recording series outside earlier tests. Checked source overlap, paraphrases, local edits, and changed-evidence controls.", "done": true},
-        {"text": "Cached frozen DeBERTa features for the transcript paired with the original claim or the stated two-option relation.", "done": true}
+        {
+          "text": "Reviewed 38 reports and exported 104 training and 62 calibration examples from five recording series outside earlier tests. Checked source overlap, paraphrases, local edits, and changed-evidence controls.",
+          "done": true
+        },
+        {
+          "text": "Cached frozen DeBERTa features for the transcript paired with the original claim or the stated two-option relation.",
+          "done": true
+        }
       ],
       "note": "Training uses three related office-planning meetings. Calibration uses two separate technical discussions. All labels come from assistant review."
     },
@@ -1086,8 +1104,14 @@
       "title": "Fit and evaluate a small speech relation classifier",
       "status": "done",
       "items": [
-        {"text": "Fit logistic regression and a 64-unit neural classifier on the same frozen features. Fit one calibration temperature per model on the separate recordings.", "done": true},
-        {"text": "Compared both methods with the frozen scorer and a claim-only control on the reserved benchmark. Verified 344 native support probabilities and recorded errors by query type.", "done": true}
+        {
+          "text": "Fit logistic regression and a 64-unit neural classifier on the same frozen features. Fit one calibration temperature per model on the separate recordings.",
+          "done": true
+        },
+        {
+          "text": "Compared both methods with the frozen scorer and a claim-only control on the reserved benchmark. Verified 344 native support probabilities and recorded errors by query type.",
+          "done": true
+        }
       ],
       "note": "With the same whole-claim check, logistic regression gets 77/86, the neural runs get 76–77/86, and the frozen combination gets 80/86. The neural model fits all 104 training examples."
     },
@@ -1096,8 +1120,14 @@
       "title": "Expand speech sources and test option alignment",
       "status": "done",
       "items": [
-        {"text": "Added 120 ICSI training examples and 32 calibration examples. Evaluated on 60 new queries from separate meeting groups and on the existing AMI benchmark.", "done": true},
-        {"text": "Compared option attention, uniform token averages, and pooled features. Checked the ranking of supported claims and edits, and tested calibration after combining the scores.", "done": true}
+        {
+          "text": "Added 120 ICSI training examples and 32 calibration examples. Evaluated on 60 new queries from separate meeting groups and on the existing AMI benchmark.",
+          "done": true
+        },
+        {
+          "text": "Compared option attention, uniform token averages, and pooled features. Checked the ranking of supported claims and edits, and tested calibration after combining the scores.",
+          "done": true
+        }
       ],
       "note": "Frozen Qwen with whole-claim scoring gives 80/86 on AMI and 50/60 on ICSI. Expanded attention gives 73–76/86 and 42–44/60. Calibrating the combined score brings the first attention run to 46/60 on ICSI."
     },
@@ -1228,17 +1258,42 @@
     {
       "id": 64,
       "title": "Improve coverage of labeled speech on new recordings",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Compare additional labeled audio or speaker cues against the fixed hard check. Goal is to recover reports for speakers missing from the earlier sample."
-      ]
+        {
+          "text": "Compared 115 and 295 seconds of labeled speaker enrollment on 12 new ICSI recordings. The query audio, transcript, candidate windows and thresholds were identical.",
+          "done": true
+        }
+      ],
+      "note": "Enrollment rises from 9 to 11 requested voices. Valid support rises from 13/24 to 15/24. Both gains are wordings of one report. Both conditions accept 0/36 controls."
     },
     {
       "id": 65,
       "title": "Expand the video timing and identity benchmark",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared whole frames and two kinds of crops on 12 labeled identity pairs from six clips. Checked three explicit ways of writing the frame times.",
+          "done": true
+        }
+      ],
+      "note": "Whole frames get 10/12 correct pairs. Automatic boxes get 5/12 and marked crops get 7/12. The compiler recovers both frame times for all 72 controlled wordings."
+    },
+    {
+      "id": 66,
+      "title": "Compare relation scorers on checked speaker spans",
       "status": "planned",
       "items": [
-        "Use new clips with similar-looking objects and a wider range of time expressions. Goal is to test the compiler and measure when region evidence improves on whole frames."
+        "Give frozen Qwen and the learned option scorer the same checked transcript spans. Goal is to find out whether relation learning helps once the relevant words and speaker are available.",
+        "Compare Whisper with the manual transcript on the same spans. Goal is to separate transcription errors from relation-scoring errors."
+      ]
+    },
+    {
+      "id": 67,
+      "title": "Keep visual context while marking the target",
+      "status": "planned",
+      "items": [
+        "Compare full frames with the exact same frames and question plus target outlines. Goal is to test whether localization helps without discarding position and surrounding objects."
       ]
     },
     {
@@ -1252,7 +1307,7 @@
       ]
     }
   ],
-  "intro": "Speaker confidence does not recover valid claims without enrollment. The compiled visual time rule improves decisions with automatic boxes and with whole-frame scores on six controlled clips.",
+  "intro": "The current work compares speech enrollment and video identity on fixed evidence. Earlier compiler and inference milestones remain available below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1336,5 +1391,6 @@
   "evidence_selection_run": "exp/probabilistic_verification/evidence_selection_20261128",
   "evidence_recovery_run": "exp/probabilistic_verification/evidence_recovery_20261128",
   "temporal_binding_run": "exp/probabilistic_verification/temporal_binding_20261128",
-  "automatic_binding_run": "exp/probabilistic_verification/automatic_binding_20261128"
+  "automatic_binding_run": "exp/probabilistic_verification/automatic_binding_20261128",
+  "identity_binding_run": "exp/probabilistic_verification/identity_binding_20261128"
 }

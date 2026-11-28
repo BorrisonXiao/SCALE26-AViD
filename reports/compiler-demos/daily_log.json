@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Compared two enrollment intervals on 12 new ICSI recordings. Extending enrollment from 115 to 295 seconds gives 11 of 12 labeled voices, up from 9. The hard and probabilistic speaker checks each support 15 of 24 valid queries, up from 13, with zero false acceptances.",
+          "href": "#extended-enrollment-examples",
+          "label": "Speaker enrollment on new recordings"
+        },
+        {
+          "text": "Tested 12 same-object and different-object pairs from six additional clips. Whole frames get 10 correct, automatic crops 5 and marked crops 7. The compiler reads both frame times for all 72 controlled wordings.",
+          "href": "#visual-identity-examples",
+          "label": "Object identity across frames"
+        },
+        {
           "text": "Compared speaker confidence with the hard check on identical ICSI windows. Training with unknown voices removes one wrong attribution from the first confidence fit. The revised model matches the hard check’s decisions.",
           "href": "#speaker-confidence-evidence",
           "label": "Speaker confidence on fixed windows"
