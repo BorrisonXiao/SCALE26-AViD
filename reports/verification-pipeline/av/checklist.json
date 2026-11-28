@@ -1306,18 +1306,45 @@
     {
       "id": 68,
       "title": "Compare speech scores at matched false-support rates",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Use separate calibration and test recordings. Compare the whole-claim score, the product, and a small classifier that combines the scores. Goal is to see whether the extra relation evidence recovers valid claims at the same false-support rate.",
-        "Include same-utterance controls with changed options, qualifiers and conditions. Goal is to measure which meaning each scorer can distinguish."
-      ]
+        {
+          "text": "Fit the score combiner, selected thresholds, and evaluated on different recordings. Compared valid support at the same number of false controls.",
+          "done": true
+        },
+        {
+          "text": "Reused reviewed option, context, relation and direction controls on the same speaker spans.",
+          "done": true
+        }
+      ],
+      "note": "At zero false support on the test scores, the Qwen product ranks 19/24, 15/24 and 12/30 valid queries above all controls. Whole-claim scoring gets 12/24, 12/24 and 8/30. Fixed threshold transfer varies by set."
     },
     {
       "id": 69,
       "title": "Compare two frames with a short sequence",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared two endpoint images with the same endpoints plus intervening frames and with repeated endpoints.",
+          "done": true
+        }
+      ],
+      "note": "Two endpoints give 9/10. Both extra-image conditions give 8/10 and miss the same port-vehicle control."
+    },
+    {
+      "id": 70,
+      "title": "Test a fixed speech threshold on more recordings",
       "status": "planned",
       "items": [
-        "Use the same identity claims and add only intervening frames. Goal is to test whether visual continuity helps when two objects look alike."
+        "Gather more ICSI calibration recordings with hard option and qualifier controls, then freeze the threshold before scoring a separate test set. Goal is to see whether the Qwen product retains its ranking advantage at a low false-support rate in new recordings."
+      ]
+    },
+    {
+      "id": 71,
+      "title": "Track the visual candidates between endpoint frames",
+      "status": "planned",
+      "items": [
+        "Compare linking regions across frames with the two-frame verifier on clips with crossings and occlusion. Goal is to test whether explicit object tracks help verify identity when extra images alone do not."
       ]
     },
     {
@@ -1331,7 +1358,7 @@
       ]
     }
   ],
-  "intro": "The current work compares transcript inputs and visual outlines on fixed evidence. Earlier compiler and inference milestones are listed below.",
+  "intro": "The current work compares speech scores at the same false-support rate and checks whether more video frames help. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1417,5 +1444,6 @@
   "temporal_binding_run": "exp/probabilistic_verification/temporal_binding_20261128",
   "automatic_binding_run": "exp/probabilistic_verification/automatic_binding_20261128",
   "identity_binding_run": "exp/probabilistic_verification/identity_binding_20261128",
-  "fixed_evidence_run": "exp/probabilistic_verification/fixed_evidence_20261128"
+  "fixed_evidence_run": "exp/probabilistic_verification/fixed_evidence_20261128",
+  "calibration_and_frames_run": "exp/probabilistic_verification/calibration_and_frames_20261128"
 }

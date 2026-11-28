@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Compared score combination at the same false support and with thresholds fitted on separate recordings. The Qwen product ranks more valid claims above all false controls on both ICSI evaluation sets. Its calibration threshold admits 9 of 30 false controls on the earlier set.",
+          "href": "#speech-calibration-examples",
+          "label": "Speech score calibration and matched false support"
+        },
+        {
+          "text": "Compared the same ten object pairs with two endpoints, repeated endpoints, and intervening video frames. Two endpoints get 9 right. Both extra-image conditions get 8.",
+          "href": "#intervening-frame-examples",
+          "label": "Identity with intervening frames"
+        },
+        {
           "text": "Held the reference speaker and times fixed for 12 speech spans. Whole-claim scoring gives 42 of 48 correct with both Whisper and manual text. On manual text, the learned relation check ranks 20 of 24 valid claims above all false controls when combined with the whole-claim score, compared with 12 for the whole-claim score alone.",
           "href": "#fixed-speaker-examples",
           "label": "Speech with two transcripts on the same spans"
