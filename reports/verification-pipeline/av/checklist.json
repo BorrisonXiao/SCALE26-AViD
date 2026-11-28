@@ -1172,18 +1172,46 @@
     {
       "id": 60,
       "title": "Test the frozen speech settings on new recordings",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Freeze speaker assignment and claim ranking, and compare with the earlier method on separate recording groups. Goal is to measure whether complete reports and valid claims are recovered on new audio.",
-        "Score identical candidate windows with and without speaker and relation checks, including an overlap-aware comparison. Goal is to isolate the effect of binding and repeated evidence."
-      ]
+        {
+          "text": "Tested the frozen speech methods on three unused ICSI meeting groups, with 60 saved queries.",
+          "done": true
+        },
+        {
+          "text": "Compared speaker and option checks on identical windows. Audited the speaker controls and measured the effect of overlapping evidence.",
+          "done": true
+        }
+      ],
+      "note": "Voice enrollment and claim ranking support 8/24 valid queries, up from 4/24. On the same candidate windows the speaker check removes all six false attributions, with valid support falling from 15 to 7. One originally mislabeled control was excluded from the 59-query comparison."
     },
     {
       "id": 61,
       "title": "Test clip-level and same-time visual claims",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compared single-frame and cross-frame rules on 12 paired claims from six marked video cases.",
+          "done": true
+        }
+      ],
+      "note": "Following the time requirement gives 10/12 correct. Each fixed rule gives 7/12. The comparison uses manually marked regions and sampled times."
+    },
+    {
+      "id": 62,
+      "title": "Compare speaker confidence and relation scoring separately",
       "status": "planned",
       "items": [
-        "Compare the best single frame with matched views of each object on additional clips. Include a control whose objects appear at different times. Goal is to measure when combining frames helps and when the claim requires simultaneous evidence."
+        "Compare a hard speaker check with confidence scores and abstention on new recordings. Goal is to keep valid reports while limiting wrong-speaker support.",
+        "Compare frozen and learned option-relation scores on the same verified speaker spans. Goal is to measure relation learning when the requested speech is available."
+      ]
+    },
+    {
+      "id": 63,
+      "title": "Test time scope with automatic video candidates",
+      "status": "planned",
+      "items": [
+        "Use automatic region proposals or a whole-frame scorer at the same sampled times. Goal is to measure whether the time comparison works with less manual evidence."
       ]
     },
     {
@@ -1197,7 +1225,7 @@
       ]
     }
   ],
-  "intro": "Longer labeled speaker examples and claim-based ranking recover more evidence within the same budget. The next comparison will test these settings on new recordings. Nearby frames recover two missed claims on four selected AViD clips.",
+  "intro": "The frozen evidence settings were tested on new ICSI recordings. The largest remaining speech error is missing speaker attribution. In video, honoring the time requirement separates same-frame claims from claims about evidence anywhere in a clip.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1279,5 +1307,6 @@
   "speech_relation_classifier_run": "exp/probabilistic_verification/speech_relation_classifier_20261127",
   "speech_option_alignment_run": "exp/probabilistic_verification/speech_option_alignment_20261127",
   "evidence_selection_run": "exp/probabilistic_verification/evidence_selection_20261128",
-  "evidence_recovery_run": "exp/probabilistic_verification/evidence_recovery_20261128"
+  "evidence_recovery_run": "exp/probabilistic_verification/evidence_recovery_20261128",
+  "temporal_binding_run": "exp/probabilistic_verification/temporal_binding_20261128"
 }

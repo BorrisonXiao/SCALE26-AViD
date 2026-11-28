@@ -7,6 +7,21 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Tested frozen speech settings on new ICSI recordings. Voice enrollment and claim ranking accept 8 of 24 valid queries, up from 4. The shared-window comparison finds that speaker checks reject wrong attributions and lose valid reports.",
+          "href": "#icsi-binding-examples",
+          "label": "New speech recordings and binding checks"
+        },
+        {
+          "text": "Compared clip-level and same-frame claims on six marked scenes. Reading the time requirement gives 10 of 12 correct decisions. Each fixed time rule gives 7.",
+          "href": "#visual-time-examples",
+          "label": "Time scope in video"
+        },
+        {
+          "text": "Combined the SRL, semantic revision, and compiler follow-up summaries in History and archived their claim viewers and downloads.",
+          "href": "#early-compiler-comparisons",
+          "label": "Combined early compiler comparisons"
+        },
+        {
           "text": "Compared longer speaker examples, claim ranking and joining nearby turns on the same 120 AMI queries. A named window is available for 15 of 24 target speakers. Claim ranking gets 11 of 48 valid queries using the strongest window, compared with 2 before.",
           "href": "#speech-retrieval-examples",
           "label": "Speaker assignment and claim retrieval"
