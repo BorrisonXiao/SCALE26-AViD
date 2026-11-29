@@ -2,13 +2,41 @@
   "updated": "2026-11-29",
   "steps": [
     {
+      "id": 99,
+      "title": "Test on independent published benchmarks",
+      "status": "preparation started",
+      "items": [
+        {
+          "text": "Run the same method and whole-claim baseline on the original AV-SpeakerBench questions about action and speech. Use audio-only, vision-only and text-only controls to test whether both streams are needed.",
+          "done": false
+        },
+        {
+          "text": "Obtain official VELOCITI access or prepare the human-reviewed VideoCon relation subset while keeping it held out. Measure success on harder, same-video role and reference contrasts.",
+          "done": false
+        },
+        {
+          "text": "Report the fraction of full claims compiled and compare exact local relation accuracy with whole-claim results. This shows whether correct verdicts came from correct evidence assignments.",
+          "done": false
+        }
+      ]
+    },
+    {
       "id": 98,
       "title": "Collect and evaluate grounded roles on short clips",
-      "status": "planned",
+      "status": "short-clip pilot complete",
       "items": [
-        "Create source-disjoint clips with two plausible people or objects and an independently checked original and swapped assignment. This isolates relation binding.",
-        "Include a few claims that need both a depicted action and a speech or sound observation. This checks composition across sources.",
-        "Fit the same small classifier with claim, relation and mixed labels. Test on untouched clips and count correct relation decisions, correct claim pairs and annotation cost."
+        {
+          "text": "Reviewed Charades holder–object assignments with both objects visible and evaluated six test clips.",
+          "done": true
+        },
+        {
+          "text": "Marked speech and depicted action times on three AV-SpeakerBench clips and checked the resulting programs.",
+          "done": true
+        },
+        {
+          "text": "Compared claim-only, relation-only and mixed visual supervision with the same frozen features.",
+          "done": true
+        }
       ]
     },
     {
@@ -1786,5 +1814,6 @@
   "matched_speech_and_checked_endpoints_run": "exp/probabilistic_verification/matched_speech_and_checked_endpoints_20261129",
   "parallel_training_pilot_run": "exp/probabilistic_verification/parallel_training_pilot_20261129",
   "evidence_selection_followup_run": "exp/probabilistic_verification/evidence_selection_followup_20261129",
-  "fixed_clips_and_partial_labels_run": "exp/probabilistic_verification/fixed_clips_and_partial_labels_20261129"
+  "fixed_clips_and_partial_labels_run": "exp/probabilistic_verification/fixed_clips_and_partial_labels_20261129",
+  "short_clip_benchmarks_run": "exp/probabilistic_verification/short_clip_benchmarks_20261129"
 }

@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Built and ran a reviewed Charades test of swapped person–object assignments, and compared three forms of training supervision.",
+          "href": "#external-visual-role-training",
+          "label": "Charades role training"
+        },
+        {
+          "text": "Reviewed external benchmarks, downloaded AV-SpeakerBench clips, and checked time relations between visible actions and spoken content.",
+          "href": "#external-audiovisual-benchmark",
+          "label": "External audiovisual benchmark"
+        },
+        {
           "text": "Adopted supplied short clips for the first paper experiments and compared four methods on the same frames.",
           "href": "#fixed-clip-comparison",
           "label": "Fixed-clip comparison"

@@ -1,0 +1,185 @@
+{
+  "instruction": "proceed. also keep in mind that we might need some additional benchmark to show the effectiveness of the method, rather than rely only on the data we have (for microvent). do also some research and see if we have something that might fit our goals.",
+  "date": "2026-11-29",
+  "scope": "Find independent short-video tests of semantic roles and audiovisual binding, and find obtainable instance-level training annotations.",
+  "sub_questions": [
+    "Which existing tests change a binding while keeping both candidate entities visible?",
+    "Which questions require evidence from both vision and speech or sound?",
+    "Which official annotations and clips are available, and which can be used for supervised training?",
+    "Which benchmark scores can be compared directly with published baselines?"
+  ],
+  "papers": [
+    {
+      "id": "p1",
+      "title": "VELOCITI",
+      "authors": "Saravanan et al.",
+      "year": 2025,
+      "venue": "CVPR",
+      "arxiv_id": null,
+      "doi": null,
+      "source": "https://www.cs.toronto.edu/~makarand/papers/CVPR2025_VELOCITI.pdf",
+      "problem": "Assess whether videos strictly entail positive and contrast captions.",
+      "method": "Seven tests on 10-second VidSitu movie clips use semantic roles and include distractors already present in the video.",
+      "results": "Agent binding and cross-event coreference test associations beyond recognizing separate names and actions.",
+      "relevance": "Closest visual test to our method. Keep the official test and scoring. The current author release is gated and returned HTTP 401 without access.",
+      "status": "verified"
+    },
+    {
+      "id": "p2",
+      "title": "See, Hear, and Understand (AV-SpeakerBench)",
+      "authors": "Nguyen et al.",
+      "year": 2026,
+      "venue": "CVPR Findings",
+      "arxiv_id": "2512.02231",
+      "doi": null,
+      "source": "https://arxiv.org/abs/2512.02231",
+      "problem": "Test whether a model can associate a person in the picture with the right speech and time.",
+      "method": "Human-curated questions cover who speaks, what is said, and what is visible or happens at the time.",
+      "results": "3,212 multiple-choice questions. Authors report the best performance among tested systems for Gemini 2.5 Pro.",
+      "relevance": "Best accessible test for depicted actions tied to speech. Use original questions and official multiple-choice answers, and separate converted claims as a diagnostic.",
+      "status": "verified"
+    },
+    {
+      "id": "p3",
+      "title": "Hollywood in Homes (Charades)",
+      "authors": "Sigurdsson et al.",
+      "year": 2016,
+      "venue": "ECCV",
+      "arxiv_id": "1604.01753",
+      "doi": null,
+      "source": "https://arxiv.org/abs/1604.01753",
+      "problem": "Study activities performed in home settings.",
+      "method": "Crowd-recorded videos provide captions, actor IDs, and start and end times for action classes.",
+      "results": "The dataset has 9,848 videos and 157 action classes.",
+      "relevance": "Good source for checked training examples and visual role swaps. Crowd labels for holding overlap even when only one person holds both objects or a prop is mislabeled. Verify each proposed assignment.",
+      "status": "verified"
+    },
+    {
+      "id": "p4",
+      "title": "Action Genome",
+      "authors": "Ji et al.",
+      "year": 2020,
+      "venue": "CVPR",
+      "arxiv_id": "1912.06992",
+      "doi": null,
+      "source": "https://openaccess.thecvf.com/content_CVPR_2020/html/Ji_Action_Genome_Actions_As_Compositions_of_Spatio-Temporal_Scene_Graphs_CVPR_2020_paper.html",
+      "problem": "Represent actions as relationships that change over time.",
+      "method": "Provides object boxes and subject–relationship–object annotations for sampled Charades frames.",
+      "results": "Supports evaluation of spatial-temporal scene graphs and transfer to action recognition.",
+      "relevance": "Useful to scale local visual training annotations. It shares Charades footage, so split by original recording and keep it separate from the Charades test cohort.",
+      "status": "verified"
+    },
+    {
+      "id": "p5",
+      "title": "ST-HOI (VidHOI)",
+      "authors": "Chiou et al.",
+      "year": 2021,
+      "venue": "CVPR Workshop on Visual Understanding by Learning From Web Data",
+      "arxiv_id": "2105.11731",
+      "doi": null,
+      "source": "https://arxiv.org/abs/2105.11731",
+      "problem": "Detect interactions between a person and an object in continuous video.",
+      "method": "Adds frame-level and trajectory-level human–object annotations converted from VidOR.",
+      "results": "Authors report a baseline for localizing interactions in the video.",
+      "relevance": "Good source of labeled visual relations if VidOR media can be obtained. Additional false swaps need review.",
+      "status": "verified"
+    },
+    {
+      "id": "p6",
+      "title": "Spatial-Temporal Human-Object Interaction Detection (VidOR-HOID)",
+      "authors": "Sun et al.",
+      "year": 2025,
+      "venue": "arXiv preprint",
+      "arxiv_id": "2508.17270",
+      "doi": null,
+      "source": "https://arxiv.org/abs/2508.17270",
+      "problem": "Tie fine-grained interaction classes to explicit person and object trajectories.",
+      "method": "Creates a benchmark from VidOR and evaluates interaction and trajectory recognition.",
+      "results": "Reports 10,831 annotated interaction instances.",
+      "relevance": "Useful if bounding boxes and tracks are needed later. A label of interaction detection alone does not test claim parsing or multimodal composition.",
+      "status": "verified"
+    },
+    {
+      "id": "p7",
+      "title": "VideoCon",
+      "authors": "Bansal et al.",
+      "year": 2024,
+      "venue": "CVPR",
+      "arxiv_id": "2311.10111",
+      "doi": null,
+      "source": "https://arxiv.org/abs/2311.10111",
+      "problem": "Detect plausible textual changes that break video-caption alignment.",
+      "method": "Contrast captions cover objects, actions, relations, event order, and other edits, with a held-out set of human-written contrasts.",
+      "results": "Reports a 12-point AUC improvement for the authors’ trained model on human-generated contrasts.",
+      "relevance": "Useful visual backup and a broader caption verifier baseline. Some negatives omit an entity altogether. Audit a relation subset if testing plausible swaps.",
+      "status": "verified"
+    },
+    {
+      "id": "p8",
+      "title": "VITATECS",
+      "authors": "Li et al.",
+      "year": 2024,
+      "venue": "ECCV",
+      "arxiv_id": null,
+      "doi": null,
+      "source": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/8910_ECCV_2024_paper.php",
+      "problem": "Distinguish videos that require temporal perception from static shortcuts.",
+      "method": "Pairs short video descriptions with counterfactual descriptions changing one temporal concept.",
+      "results": "Reports deficits across temporal concepts even in recent-at-publication video models.",
+      "relevance": "Useful short visual time controls. We would need separate annotation for local participant assignments.",
+      "status": "verified"
+    },
+    {
+      "id": "p9",
+      "title": "WorldSense",
+      "authors": "Hong et al.",
+      "year": 2025,
+      "venue": "arXiv release",
+      "arxiv_id": "2502.04326",
+      "doi": null,
+      "source": "https://arxiv.org/abs/2502.04326",
+      "problem": "Test general audiovisual and textual reasoning over a broad set of videos.",
+      "method": "Uses manually written multiple-choice questions across 26 task types.",
+      "results": "The first paper version reports 1,662 videos and 3,172 questions.",
+      "relevance": "Reserve for a broader comparison. First verify which questions have short supplied evidence and actually need both audio and video.",
+      "status": "verified"
+    },
+    {
+      "id": "p10",
+      "title": "Do Modern Video-LLMs Need to Listen?",
+      "authors": "Kim and Seo",
+      "year": 2026,
+      "venue": "Interspeech",
+      "arxiv_id": "2509.17901",
+      "doi": null,
+      "source": "https://arxiv.org/abs/2509.17901",
+      "problem": "Measure which audiovisual benchmarks still work with media channels removed.",
+      "method": "Uses audio, visual, and text-only comparisons and releases filtered audiovisual evaluation examples.",
+      "results": "The paper and code show that audio removal has little effect on some widely used benchmark subsets.",
+      "relevance": "Adopt the ablation design. Consider AVQA-Hard for sound plus vision after checking item-level evidence requirements.",
+      "status": "verified"
+    }
+  ],
+  "themes": [
+    "Same-video contrasts isolate binding more directly than arbitrary noun replacement.",
+    "Human-labeled role assignments and benchmark answer labels serve different purposes.",
+    "Ablating audio, video, and text tests whether an audiovisual answer required both channels."
+  ],
+  "gaps": [
+    {
+      "id": "g1",
+      "statement": "External official labels usually give a verdict or correct option. Grounded relation labels still need a separate training source.",
+      "evidence": "p1–p7"
+    },
+    {
+      "id": "g2",
+      "statement": "A benchmark titled audiovisual can still be solved from one stream. Test both unimodal controls and show failure cases.",
+      "evidence": "p2, p9, p10"
+    },
+    {
+      "id": "g3",
+      "statement": "No single accessible dataset here simultaneously gives natural claims, local labels, and verified need for multiple streams. Use two external evaluations and keep the MicroVENT analysis.",
+      "evidence": "p1–p4, p7–p10"
+    }
+  ]
+}

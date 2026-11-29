@@ -1,0 +1,705 @@
+{
+  "visual": {
+    "rows": [
+      {
+        "id": "A30ZM",
+        "start": 8,
+        "end": 12,
+        "people": [
+          "person in a yellow T-shirt",
+          "person in a dark hoodie"
+        ],
+        "objects": [
+          "patterned bag",
+          "phone"
+        ],
+        "review": "The yellow-shirted person carries the patterned bag at waist height. The person beside them looks at a phone.",
+        "split": "train",
+        "source_actor": "C7O9",
+        "sha256": "2fadbd2f71ce3e6dcefc4ffb6c53cc3a8efcfb432f1792dffd10db371a48c565",
+        "times": [
+          8.333333333333334,
+          9.0,
+          9.666666666666666,
+          10.333333333333334,
+          11.0,
+          11.666666666666666
+        ]
+      },
+      {
+        "id": "CGLK6",
+        "start": 4,
+        "end": 7,
+        "people": [
+          "person in a plaid shirt",
+          "person in a white sleeveless shirt"
+        ],
+        "objects": [
+          "pink towel",
+          "phone"
+        ],
+        "review": "The plaid-shirted person turns over a pink towel. The seated person operates the phone.",
+        "split": "train",
+        "source_actor": "18IT",
+        "sha256": "cc641e763b9728dd6f7d50d2ca559352c582ab5886949f1f12b599f1e5a78090",
+        "times": [
+          4.25,
+          4.75,
+          5.25,
+          5.75,
+          6.25,
+          6.75
+        ]
+      },
+      {
+        "id": "G2UYF",
+        "start": 4,
+        "end": 8,
+        "people": [
+          "standing person in a blue jacket",
+          "seated person in a black hoodie"
+        ],
+        "objects": [
+          "broom",
+          "black bag"
+        ],
+        "review": "The standing person holds the broom upright. The seated person opens a bag on their lap.",
+        "split": "train",
+        "source_actor": "BYF9",
+        "sha256": "2fa58219df44fc4df41cb1b3306431bce383d77717b217be87f95f482761e5aa",
+        "times": [
+          4.333333333333333,
+          5.0,
+          5.666666666666667,
+          6.333333333333334,
+          7.0,
+          7.666666666666666
+        ]
+      },
+      {
+        "id": "HYIZD",
+        "start": 12,
+        "end": 16,
+        "people": [
+          "person in a bright blue T-shirt",
+          "person in a light gray top"
+        ],
+        "objects": [
+          "broom",
+          "towel"
+        ],
+        "review": "The person lower on the stairs grips the broom. The person above wipes the railing with a cloth.",
+        "split": "train",
+        "source_actor": "C7O9",
+        "sha256": "7a9f512b6adca7d121152d57f39cc9c32dcadccb1c43e19e41e8373493223a0f",
+        "times": [
+          12.333333333333334,
+          13.0,
+          13.666666666666666,
+          14.333333333333334,
+          15.0,
+          15.666666666666666
+        ]
+      },
+      {
+        "id": "K5CRM",
+        "start": 5,
+        "end": 8.5,
+        "people": [
+          "person in a green top",
+          "person in a dark patterned shirt"
+        ],
+        "objects": [
+          "blue pillow",
+          "broom"
+        ],
+        "review": "The person on the floor adjusts the blue pillow with their hands. The standing person sweeps.",
+        "split": "train",
+        "source_actor": "5LWB",
+        "sha256": "4fd22e32741bd25a6c08314d52c686b1e27098245057689bb112caa078eb38e2",
+        "times": [
+          5.291666666666667,
+          5.875,
+          6.458333333333333,
+          7.041666666666666,
+          7.625,
+          8.208333333333334
+        ]
+      },
+      {
+        "id": "3T785",
+        "start": 5.5,
+        "end": 8.5,
+        "people": [
+          "person in a striped shirt",
+          "person in a purple top"
+        ],
+        "objects": [
+          "pink towel",
+          "phone"
+        ],
+        "review": "The striped-shirted person raises the towel. The other person holds the phone toward them.",
+        "split": "test",
+        "source_actor": "AT5D",
+        "sha256": "eab4422a6e779d06b9e40288454b6b8f3223d1b65b08ff88a6018399a2940442",
+        "times": [
+          5.75,
+          6.25,
+          6.75,
+          7.25,
+          7.75,
+          8.25
+        ]
+      },
+      {
+        "id": "IBWAW",
+        "start": 2,
+        "end": 5.5,
+        "people": [
+          "person in a pink shirt",
+          "person in a light green shirt"
+        ],
+        "objects": [
+          "mug",
+          "red box"
+        ],
+        "review": "One person holds the mug near his mouth. The other holds the red box at waist level.",
+        "split": "test",
+        "source_actor": "AT5D",
+        "sha256": "84ee131d8b9e656776689e8deec02d842f2fc56d3924941e4a6019765ca67eb9",
+        "times": [
+          2.2916666666666665,
+          2.875,
+          3.458333333333333,
+          4.041666666666666,
+          4.625,
+          5.208333333333334
+        ]
+      },
+      {
+        "id": "P12LH",
+        "start": 18,
+        "end": 22,
+        "people": [
+          "person in a red hoodie",
+          "person in a black top"
+        ],
+        "objects": [
+          "phone",
+          "brown pillow"
+        ],
+        "review": "The seated person uses the phone. The person leaning on the couch holds the pillow against their body.",
+        "split": "test",
+        "source_actor": "M7K8",
+        "sha256": "83c9dd0947a50d3c8c953c729ad0a16dcced3833736a248087a7a9f81939c328",
+        "times": [
+          18.333333333333332,
+          19.0,
+          19.666666666666668,
+          20.333333333333332,
+          21.0,
+          21.666666666666668
+        ]
+      },
+      {
+        "id": "QSVXJ",
+        "start": 7,
+        "end": 11.5,
+        "people": [
+          "person in a yellow-striped shirt",
+          "person in a light checked shirt"
+        ],
+        "objects": [
+          "phone",
+          "light towel"
+        ],
+        "review": "The person on the left types on a phone. The person on the right takes the towel in hand.",
+        "split": "test",
+        "source_actor": "P2J3",
+        "sha256": "67ab426e986c75fa9c95a5a4185d12cee8c9ab47f5d3846789a549092ac53351",
+        "times": [
+          7.375,
+          8.125,
+          8.875,
+          9.625,
+          10.375,
+          11.125
+        ]
+      },
+      {
+        "id": "UE638",
+        "start": 5.7,
+        "end": 8.3,
+        "people": [
+          "person in a red top",
+          "person in a black-and-blue T-shirt"
+        ],
+        "objects": [
+          "phone",
+          "shopping bag"
+        ],
+        "review": "The person standing near the stairs looks at a phone. The other person walks in carrying the shopping bag.",
+        "split": "test",
+        "source_actor": "CP6Y",
+        "sha256": "2dcd35f21509e68bb0a44d46927a16a32ba6f3c260e4adc86adf1be8fbe64e10",
+        "times": [
+          5.916666666666667,
+          6.3500000000000005,
+          6.783333333333334,
+          7.216666666666667,
+          7.65,
+          8.083333333333334
+        ]
+      },
+      {
+        "id": "X87CU",
+        "start": 8,
+        "end": 12,
+        "people": [
+          "person in a red hoodie",
+          "person in a black top"
+        ],
+        "objects": [
+          "broom",
+          "bag"
+        ],
+        "review": "The person in red holds a broom straight up. The person in black holds the smaller bag.",
+        "split": "test",
+        "source_actor": "M7K8",
+        "sha256": "75d87a2db873cbdaf39504932f9100e3197026129e1f2f56e0ac5ea6b2d12816",
+        "times": [
+          8.333333333333334,
+          9.0,
+          9.666666666666666,
+          10.333333333333334,
+          11.0,
+          11.666666666666666
+        ]
+      }
+    ],
+    "train_clips": 5,
+    "test_clips": 6,
+    "train_actors": 4,
+    "test_actors": 4,
+    "comparisons": {
+      "whole_claim": {
+        "pairs": [
+          [
+            0.9999669405131709,
+            6.638526337537751e-06
+          ],
+          [
+            0.9999277077685553,
+            1.4453261811308424e-05
+          ],
+          [
+            0.9999401584758905,
+            5.350737401662331e-06
+          ],
+          [
+            0.9999673459771502,
+            2.091188454377771e-05
+          ],
+          [
+            0.9999484504340597,
+            3.2945886041006092e-06
+          ],
+          [
+            0.9999978521927038,
+            2.9831044913368695e-05
+          ]
+        ],
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        }
+      },
+      "text_only": {
+        "pairs": [
+          [
+            0.10719668130852918,
+            0.1098327619163578
+          ],
+          [
+            0.20793626693364903,
+            0.07101058319064109
+          ],
+          [
+            0.17229984289786002,
+            0.33011211995083983
+          ],
+          [
+            0.10264743887111623,
+            0.056643412068971014
+          ],
+          [
+            0.3550697088652409,
+            0.3613036437814531
+          ],
+          [
+            0.3722275683240922,
+            0.34114256274516563
+          ]
+        ],
+        "metrics": {
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 3,
+          "clips": 6
+        }
+      },
+      "independent": {
+        "pairs": [
+          [
+            0.9997843547164526,
+            0.9997843547164526
+          ],
+          [
+            0.9973331794398609,
+            0.9973331794398609
+          ],
+          [
+            0.997501490180829,
+            0.997501490180829
+          ],
+          [
+            0.9997558126165264,
+            0.9997558126165264
+          ],
+          [
+            0.49882531291016197,
+            0.49882531291016197
+          ],
+          [
+            0.9999728229847621,
+            0.9999728229847621
+          ]
+        ],
+        "metrics": {
+          "valid": 5,
+          "false": 5,
+          "both": 0,
+          "ranked": 0,
+          "clips": 6
+        }
+      },
+      "grounded": {
+        "pairs": [
+          [
+            0.9997843479528676,
+            7.002731615404935e-10
+          ],
+          [
+            0.9973325084970954,
+            5.8756430474809545e-08
+          ],
+          [
+            0.9975014483827911,
+            2.757419785924187e-10
+          ],
+          [
+            0.9997558015694396,
+            3.991360735042134e-09
+          ],
+          [
+            0.49880301906654734,
+            4.478454252032811e-10
+          ],
+          [
+            0.9999728187511483,
+            2.794695304407949e-09
+          ]
+        ],
+        "metrics": {
+          "valid": 5,
+          "false": 0,
+          "both": 5,
+          "ranked": 6,
+          "clips": 6
+        }
+      }
+    },
+    "training": [
+      {
+        "mode": "claim_only",
+        "seed": 17,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      },
+      {
+        "mode": "mixed",
+        "seed": 17,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      },
+      {
+        "mode": "relation_only",
+        "seed": 17,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      },
+      {
+        "mode": "claim_only",
+        "seed": 23,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 15,
+        "relation_total": 24,
+        "swaps_as_supported": 9
+      },
+      {
+        "mode": "mixed",
+        "seed": 23,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 15,
+        "relation_total": 24,
+        "swaps_as_supported": 9
+      },
+      {
+        "mode": "relation_only",
+        "seed": 23,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      },
+      {
+        "mode": "claim_only",
+        "seed": 41,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      },
+      {
+        "mode": "mixed",
+        "seed": 41,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      },
+      {
+        "mode": "relation_only",
+        "seed": 41,
+        "metrics": {
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6,
+          "clips": 6
+        },
+        "relations": 24,
+        "relation_total": 24,
+        "swaps_as_supported": 0
+      }
+    ],
+    "feature_width": 4096,
+    "updates": 240
+  },
+  "speaker_models": [
+    {
+      "name": "Qwen2.5-Omni-7B",
+      "scores": {
+        "audiovisual": {
+          "correct": 7,
+          "total": 16
+        },
+        "visual_only": {
+          "correct": 4,
+          "total": 16
+        },
+        "audio_only": {
+          "correct": 5,
+          "total": 16
+        },
+        "text_only": {
+          "correct": 2,
+          "total": 16
+        }
+      },
+      "full_only": 1,
+      "by_task": {
+        "Activity Recogntion": {
+          "total": 8,
+          "audiovisual": 1
+        },
+        "Speech Recognition": {
+          "total": 8,
+          "audiovisual": 6
+        }
+      }
+    }
+  ],
+  "annotations": {
+    "rows": [
+      {
+        "source": "ZLG_RWROi5I",
+        "id": "0d127225-bcd7-45f7-bd45-efdbf5401e96",
+        "role": "reference evidence only",
+        "person": "Man in blue",
+        "visual": {
+          "description": "takes the receiver off the wall",
+          "interval": [
+            0.9,
+            1.6
+          ],
+          "label": "supported"
+        },
+        "speech": {
+          "description": "thanks the caller",
+          "interval": [
+            1.9,
+            2.45
+          ],
+          "label": "supported"
+        },
+        "correct": "before",
+        "contrast": "after",
+        "verdicts": {
+          "before": {
+            "both_events": "supported",
+            "with_order": "supported",
+            "missing_speech": "unknown"
+          },
+          "after": {
+            "both_events": "supported",
+            "with_order": "refuted",
+            "missing_speech": "unknown"
+          }
+        }
+      },
+      {
+        "source": "JIAvUdBriqk",
+        "id": "065e8f90-07df-4a26-b236-7b11373d35cf",
+        "role": "reference evidence only",
+        "person": "Woman in a red server uniform",
+        "visual": {
+          "description": "tilts a carafe over a cup",
+          "interval": [
+            3.7,
+            6.8
+          ],
+          "label": "supported"
+        },
+        "speech": {
+          "description": "mentions a soup special",
+          "interval": [
+            3.8,
+            5.25
+          ],
+          "label": "supported"
+        },
+        "correct": "overlap",
+        "contrast": "after",
+        "verdicts": {
+          "overlap": {
+            "both_events": "supported",
+            "with_order": "supported",
+            "missing_speech": "unknown"
+          },
+          "after": {
+            "both_events": "supported",
+            "with_order": "refuted",
+            "missing_speech": "unknown"
+          }
+        }
+      },
+      {
+        "source": "HaMRyFYKOpc",
+        "id": "0c8258cf-6c58-432a-9c63-3a2f39483902",
+        "role": "reference evidence only",
+        "person": "Woman in a red dress",
+        "visual": {
+          "description": "walks toward the front of the classroom",
+          "interval": [
+            9.1,
+            12.1
+          ],
+          "label": "supported"
+        },
+        "speech": {
+          "description": "encourages the students to think for themselves",
+          "interval": [
+            9.26,
+            11.55
+          ],
+          "label": "supported"
+        },
+        "correct": "overlap",
+        "contrast": "before",
+        "verdicts": {
+          "overlap": {
+            "both_events": "supported",
+            "with_order": "supported",
+            "missing_speech": "unknown"
+          },
+          "before": {
+            "both_events": "supported",
+            "with_order": "refuted",
+            "missing_speech": "unknown"
+          }
+        }
+      }
+    ],
+    "conditions_verified": 18
+  },
+  "tests": 765
+}
