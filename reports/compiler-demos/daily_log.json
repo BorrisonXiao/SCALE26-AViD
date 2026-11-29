@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Retested 16 ICSI utterances using automatically retrieved Whisper spans. With the relation check, 16 valid claims and zero false edits pass. Whole-claim scoring accepts 12 valid claims and two false edits.",
+          "href": "#retrieved-speech-examples",
+          "label": "Automatic speech retrieval"
+        },
+        {
+          "text": "Tracked objects across 20 new intervals. Checked direct starts give three correct links in 14 visible intervals and stay unclear on all 14 no-match controls. Category proposals add no correct links when direct starts are withheld.",
+          "href": "#full-video-track-examples",
+          "label": "Full video intervals"
+        },
+        {
           "text": "Tested explicit alternatives versus combination on 16 new ICSI spans. The generic product accepts 19 valid claims and zero false edits. The explicit product accepts 17 valid claims and one false option edit. Both withhold all relation swaps.",
           "href": "#explicit-relation-examples",
           "label": "Speech relation and option edits"

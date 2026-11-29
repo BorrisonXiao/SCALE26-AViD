@@ -1406,17 +1406,41 @@
     {
       "id": 76,
       "title": "Evaluate the fixed speech methods with automatically selected spans",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Lock the whole-claim and generic relation methods and compare on separate recordings with automatically retrieved spans. Measure false support, supported wording recall, and evidence coverage. Goal is to see whether the gains on marked spans survive evidence retrieval."
-      ]
+        {
+          "text": "Lock the whole-claim and generic relation methods and compare on separate recordings with automatically retrieved spans. Measure false support, supported wording recall, and evidence coverage. Goal is to see whether the gains on marked spans survive evidence retrieval.",
+          "done": true
+        }
+      ],
+      "note": "On the same 16 utterances with automatically retrieved Whisper spans, combined scoring accepts 16 of 32 valid claims and zero false edits. Whole-claim scoring alone accepts 12 valid claims and two false edits."
     },
     {
       "id": 77,
       "title": "Evaluate the full visual interval with checked starting boxes",
+      "status": "done",
+      "items": [
+        {
+          "text": "Freeze checked direct starts and the tracking rule. On a larger set of new intervals, compare no category fallback with category fallback only after an unclear start. Include exits and missing end boxes. Goal is to measure recovered matches and any new false links.",
+          "done": true
+        }
+      ],
+      "note": "Checked direct boxes produce 3 correct links in 14 visible intervals. Category fallback never runs naturally. With direct boxes withheld, it recovers the start of the falling robot but still yields the same 3 correct links. Both methods stay unclear on all 6 exits and 8 final-box-removal controls."
+    },
+    {
+      "id": 78,
+      "title": "Separate transcription from speech retrieval",
       "status": "planned",
       "items": [
-        "Freeze checked direct starts and the tracking rule. On a larger set of new intervals, compare no category fallback with category fallback only after an unclear start. Include exits and missing end boxes. Goal is to measure recovered matches and any new false links."
+        "Score the same automatically retrieved windows once with Whisper text and once with the corpus reference words inside those time bounds. Keep the sampled windows and scoring thresholds fixed. Goal is to measure how many lost supports come from transcription errors versus speaker assignment, span boundaries, or scoring."
+      ]
+    },
+    {
+      "id": 79,
+      "title": "Compare ways to recover missing final boxes",
+      "status": "planned",
+      "items": [
+        "Compare final-frame category proposals with a search near the tracked points that requires an independently checked object box in the final frame. Keep the starts and tracker fixed. Include exit and missing-box controls. Goal is to distinguish missing final boxes from tracking failures and measure any false links."
       ]
     },
     {
@@ -1430,7 +1454,7 @@
       ]
     }
   ],
-  "intro": "The latest tests compare whole-claim and relation scores on new speech spans, and direct and category-based starting boxes on new video clips. Earlier milestones are listed below.",
+  "intro": "The latest work tests automatic speech retrieval and visual tracking over full intervals. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1520,5 +1544,6 @@
   "calibration_and_frames_run": "exp/probabilistic_verification/calibration_and_frames_20261128",
   "calibration_and_tracking_run": "exp/probabilistic_verification/calibration_and_tracking_20261128",
   "speech_errors_and_automatic_tracks_run": "exp/probabilistic_verification/speech_errors_and_automatic_tracks_20261128",
-  "relation_and_start_boxes_run": "exp/probabilistic_verification/relation_and_start_boxes_20261128"
+  "relation_and_start_boxes_run": "exp/probabilistic_verification/relation_and_start_boxes_20261128",
+  "retrieved_relations_and_tracking_run": "exp/probabilistic_verification/retrieved_relations_and_tracking_20261128"
 }
