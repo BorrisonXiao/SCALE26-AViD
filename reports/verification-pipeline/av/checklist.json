@@ -1574,45 +1574,73 @@
     {
       "id": 90,
       "title": "Check speech evidence before combining windows",
-      "status": "planned",
+      "status": "done",
       "items": [
         {
           "text": "Group heavily overlapping Whisper windows and calibrate on different recordings before pooling their scores. Goal is to keep the extra valid supports without counting the same words several times.",
-          "done": false
+          "done": true
         }
-      ]
+      ],
+      "note": "Grouping repeated Whisper words keeps 10 valid and accepts seven false at 0.50, compared with 11 and 11 for all windows. Separate cutoffs remove the observed advantage."
     },
     {
       "id": 91,
       "title": "Collect harder audio event candidates",
-      "status": "planned",
+      "status": "done",
       "items": [
         {
           "text": "Measure sound matching on the marked intervals against shorter or event-based proposals. Goal is to tell detection failures from timing failures before fitting a sound relation classifier.",
-          "done": false
+          "done": true
         }
-      ]
+      ],
+      "note": "Two-second CLAP gives both order decisions right on 28 of 48 pairs. One-second and onset windows give 17 and 15. Qwen at separate corpus cutoffs gives 14."
     },
     {
       "id": 92,
       "title": "Add claims with two necessary relations",
-      "status": "planned",
+      "status": "done",
       "items": [
         {
           "text": "Prepare checked forms for claims that require two predicates, including claims supported by different modalities. Goal is to test when a whole-claim label can teach more than the current small speech comparison.",
-          "done": false
+          "done": true
         }
-      ]
+      ],
+      "note": "DeepProbLog fits 136 two-predicate speech claims in 8.62 seconds. On the recent reserved split it accepts two of six supported claims and zero false. With local labels the counts are three and zero."
     },
     {
       "id": 93,
       "title": "Measure visual final proposal coverage",
-      "status": "planned",
+      "status": "done",
       "items": [
         {
           "text": "Check whether final proposals cover the target in each interval before spending more time on starting boxes. Goal is to focus the next comparison on the step that limits correct links.",
-          "done": false
+          "done": true
         }
+      ],
+      "note": "Raw final proposals cover nine of 23 visible targets. Six of the 14 missed targets link with marked endpoints. Thirteen intervals still fail even with both boxes marked."
+    },
+    {
+      "id": 94,
+      "title": "Validate speech and sound cutoffs on independent sources",
+      "status": "planned",
+      "items": [
+        "Freeze a new source split, then compare overlap grouping in speech and two-second CLAP and Qwen in sound. Goal is to measure the tradeoff between valid and false accepts before selecting a default."
+      ]
+    },
+    {
+      "id": 95,
+      "title": "Build conjunctions with marked speech, sound, or visual evidence",
+      "status": "planned",
+      "items": [
+        "Give each required part its own checked evidence and edit one part at a time. Goal is to test when mixed evidence and whole-claim labels can recover individual relations."
+      ]
+    },
+    {
+      "id": 96,
+      "title": "Test target-specific visual final proposals",
+      "status": "planned",
+      "items": [
+        "Keep fixed tracker points and compare generic final boxes with proposals conditioned on the target crop. Goal is to isolate proposal recovery from vote failures."
       ]
     },
     {
@@ -1626,7 +1654,7 @@
       ]
     }
   ],
-  "intro": "The four parallel experiments now have measured results. The current checklist prioritizes better evidence windows and a broader test of training with whole-claim labels.",
+  "intro": "The current report explains how evidence is selected and presents the four follow-up comparisons.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1722,5 +1750,6 @@
   "transcript_normalization_and_trackers_run": "exp/probabilistic_verification/transcript_normalization_and_trackers_20261128",
   "threshold_transfer_and_automatic_tracking_run": "exp/probabilistic_verification/threshold_transfer_and_automatic_tracking_20261128",
   "matched_speech_and_checked_endpoints_run": "exp/probabilistic_verification/matched_speech_and_checked_endpoints_20261129",
-  "parallel_training_pilot_run": "exp/probabilistic_verification/parallel_training_pilot_20261129"
+  "parallel_training_pilot_run": "exp/probabilistic_verification/parallel_training_pilot_20261129",
+  "evidence_selection_followup_run": "exp/probabilistic_verification/evidence_selection_followup_20261129"
 }

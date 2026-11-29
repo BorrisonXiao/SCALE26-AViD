@@ -7,6 +7,21 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Audited speech windows, tested grouping repeated words and measured final visual box coverage.",
+          "href": "#how-evidence-is-selected",
+          "label": "Evidence selection"
+        },
+        {
+          "text": "Compared two-second, one-second and onset windows for non-speech events with the same frozen classifier.",
+          "href": "#short-audio-windows",
+          "label": "Sound window comparison"
+        },
+        {
+          "text": "Trained DeepProbLog on 136 claims that each require two scoped relations.",
+          "href": "#two-predicate-training",
+          "label": "Two-predicate training"
+        },
+        {
           "text": "Reviewed 42 additional ICSI passages and compared supervised and claim-level training on reserved recordings.",
           "href": "#parallel-speech-results",
           "label": "Speech and claim-label training"
