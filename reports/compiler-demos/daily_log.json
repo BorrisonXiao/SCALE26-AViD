@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Compared frozen perception, local predicates and shared time on 24 new AV-SpeakerBench sources.",
+          "href": "#speaker-interval-evaluation",
+          "label": "Audiovisual inference comparison"
+        },
+        {
+          "text": "Recovered VideoCon clips from a public mirror and scored reviewed role and order contrasts.",
+          "href": "#videocon-binding-contrasts",
+          "label": "Visual relation benchmark"
+        },
+        {
           "text": "Built and ran a reviewed Charades test of swapped person–object assignments, and compared three forms of training supervision.",
           "href": "#external-visual-role-training",
           "label": "Charades role training"

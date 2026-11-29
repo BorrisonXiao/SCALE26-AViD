@@ -2,23 +2,43 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 99,
-      "title": "Test on independent published benchmarks",
-      "status": "preparation started",
+      "id": 100,
+      "title": "Test evidence quality on a larger external set",
+      "status": "planned",
       "items": [
         {
-          "text": "Run the same method and whole-claim baseline on the original AV-SpeakerBench questions about action and speech. Use audio-only, vision-only and text-only controls to test whether both streams are needed.",
+          "text": "Score visible actions with more temporal context while keeping speech windows short. Test on untouched sources to check whether coarse action windows caused misses.",
           "done": false
         },
         {
-          "text": "Obtain official VELOCITI access or prepare the human-reviewed VideoCon relation subset while keeping it held out. Measure success on harder, same-video role and reference contrasts.",
+          "text": "Use paired whole-caption controls in visual verification. Audit a larger set of unambiguous role swaps and preserve the original evaluation protocol to test whether gains generalize.",
           "done": false
         },
         {
-          "text": "Report the fraction of full claims compiled and compare exact local relation accuracy with whole-claim results. This shows whether correct verdicts came from correct evidence assignments.",
+          "text": "Track which correct guesses have matching evidence and how many model calls each method uses. This shows whether the method improves both verdicts and the evidence behind them.",
           "done": false
         }
       ]
+    },
+    {
+      "id": 99,
+      "title": "Test on independent published benchmarks",
+      "status": "external pilots complete",
+      "items": [
+        {
+          "text": "Compare whole-question, per-candidate, predicate, and temporal scoring on 24 new AV-SpeakerBench sources.",
+          "done": true
+        },
+        {
+          "text": "Recover VideoCon media from the mirror and test six role contrasts and three order contrasts.",
+          "done": true
+        },
+        {
+          "text": "Review proof timing and role assignments separately from whole-question decisions.",
+          "done": true
+        }
+      ],
+      "note": "The VELOCITI media gate is still active. The narrower pilot clips and reference windows are supplementary diagnostics."
     },
     {
       "id": 98,
@@ -1815,5 +1835,6 @@
   "parallel_training_pilot_run": "exp/probabilistic_verification/parallel_training_pilot_20261129",
   "evidence_selection_followup_run": "exp/probabilistic_verification/evidence_selection_followup_20261129",
   "fixed_clips_and_partial_labels_run": "exp/probabilistic_verification/fixed_clips_and_partial_labels_20261129",
-  "short_clip_benchmarks_run": "exp/probabilistic_verification/short_clip_benchmarks_20261129"
+  "short_clip_benchmarks_run": "exp/probabilistic_verification/short_clip_benchmarks_20261129",
+  "external_binding_run": "exp/probabilistic_verification/external_binding_20261129"
 }

@@ -1,0 +1,999 @@
+{
+  "av": {
+    "summary": {
+      "audiovisual": {
+        "correct": 12,
+        "total": 24,
+        "ties": 0,
+        "correct_without_tie": 12
+      },
+      "visual_only": {
+        "correct": 11,
+        "total": 24,
+        "ties": 1,
+        "correct_without_tie": 11
+      },
+      "audio_only": {
+        "correct": 9,
+        "total": 24,
+        "ties": 1,
+        "correct_without_tie": 9
+      },
+      "text_only": {
+        "correct": 9,
+        "total": 24,
+        "ties": 0,
+        "correct_without_tie": 9
+      },
+      "independent": {
+        "correct": 15,
+        "total": 24,
+        "ties": 0,
+        "correct_without_tie": 15
+      },
+      "shared_interval": {
+        "correct": 15,
+        "total": 24,
+        "ties": 0,
+        "correct_without_tie": 15
+      },
+      "complete_claims": {
+        "correct": 9,
+        "total": 24,
+        "ties": 0,
+        "correct_without_tie": 9
+      },
+      "full_clip_components": {
+        "correct": 13,
+        "total": 24,
+        "ties": 0,
+        "correct_without_tie": 13
+      }
+    },
+    "by_task": {
+      "speech": {
+        "audiovisual": {
+          "correct": 4,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 4
+        },
+        "visual_only": {
+          "correct": 3,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 3
+        },
+        "audio_only": {
+          "correct": 4,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 4
+        },
+        "text_only": {
+          "correct": 3,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 3
+        },
+        "independent": {
+          "correct": 7,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 7
+        },
+        "shared_interval": {
+          "correct": 8,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 8
+        },
+        "complete_claims": {
+          "correct": 5,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 5
+        },
+        "full_clip_components": {
+          "correct": 4,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 4
+        }
+      },
+      "action": {
+        "audiovisual": {
+          "correct": 8,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 8
+        },
+        "visual_only": {
+          "correct": 8,
+          "total": 12,
+          "ties": 1,
+          "correct_without_tie": 8
+        },
+        "audio_only": {
+          "correct": 5,
+          "total": 12,
+          "ties": 1,
+          "correct_without_tie": 5
+        },
+        "text_only": {
+          "correct": 6,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 6
+        },
+        "independent": {
+          "correct": 8,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 8
+        },
+        "shared_interval": {
+          "correct": 7,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 7
+        },
+        "complete_claims": {
+          "correct": 4,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 4
+        },
+        "full_clip_components": {
+          "correct": 9,
+          "total": 12,
+          "ties": 0,
+          "correct_without_tie": 9
+        }
+      }
+    },
+    "paired": {
+      "audiovisual": {
+        "only_shared_interval": 6,
+        "only_comparison": 3
+      },
+      "independent": {
+        "only_shared_interval": 1,
+        "only_comparison": 1
+      }
+    },
+    "timing": [
+      {
+        "source": "6e55W8bJlB0",
+        "shared_windows": [
+          5,
+          6
+        ],
+        "note": "The man in black hugs the woman near the end. The man in blue asks a question while they embrace. Other speakers say a plausible answer option earlier.",
+        "alternative_occurs": true,
+        "id": "0c216fec-e5aa-4e1b-8ead-0fb0ace5b921",
+        "predicted_window": 6,
+        "anchor_window": 6,
+        "option_window": 6,
+        "aligned": true,
+        "predictions": {
+          "audiovisual": "C",
+          "visual_only": "A",
+          "audio_only": "C",
+          "text_only": "C",
+          "independent": "D",
+          "shared_interval": "D",
+          "complete_claims": "B",
+          "full_clip_components": "B"
+        },
+        "answer": "D"
+      },
+      {
+        "source": "wL4ic2yobEM",
+        "shared_windows": [
+          3,
+          4
+        ],
+        "note": "The woman lifts the lid while repeating the food name. The overlay spells out the food name. Other offered phrases occur at other points in the clip.",
+        "alternative_occurs": true,
+        "id": "1006dbd0-c9cb-4970-abc7-695f029ef6e3",
+        "predicted_window": 3,
+        "anchor_window": 5,
+        "option_window": 3,
+        "aligned": true,
+        "predictions": {
+          "audiovisual": "B",
+          "visual_only": "C",
+          "audio_only": "B",
+          "text_only": "C",
+          "independent": "A",
+          "shared_interval": "A",
+          "complete_claims": "B",
+          "full_clip_components": "A"
+        },
+        "answer": "A"
+      },
+      {
+        "source": "YW5DO31IM2A",
+        "shared_windows": [
+          5,
+          6
+        ],
+        "note": "The man in white runs a hand through his hair as he comments on the wind. The transcript is approximate.",
+        "alternative_occurs": false,
+        "id": "19bff7fc-c50f-46f3-8e13-ece8756aa4b3",
+        "predicted_window": 6,
+        "anchor_window": 6,
+        "option_window": 6,
+        "aligned": true,
+        "predictions": {
+          "audiovisual": "B",
+          "visual_only": "C",
+          "audio_only": "B",
+          "text_only": "B",
+          "independent": "B",
+          "shared_interval": "B",
+          "complete_claims": "B",
+          "full_clip_components": "B"
+        },
+        "answer": "B"
+      },
+      {
+        "source": "3B_rRmkbA9I",
+        "shared_windows": [
+          4,
+          5
+        ],
+        "note": "The man looks down and nods near the spoken instruction. A coin also appears on the counter earlier in the clip.",
+        "alternative_occurs": false,
+        "id": "15d061b5-e35f-41a5-98dd-1828d81dd649",
+        "predicted_window": 5,
+        "anchor_window": 3,
+        "option_window": 4,
+        "aligned": true,
+        "predictions": {
+          "audiovisual": "B",
+          "visual_only": "B",
+          "audio_only": "D",
+          "text_only": "D",
+          "independent": "A",
+          "shared_interval": "A",
+          "complete_claims": "A",
+          "full_clip_components": "A"
+        },
+        "answer": "D"
+      },
+      {
+        "source": "Lhpu3GdlV3w",
+        "shared_windows": [
+          4
+        ],
+        "note": "The camera turns from the sofa to the woman in black. She gestures at the chair arm as she speaks.",
+        "alternative_occurs": false,
+        "id": "1b27f534-bfca-44eb-b1e6-3e99fa5cd0f2",
+        "predicted_window": 4,
+        "anchor_window": 4,
+        "option_window": 4,
+        "aligned": true,
+        "predictions": {
+          "audiovisual": "C",
+          "visual_only": "C",
+          "audio_only": "C",
+          "text_only": "C",
+          "independent": "C",
+          "shared_interval": "C",
+          "complete_claims": "C",
+          "full_clip_components": "C"
+        },
+        "answer": "C"
+      },
+      {
+        "source": "4Wu598ENenk",
+        "shared_windows": [
+          3
+        ],
+        "note": "The man with long hair is handling the black bag as he comments on the room. He takes a bowling ball out later.",
+        "alternative_occurs": true,
+        "id": "3a0c27db-8198-4937-b1ae-302ab5ef4a7a",
+        "predicted_window": 3,
+        "anchor_window": 3,
+        "option_window": 3,
+        "aligned": true,
+        "predictions": {
+          "audiovisual": "C",
+          "visual_only": "C",
+          "audio_only": "A",
+          "text_only": "A",
+          "independent": "C",
+          "shared_interval": "C",
+          "complete_claims": "D",
+          "full_clip_components": "C"
+        },
+        "answer": "C"
+      }
+    ],
+    "logic_checks": 288,
+    "compiled_candidate_sources": {
+      "speech": 30,
+      "action": 16
+    },
+    "model": "Qwen2.5-Omni-7B",
+    "windows": 6,
+    "frames_per_window": 2
+  },
+  "example": {
+    "scores": [
+      {
+        "start": 0.0,
+        "end": 2.3283291631915484,
+        "action": 0.012338701528474622,
+        "speech": 0.022199754945463814
+      },
+      {
+        "start": 2.3283291631915484,
+        "end": 4.656658326383097,
+        "action": 0.03074085619514343,
+        "speech": 0.037257668751321686
+      },
+      {
+        "start": 4.656658326383097,
+        "end": 6.984987489574645,
+        "action": 0.02576591697509293,
+        "speech": 0.20580291650239768
+      },
+      {
+        "start": 6.984987489574645,
+        "end": 9.313316652766193,
+        "action": 0.02280739301687775,
+        "speech": 0.0628900132458675
+      },
+      {
+        "start": 9.313316652766193,
+        "end": 11.641645815957741,
+        "action": 0.017852480905411562,
+        "speech": 0.7978758535994054
+      },
+      {
+        "start": 11.641645815957741,
+        "end": 13.96997497914929,
+        "action": 0.12530251292436217,
+        "speech": 0.880594387980004
+      }
+    ],
+    "verdicts": {
+      "audiovisual": "C",
+      "visual_only": "A",
+      "audio_only": "C",
+      "text_only": "C",
+      "independent": "D",
+      "shared_interval": "D",
+      "complete_claims": "B",
+      "full_clip_components": "B"
+    },
+    "answer": "D",
+    "review": "The man in black hugs the woman near the end. The man in blue asks a question while they embrace. Other speakers say a plausible answer option earlier."
+  },
+  "visual": {
+    "rows": [
+      {
+        "id": "19",
+        "kind": "role",
+        "form": {
+          "kind": "role",
+          "questions": [
+            [
+              "What color are the woman’s clothes?",
+              "Black",
+              "White"
+            ],
+            [
+              "What color is the plain background?",
+              "White",
+              "Black"
+            ]
+          ]
+        },
+        "review": "The bottle is held up in front of a light background. The swapped colors are both present.",
+        "scores": {
+          "whole": [
+            0.9998297713471924,
+            2.7833519268629413e-06
+          ],
+          "text_only": [
+            0.7799784581409568,
+            0.49999205394307694
+          ],
+          "paired_whole": [
+            0.9998274638063227,
+            3.7321338705299255e-06
+          ],
+          "structured": [
+            0.9994552740307339,
+            1.0487480721908216e-10
+          ]
+        },
+        "start": 0.0,
+        "end": 17.0,
+        "local": [
+          [
+            0.9994608789852953,
+            3.539157892075045e-05,
+            0.0005037294357839623
+          ],
+          [
+            0.9999943920220595,
+            2.963270089080995e-06,
+            2.6447078515097004e-06
+          ]
+        ]
+      },
+      {
+        "id": "25",
+        "kind": "order",
+        "form": {
+          "kind": "order",
+          "events": [
+            "A landscape is shown without a person walking on the rail",
+            "A person is balancing or walking on the rail"
+          ]
+        },
+        "review": "The landscape shot precedes the person balancing on the rail.",
+        "scores": {
+          "whole": [
+            0.0014119715749110774,
+            0.0001450921983965236
+          ],
+          "text_only": [
+            0.6844742882532301,
+            0.16234637769443241
+          ],
+          "paired_whole": [
+            0.047976623312562396,
+            0.00013581297666316388
+          ],
+          "structured": [
+            0.9630833231476588,
+            0.17684570168619726
+          ],
+          "independent": [
+            0.9632004444431911,
+            0.9632004444431911
+          ]
+        },
+        "start": 16.0,
+        "end": 31.5,
+        "local": [
+          [
+            [
+              0.9993820870548074,
+              0.0005210986477926671,
+              9.681429740004328e-05
+            ],
+            [
+              0.002961001540050563,
+              0.3643050846292234,
+              0.632733913830726
+            ]
+          ],
+          [
+            [
+              0.9985932822386172,
+              0.0012690518778826578,
+              0.00013766588350025497
+            ],
+            [
+              0.2541022557888273,
+              0.7345198314017278,
+              0.011377912809444973
+            ]
+          ],
+          [
+            [
+              0.4881758457791925,
+              0.39920011427178065,
+              0.11262403994902699
+            ],
+            [
+              0.28271511091701595,
+              0.706672045990655,
+              0.010612843092328943
+            ]
+          ],
+          [
+            [
+              0.14770190550511914,
+              0.8497752788662706,
+              0.00252281562861024
+            ],
+            [
+              0.9310149248019359,
+              0.05949385922393186,
+              0.009491215974132107
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "498",
+        "kind": "order",
+        "form": {
+          "kind": "order",
+          "events": [
+            "A woman handles or consults a cookbook",
+            "A woman gathers the cooking ingredients"
+          ]
+        },
+        "review": "The released explanation treats the cookbook event as preceding ingredient collection.",
+        "scores": {
+          "whole": [
+            0.9999842702478415,
+            0.3704277205526954
+          ],
+          "text_only": [
+            0.38018361870673467,
+            0.11231289904287999
+          ],
+          "paired_whole": [
+            0.9999250907033368,
+            5.829029691860952e-05
+          ],
+          "structured": [
+            0.693928670832226,
+            0.06051150582178638
+          ],
+          "independent": [
+            0.694027577691277,
+            0.694027577691277
+          ]
+        },
+        "start": 4.0,
+        "end": 14.0,
+        "local": [
+          [
+            [
+              0.9994427744328029,
+              0.00031957684974068815,
+              0.00023764871745641242
+            ],
+            [
+              0.0002310672195088074,
+              0.14062492743122082,
+              0.8591440053492703
+            ]
+          ],
+          [
+            [
+              0.9994970649963808,
+              0.0002533170534239376,
+              0.0002496179501953603
+            ],
+            [
+              0.1417691721294328,
+              0.012746316638241143,
+              0.8454845112323259
+            ]
+          ],
+          [
+            [
+              0.42507243568655995,
+              0.03815184071722115,
+              0.536775723596219
+            ],
+            [
+              0.3990892314521277,
+              0.008326453772670292,
+              0.592584314775202
+            ]
+          ],
+          [
+            [
+              7.610573164852759e-05,
+              0.2513634574717882,
+              0.7485604367965631
+            ],
+            [
+              0.4065715113886486,
+              0.030542758617019803,
+              0.5628857299943315
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "1106",
+        "kind": "order",
+        "form": {
+          "kind": "order",
+          "events": [
+            "A man exhales smoke",
+            "The man who exhales the smoke moves away from the camera"
+          ]
+        },
+        "review": "The man bends toward the camera, exhales, and pulls away.",
+        "scores": {
+          "whole": [
+            0.8482852082173076,
+            0.00020029831599913873
+          ],
+          "text_only": [
+            0.19207682396186268,
+            9.730570644754501e-05
+          ],
+          "paired_whole": [
+            0.02560868606935704,
+            0.003294065841752496
+          ],
+          "structured": [
+            0.09989672517304006,
+            1.2508978225006468e-06
+          ],
+          "independent": [
+            0.09991781312937337,
+            0.09991781312937337
+          ]
+        },
+        "start": 0.0,
+        "end": 2.7,
+        "local": [
+          [
+            [
+              0.9982339313482063,
+              0.0006733833603655265,
+              0.0010926852914282736
+            ],
+            [
+              2.3470418056255785e-05,
+              0.998328496129847,
+              0.001648033452096776
+            ]
+          ],
+          [
+            [
+              3.2740142746950614e-05,
+              0.023859422754327116,
+              0.976107837102926
+            ],
+            [
+              0.010341972319170986,
+              0.7425693962526575,
+              0.2470886314281715
+            ]
+          ],
+          [
+            [
+              4.533473926905789e-06,
+              0.11141077317433797,
+              0.8885846933517351
+            ],
+            [
+              0.0812972014177853,
+              0.10705485736078585,
+              0.8116479412214288
+            ]
+          ],
+          [
+            [
+              1.3247556910109801e-05,
+              0.13463490987822627,
+              0.8653518425648636
+            ],
+            [
+              0.01020131961509492,
+              0.07812682656147193,
+              0.9116718538234331
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "1204",
+        "kind": "role",
+        "form": {
+          "kind": "role",
+          "questions": [
+            [
+              "Which animal does the man ride?",
+              "A horse",
+              "A calf"
+            ],
+            [
+              "Which animal does the man rope?",
+              "A calf",
+              "A horse"
+            ]
+          ]
+        },
+        "review": "The two animals are visible in the rodeo. The rope and calf are small in the image.",
+        "scores": {
+          "whole": [
+            0.8861288135723024,
+            0.0002936186936340553
+          ],
+          "text_only": [
+            0.42335540999432464,
+            0.0029593310598926524
+          ],
+          "paired_whole": [
+            0.888579656452456,
+            1.9755243699943986e-05
+          ],
+          "structured": [
+            0.9491846488378057,
+            1.482151603611801e-08
+          ]
+        },
+        "start": 0.0,
+        "end": 9.0,
+        "local": [
+          [
+            0.9996234312452592,
+            7.822673756504778e-05,
+            0.0002983420171758775
+          ],
+          [
+            0.9495422167679477,
+            0.0001894686714219438,
+            0.050268314560630356
+          ]
+        ]
+      },
+      {
+        "id": "1307",
+        "kind": "role",
+        "form": {
+          "kind": "role",
+          "questions": [
+            [
+              "Who hits the ball as the rest of the people watch?",
+              "A single player",
+              "The group of people"
+            ]
+          ]
+        },
+        "review": "The clip contains a game with one batter visible at a time and other players nearby.",
+        "scores": {
+          "whole": [
+            0.019523365637624985,
+            0.6827467346730749
+          ],
+          "text_only": [
+            0.6043088655687576,
+            0.4559639123537668
+          ],
+          "paired_whole": [
+            0.012816596930376062,
+            0.41193196497543577
+          ],
+          "structured": [
+            0.997614018167235,
+            0.000974441661002
+          ]
+        },
+        "start": 4.0,
+        "end": 17.0,
+        "local": [
+          [
+            0.9976140181672355,
+            0.0009744416610015664,
+            0.0014115401717629673
+          ]
+        ]
+      },
+      {
+        "id": "694",
+        "kind": "role",
+        "form": {
+          "kind": "role",
+          "questions": [
+            [
+              "Who appears to give instruction to the other person?",
+              "The man in white",
+              "The young tennis player in blue"
+            ]
+          ]
+        },
+        "review": "The adult demonstrates equipment and gestures to the young player. The target is the direction of instruction.",
+        "scores": {
+          "whole": [
+            0.9993235121353721,
+            0.0011144143862617598
+          ],
+          "text_only": [
+            0.047881234753481244,
+            0.009051840276726753
+          ],
+          "paired_whole": [
+            0.9974561340645985,
+            0.0001694347478817552
+          ],
+          "structured": [
+            0.999994383792175,
+            1.774944791e-06
+          ]
+        },
+        "start": 0.0,
+        "end": 11.0,
+        "local": [
+          [
+            0.999994383792175,
+            1.7749447913586423e-06,
+            3.841263033631515e-06
+          ]
+        ]
+      },
+      {
+        "id": "785",
+        "kind": "role",
+        "form": {
+          "kind": "role",
+          "questions": [
+            [
+              "Which one pursues the other?",
+              "The bull pursues the horse and rider",
+              "The horse and rider pursue the bull"
+            ]
+          ]
+        },
+        "review": "The bull runs toward the horse. The rider pulls away.",
+        "scores": {
+          "whole": [
+            0.49784212099543484,
+            0.8344214631373725
+          ],
+          "text_only": [
+            0.00021766659536862074,
+            0.014713039282622622
+          ],
+          "paired_whole": [
+            0.37367640408679104,
+            0.575399136494729
+          ],
+          "structured": [
+            0.717504435516927,
+            0.282486370692731
+          ]
+        },
+        "start": 6.0,
+        "end": 16.0,
+        "local": [
+          [
+            0.7175044355169266,
+            0.28248637069273064,
+            9.193790342768055e-06
+          ]
+        ]
+      },
+      {
+        "id": "1397",
+        "kind": "role",
+        "form": {
+          "kind": "role",
+          "questions": [
+            [
+              "Which group follows the other?",
+              "The group follows the two men",
+              "The two men follow the group"
+            ]
+          ]
+        },
+        "review": "The two men are at the front while several people walk behind them.",
+        "scores": {
+          "whole": [
+            0.9743456897099356,
+            0.6723647594669626
+          ],
+          "text_only": [
+            0.0020377286145243263,
+            0.030627708314468257
+          ],
+          "paired_whole": [
+            0.012379654675874709,
+            0.22171823125168388
+          ],
+          "structured": [
+            0.965045488733369,
+            0.026933894771804
+          ]
+        },
+        "start": 17.0,
+        "end": 26.0,
+        "local": [
+          [
+            0.9650454887333688,
+            0.026933894771804454,
+            0.008020616494826572
+          ]
+        ]
+      }
+    ],
+    "by_kind": {
+      "role": {
+        "whole": {
+          "total": 6,
+          "valid": 4,
+          "false": 3,
+          "both": 3,
+          "ranked": 4
+        },
+        "paired_whole": {
+          "total": 6,
+          "valid": 3,
+          "false": 1,
+          "both": 3,
+          "ranked": 3
+        },
+        "text_only": {
+          "total": 6,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 4
+        },
+        "independent": {
+          "total": 0,
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 0
+        },
+        "structured": {
+          "total": 6,
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 6
+        }
+      },
+      "order": {
+        "whole": {
+          "total": 3,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 3
+        },
+        "paired_whole": {
+          "total": 3,
+          "valid": 1,
+          "false": 0,
+          "both": 1,
+          "ranked": 3
+        },
+        "text_only": {
+          "total": 3,
+          "valid": 1,
+          "false": 0,
+          "both": 1,
+          "ranked": 3
+        },
+        "independent": {
+          "total": 3,
+          "valid": 2,
+          "false": 2,
+          "both": 0,
+          "ranked": 0
+        },
+        "structured": {
+          "total": 3,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 3
+        }
+      }
+    },
+    "excluded": [],
+    "role_choices": {
+      "correct": 8,
+      "total": 8
+    },
+    "measured_programs": 24,
+    "model": "Qwen3-VL-8B-Instruct"
+  },
+  "downloads": {
+    "release_pairs": 570,
+    "shortlist": 23,
+    "matched_mirror": 23
+  },
+  "tests": 765
+}
