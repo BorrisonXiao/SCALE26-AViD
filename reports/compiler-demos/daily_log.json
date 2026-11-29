@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Documented how natural claims, captions and question options enter the verifier and tested shorter local prompts.",
+          "href": "#inputs-and-evidence",
+          "label": "Dataset inputs and local predicate prompts"
+        },
+        {
+          "text": "Audited subject and pronoun resolution and compared both visual scorers with the same six-frame budget.",
+          "href": "#caption-reference-resolution",
+          "label": "Caption compilation and equal frame budgets"
+        },
+        {
           "text": "Compared frozen Omni and Qwen3-VL with identical target windows and additional adjacent frames.",
           "href": "#visual-scorer-comparison",
           "label": "Visual scorer and context"

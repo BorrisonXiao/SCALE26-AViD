@@ -1,0 +1,1986 @@
+{
+  "predicates": {
+    "model": {
+      "model": "Qwen3-VL-8B-Instruct",
+      "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+      "versions": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6"
+      }
+    },
+    "metrics": {
+      "all_compiled": {
+        "automatic": {
+          "total": 24,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20
+        },
+        "arguments": {
+          "total": 24,
+          "valid": 10,
+          "false": 2,
+          "both": 8,
+          "ranked": 21
+        },
+        "referring_phrase": {
+          "total": 24,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20
+        },
+        "whole": {
+          "total": 24,
+          "valid": 12,
+          "false": 5,
+          "both": 9,
+          "ranked": 16
+        },
+        "paired_whole": {
+          "total": 24,
+          "valid": 10,
+          "false": 1,
+          "both": 10,
+          "ranked": 18
+        }
+      },
+      "decomposed": {
+        "automatic": {
+          "total": 17,
+          "valid": 3,
+          "false": 0,
+          "both": 3,
+          "ranked": 14
+        },
+        "arguments": {
+          "total": 17,
+          "valid": 4,
+          "false": 0,
+          "both": 4,
+          "ranked": 15
+        },
+        "referring_phrase": {
+          "total": 17,
+          "valid": 3,
+          "false": 0,
+          "both": 3,
+          "ranked": 14
+        },
+        "whole": {
+          "total": 17,
+          "valid": 6,
+          "false": 3,
+          "both": 5,
+          "ranked": 10
+        },
+        "paired_whole": {
+          "total": 17,
+          "valid": 6,
+          "false": 1,
+          "both": 6,
+          "ranked": 13
+        }
+      },
+      "checked_references": {
+        "automatic": {
+          "total": 3,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 3
+        },
+        "arguments": {
+          "total": 3,
+          "valid": 3,
+          "false": 0,
+          "both": 3,
+          "ranked": 3
+        },
+        "referring_phrase": {
+          "total": 3,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 3
+        },
+        "whole": {
+          "total": 3,
+          "valid": 3,
+          "false": 1,
+          "both": 2,
+          "ranked": 3
+        },
+        "paired_whole": {
+          "total": 3,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 3
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "1489",
+        "scores": {
+          "automatic": [
+            0.41272919761196364,
+            0.008987343552243936
+          ],
+          "whole": [
+            0.9534279311661518,
+            0.44573666455456595
+          ],
+          "paired_whole": [
+            0.930653402331579,
+            0.05961512593178573
+          ],
+          "arguments": [
+            0.5045354256347634,
+            0.030403502148145866
+          ],
+          "referring_phrase": [
+            0.39447630272332096,
+            0.020855056312871836
+          ]
+        },
+        "changes": {
+          "arguments": [
+            {
+              "arm": 0,
+              "probe": "[\"Two of the boys pick the little girl up.\",-1]",
+              "prompt": "Do the supplied frames support this statement? Two of the boys pick the little girl up. Evaluate only this statement. Its grammatical roles are subject = Two of the boys, object = the little girl.",
+              "before": 0.9995147364402976,
+              "after": 0.9984939120142122
+            },
+            {
+              "arm": 0,
+              "probe": "[\"Two of the boys prop her on the shoulders of the boy wearing a white t-shirt.\",-1]",
+              "prompt": "Do the supplied frames support this statement? Two of the boys prop her on the shoulders of the boy wearing a white t-shirt. Evaluate only this statement. Its grammatical roles are subject = Two of the boys, object = her.",
+              "before": 0.4129295772885449,
+              "after": 0.5052964465421617
+            },
+            {
+              "arm": 1,
+              "probe": "[\"Two of the boys pick the little girl up.\",-1]",
+              "prompt": "Do the supplied frames support this statement? Two of the boys pick the little girl up. Evaluate only this statement. Its grammatical roles are subject = Two of the boys, object = the little girl.",
+              "before": 0.9995147364402976,
+              "after": 0.9984939120142122
+            },
+            {
+              "arm": 1,
+              "probe": "[\"Two of the boys prop her on the shoulders of the boy wearing a blue polo shirt.\",-1]",
+              "prompt": "Do the supplied frames support this statement? Two of the boys prop her on the shoulders of the boy wearing a blue polo shirt. Evaluate only this statement. Its grammatical roles are subject = Two of the boys, object = her.",
+              "before": 0.008991706899942123,
+              "after": 0.030449361565774637
+            }
+          ],
+          "referring_phrase": [
+            {
+              "arm": 0,
+              "probe": "[\"Two of the boys prop her on the shoulders of the boy wearing a white t-shirt.\",-1]",
+              "prompt": "Do the supplied frames support this statement? Two of the boys prop her on the shoulders of the boy wearing a white t-shirt. In this statement, “her” refers to “the little girl”. Evaluate only this statement.",
+              "before": 0.4129295772885449,
+              "after": 0.3946678206348622
+            },
+            {
+              "arm": 1,
+              "probe": "[\"Two of the boys prop her on the shoulders of the boy wearing a blue polo shirt.\",-1]",
+              "prompt": "Do the supplied frames support this statement? Two of the boys prop her on the shoulders of the boy wearing a blue polo shirt. In this statement, “her” refers to “the little girl”. Evaluate only this statement.",
+              "before": 0.008991706899942123,
+              "after": 0.020865181425083628
+            }
+          ]
+        }
+      },
+      {
+        "id": "1354",
+        "scores": {
+          "automatic": [
+            0.9058282214124979,
+            0.0060885570580462255
+          ],
+          "whole": [
+            0.9903824001958088,
+            0.9832936266559748
+          ],
+          "paired_whole": [
+            0.4989553546525843,
+            0.4886971392695272
+          ],
+          "arguments": [
+            0.6257181578415816,
+            0.0008213118590024836
+          ],
+          "referring_phrase": [
+            0.9729664361253988,
+            0.005436732374460336
+          ]
+        },
+        "changes": {
+          "arguments": [
+            {
+              "arm": 0,
+              "probe": "[\"The toddler picks up a blue bucket.\",-1]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks up a blue bucket. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = a blue bucket.",
+              "before": 0.987913868953658,
+              "after": 0.9412272549761231
+            },
+            {
+              "arm": 0,
+              "probe": "[\"The toddler places it upside down on the sand.\",-1]",
+              "prompt": "Do the supplied frames support this statement? The toddler places it upside down on the sand. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = it.",
+              "before": 0.9169101172472647,
+              "after": 0.6647896717115941
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler places a blue bucket upside down in the sand.\",0]",
+              "prompt": "Do the supplied frames support this statement? The toddler places a blue bucket upside down in the sand. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = a blue bucket.",
+              "before": 0.2710258697056183,
+              "after": 0.39406148311627104
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler places a blue bucket upside down in the sand.\",1]",
+              "prompt": "Do the supplied frames support this statement? The toddler places a blue bucket upside down in the sand. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = a blue bucket.",
+              "before": 0.9978853719641414,
+              "after": 0.9984125800977188
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler places a blue bucket upside down in the sand.\",2]",
+              "prompt": "Do the supplied frames support this statement? The toddler places a blue bucket upside down in the sand. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = a blue bucket.",
+              "before": 0.9693468054657473,
+              "after": 0.8897227696113896
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler places a blue bucket upside down in the sand.\",3]",
+              "prompt": "Do the supplied frames support this statement? The toddler places a blue bucket upside down in the sand. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = a blue bucket.",
+              "before": 0.8960209253248668,
+              "after": 0.46923499108351974
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",0]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = it.",
+              "before": 0.4003781907760739,
+              "after": 0.0740135246387357
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",1]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = it.",
+              "before": 0.018507862926117828,
+              "after": 0.0016694436408357684
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",2]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = it.",
+              "before": 0.0003854270095079822,
+              "after": 6.814325362240872e-05
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",3]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. Evaluate only this statement. Its grammatical roles are subject = The toddler, object = it.",
+              "before": 0.0006933239092008156,
+              "after": 9.549499173924436e-05
+            }
+          ],
+          "referring_phrase": [
+            {
+              "arm": 0,
+              "probe": "[\"The toddler places it upside down on the sand.\",-1]",
+              "prompt": "Do the supplied frames support this statement? The toddler places it upside down on the sand. In this statement, “it” refers to “a blue bucket”. Evaluate only this statement.",
+              "before": 0.9169101172472647,
+              "after": 0.984869700387858
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",0]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. In this statement, “it” refers to “a blue bucket”. Evaluate only this statement.",
+              "before": 0.4003781907760739,
+              "after": 0.9658458288531087
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",1]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. In this statement, “it” refers to “a blue bucket”. Evaluate only this statement.",
+              "before": 0.018507862926117828,
+              "after": 0.018289434822913286
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",2]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. In this statement, “it” refers to “a blue bucket”. Evaluate only this statement.",
+              "before": 0.0003854270095079822,
+              "after": 0.0003639130355228206
+            },
+            {
+              "arm": 1,
+              "probe": "[\"The toddler picks it up.\",3]",
+              "prompt": "Do the supplied frames support this statement? The toddler picks it up. In this statement, “it” refers to “a blue bucket”. Evaluate only this statement.",
+              "before": 0.0006933239092008156,
+              "after": 0.00011891226784324681
+            }
+          ]
+        }
+      },
+      {
+        "id": "995",
+        "scores": {
+          "automatic": [
+            0.986202005251907,
+            7.22546341293828e-05
+          ],
+          "whole": [
+            0.9992450394683963,
+            0.003957067983920512
+          ],
+          "paired_whole": [
+            0.7160264633298135,
+            0.2774235123092244
+          ],
+          "arguments": [
+            0.9355040546731374,
+            0.0005296497828017804
+          ],
+          "referring_phrase": [
+            0.9982023117646563,
+            0.00033326301219494095
+          ]
+        },
+        "changes": {
+          "arguments": [
+            {
+              "arm": 0,
+              "probe": "[\"A lady with brown hair walks in front of the camera.\",-1]",
+              "prompt": "Do the supplied frames support this statement? A lady with brown hair walks in front of the camera. Evaluate only this statement. Its grammatical roles are subject = A lady with brown hair.",
+              "before": 0.9994565401765181,
+              "after": 0.9996814050422425
+            },
+            {
+              "arm": 0,
+              "probe": "[\"A man with gray hair joins her.\",-1]",
+              "prompt": "Do the supplied frames support this statement? A man with gray hair joins her. Evaluate only this statement. Its grammatical roles are subject = a man with gray hair, object = her.",
+              "before": 0.9867382578513423,
+              "after": 0.9358021965344122
+            },
+            {
+              "arm": 1,
+              "probe": "[\"A lady with brown hair walks in front of the camera.\",-1]",
+              "prompt": "Do the supplied frames support this statement? A lady with brown hair walks in front of the camera. Evaluate only this statement. Its grammatical roles are subject = A lady with brown hair.",
+              "before": 0.9994565401765181,
+              "after": 0.9996814050422425
+            },
+            {
+              "arm": 1,
+              "probe": "[\"A man with brown hair joins her.\",-1]",
+              "prompt": "Do the supplied frames support this statement? A man with brown hair joins her. Evaluate only this statement. Its grammatical roles are subject = a man with brown hair, object = her.",
+              "before": 7.229392297236074e-05,
+              "after": 0.0005298185803299015
+            }
+          ],
+          "referring_phrase": [
+            {
+              "arm": 0,
+              "probe": "[\"A man with gray hair joins her.\",-1]",
+              "prompt": "Do the supplied frames support this statement? A man with gray hair joins her. In this statement, “her” refers to “a lady with brown hair”. Evaluate only this statement.",
+              "before": 0.9867382578513423,
+              "after": 0.998745089594751
+            },
+            {
+              "arm": 1,
+              "probe": "[\"A man with brown hair joins her.\",-1]",
+              "prompt": "Do the supplied frames support this statement? A man with brown hair joins her. In this statement, “her” refers to “a lady with brown hair”. Evaluate only this statement.",
+              "before": 7.229392297236074e-05,
+              "after": 0.00033344422573543383
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "compiler": {
+    "summary": {
+      "diagnostic all": {
+        "pairs": 39,
+        "captions": 78,
+        "transitions": {
+          "refused to compiled": 8,
+          "compiled to compiled": 61,
+          "refused to refused": 9
+        },
+        "before": {
+          "compiled": 61,
+          "both_compiled": 29,
+          "decomposed": 42,
+          "explicit_temporal": 23
+        },
+        "after": {
+          "compiled": 69,
+          "both_compiled": 34,
+          "decomposed": 50,
+          "explicit_temporal": 30
+        }
+      },
+      "diagnostic scored": {
+        "pairs": 31,
+        "captions": 62,
+        "transitions": {
+          "refused to compiled": 6,
+          "compiled to compiled": 50,
+          "refused to refused": 6
+        },
+        "before": {
+          "compiled": 50,
+          "both_compiled": 24,
+          "decomposed": 32,
+          "explicit_temporal": 15
+        },
+        "after": {
+          "compiled": 56,
+          "both_compiled": 28,
+          "decomposed": 38,
+          "explicit_temporal": 20
+        }
+      },
+      "disjoint text": {
+        "pairs": 48,
+        "captions": 96,
+        "transitions": {
+          "refused to refused": 52,
+          "refused to compiled": 8,
+          "compiled to compiled": 36
+        },
+        "before": {
+          "compiled": 36,
+          "both_compiled": 14,
+          "decomposed": 9,
+          "explicit_temporal": 5
+        },
+        "after": {
+          "compiled": 44,
+          "both_compiled": 18,
+          "decomposed": 17,
+          "explicit_temporal": 13
+        }
+      },
+      "nonfinite temporal": {
+        "pairs": 16,
+        "captions": 32,
+        "transitions": {
+          "refused to refused": 21,
+          "refused to compiled": 6,
+          "compiled to compiled": 5
+        },
+        "before": {
+          "compiled": 5,
+          "both_compiled": 0,
+          "decomposed": 2,
+          "explicit_temporal": 1
+        },
+        "after": {
+          "compiled": 11,
+          "both_compiled": 3,
+          "decomposed": 8,
+          "explicit_temporal": 7
+        }
+      },
+      "third-person subject pronoun": {
+        "pairs": 16,
+        "captions": 32,
+        "transitions": {
+          "refused to refused": 24,
+          "compiled to compiled": 6,
+          "refused to compiled": 2
+        },
+        "before": {
+          "compiled": 6,
+          "both_compiled": 2,
+          "decomposed": 0,
+          "explicit_temporal": 0
+        },
+        "after": {
+          "compiled": 8,
+          "both_compiled": 3,
+          "decomposed": 2,
+          "explicit_temporal": 2
+        }
+      },
+      "other": {
+        "pairs": 16,
+        "captions": 32,
+        "transitions": {
+          "compiled to compiled": 25,
+          "refused to refused": 7
+        },
+        "before": {
+          "compiled": 25,
+          "both_compiled": 12,
+          "decomposed": 7,
+          "explicit_temporal": 4
+        },
+        "after": {
+          "compiled": 25,
+          "both_compiled": 12,
+          "decomposed": 7,
+          "explicit_temporal": 4
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "1010",
+        "cohort": "diagnostic",
+        "captions": [
+          "A woman washes the hair of a lady, after she applies a cream and rub the hair.",
+          "a woman applies a cream and rubs the hair, after which she washes the hair of a lady"
+        ],
+        "family": null,
+        "diagnostics_scope": true,
+        "before": [
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          },
+          {
+            "status": "refused",
+            "reason": "A temporal connective has no separately recoverable event clause."
+          }
+        ],
+        "after": [
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          },
+          {
+            "status": "refused",
+            "reason": "A temporal connective has no separately recoverable event clause."
+          }
+        ]
+      },
+      {
+        "id": "1106",
+        "cohort": "diagnostic",
+        "captions": [
+          "After the man blows more smoke from his nose again from puffing off the cigar , he moves away from the camera.",
+          "After the man moves away from the camera, he blows more smoke from his nose again from puffing off the cigar."
+        ],
+        "family": null,
+        "diagnostics_scope": true,
+        "before": [
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          },
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          }
+        ],
+        "after": [
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p4",
+                "predicate": "blow",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "the man",
+                    "token_ids": [
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "more smoke",
+                    "token_ids": [
+                      5,
+                      6
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "from his nose",
+                    "token_ids": [
+                      7,
+                      8,
+                      9
+                    ]
+                  }
+                ],
+                "probe": "The man blows more smoke from his nose again from puffing off the cigar.",
+                "token_ids": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16
+                ]
+              },
+              {
+                "id": "p18",
+                "predicate": "move",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "the man",
+                    "token_ids": [
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "from the camera",
+                    "token_ids": [
+                      20,
+                      21,
+                      22
+                    ]
+                  }
+                ],
+                "probe": "The man moves away from the camera.",
+                "token_ids": [
+                  17,
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p4",
+                "second": "p18"
+              }
+            ],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          },
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p4",
+                "predicate": "move",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "the man",
+                    "token_ids": [
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "from the camera",
+                    "token_ids": [
+                      6,
+                      7,
+                      8
+                    ]
+                  }
+                ],
+                "probe": "The man moves away from the camera.",
+                "token_ids": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              },
+              {
+                "id": "p11",
+                "predicate": "blow",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "the man",
+                    "token_ids": [
+                      2,
+                      3
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "more smoke",
+                    "token_ids": [
+                      12,
+                      13
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "from his nose",
+                    "token_ids": [
+                      14,
+                      15,
+                      16
+                    ]
+                  }
+                ],
+                "probe": "The man blows more smoke from his nose again from puffing off the cigar.",
+                "token_ids": [
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p4",
+                "second": "p11"
+              }
+            ],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "243",
+        "cohort": "diagnostic",
+        "captions": [
+          "She picks up a ball and throws it with her hands over her eyes.",
+          "She picks up a ball and throws it with her hands over her head."
+        ],
+        "family": null,
+        "diagnostics_scope": true,
+        "before": [
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          },
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          }
+        ],
+        "after": [
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          },
+          {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          }
+        ]
+      },
+      {
+        "id": "181",
+        "cohort": "diagnostic",
+        "captions": [
+          "The man looks at the ground behind him before serving the ball.",
+          "The man serves the ball and then looks at the ground behind him."
+        ],
+        "family": null,
+        "diagnostics_scope": true,
+        "before": [
+          {
+            "status": "refused",
+            "reason": "Temporal subordinate clause has no recoverable subject."
+          },
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p3",
+                "predicate": "serve",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The man",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "the ball",
+                    "token_ids": [
+                      4,
+                      5
+                    ]
+                  }
+                ],
+                "probe": "The man serves the ball.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  14
+                ]
+              },
+              {
+                "id": "p8",
+                "predicate": "look",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The man",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "at the ground",
+                    "token_ids": [
+                      9,
+                      10,
+                      11
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "behind him",
+                    "token_ids": [
+                      12,
+                      13
+                    ]
+                  }
+                ],
+                "probe": "The man looks at the ground behind him.",
+                "token_ids": [
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p3",
+                "second": "p8"
+              }
+            ],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          }
+        ],
+        "after": [
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p3",
+                "predicate": "look",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The man",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "at the ground",
+                    "token_ids": [
+                      4,
+                      5,
+                      6
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "behind him",
+                    "token_ids": [
+                      7,
+                      8
+                    ]
+                  }
+                ],
+                "probe": "The man looks at the ground behind him.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  13
+                ]
+              },
+              {
+                "id": "p10",
+                "predicate": "serve",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The man",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "the ball",
+                    "token_ids": [
+                      11,
+                      12
+                    ]
+                  }
+                ],
+                "probe": "The man serving the ball.",
+                "token_ids": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p3",
+                "second": "p10"
+              }
+            ],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          },
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p3",
+                "predicate": "serve",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The man",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "the ball",
+                    "token_ids": [
+                      4,
+                      5
+                    ]
+                  }
+                ],
+                "probe": "The man serves the ball.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  14
+                ]
+              },
+              {
+                "id": "p8",
+                "predicate": "look",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The man",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "at the ground",
+                    "token_ids": [
+                      9,
+                      10,
+                      11
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "behind him",
+                    "token_ids": [
+                      12,
+                      13
+                    ]
+                  }
+                ],
+                "probe": "The man looks at the ground behind him.",
+                "token_ids": [
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p3",
+                "second": "p8"
+              }
+            ],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "348",
+        "cohort": "disjoint text",
+        "captions": [
+          "A woman demonstrates posture and exercise technique while sitting on a floor in work out clothes.",
+          "A woman demonstrates posture and exercise technique while sitting on a chair in work out clothes."
+        ],
+        "family": "nonfinite temporal",
+        "diagnostics_scope": false,
+        "before": [
+          {
+            "status": "refused",
+            "reason": "Temporal subordinate clause has no recoverable subject."
+          },
+          {
+            "status": "refused",
+            "reason": "Temporal subordinate clause has no recoverable subject."
+          }
+        ],
+        "after": [
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p3",
+                "predicate": "demonstrate",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "A woman",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "posture and exercise technique",
+                    "token_ids": [
+                      4,
+                      5,
+                      6,
+                      7
+                    ]
+                  }
+                ],
+                "probe": "A woman demonstrates posture and exercise technique.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  17
+                ]
+              },
+              {
+                "id": "p9",
+                "predicate": "sit",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "A woman",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on a floor",
+                    "token_ids": [
+                      10,
+                      11,
+                      12
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "in work out clothes",
+                    "token_ids": [
+                      13,
+                      14,
+                      15,
+                      16
+                    ]
+                  }
+                ],
+                "probe": "A woman sitting on a floor in work out clothes.",
+                "token_ids": [
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "overlap",
+                "first": "p3",
+                "second": "p9"
+              }
+            ],
+            "warnings": []
+          },
+          {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p3",
+                "predicate": "demonstrate",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "A woman",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "posture and exercise technique",
+                    "token_ids": [
+                      4,
+                      5,
+                      6,
+                      7
+                    ]
+                  }
+                ],
+                "probe": "A woman demonstrates posture and exercise technique.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  17
+                ]
+              },
+              {
+                "id": "p9",
+                "predicate": "sit",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "A woman",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on a chair",
+                    "token_ids": [
+                      10,
+                      11,
+                      12
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "in work out clothes",
+                    "token_ids": [
+                      13,
+                      14,
+                      15,
+                      16
+                    ]
+                  }
+                ],
+                "probe": "A woman sitting on a chair in work out clothes.",
+                "token_ids": [
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15,
+                  16
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "overlap",
+                "first": "p3",
+                "second": "p9"
+              }
+            ],
+            "warnings": []
+          }
+        ]
+      }
+    ],
+    "source_sha256": "c4324b604608de6802cfb5efa1fd319872a51ddd25f32942c04c6bf5a84f9cbb",
+    "old_compiler_sha256": "53376cda88d6a4602e2e7718b73d40681a27c0c2dbe135194d2e1e24051814ac",
+    "new_compiler_sha256": "a6f0a38c9199af83042c0806c7e593ce8f3039463de15e7963958a1d077f8ff8",
+    "semantic_review": {
+      "review": "Manual reading by the implementing agent. Checked each recovered caption against the before/after program. This is a text-only semantic audit and does not judge whether the video supports the caption.",
+      "scope": "All 16 newly admitted captions in the prior and source-disjoint cohorts. A partial program can still be counted in mechanical coverage.",
+      "rows": [
+        {
+          "cohort": "diagnostic",
+          "id": "19",
+          "arm": "reference",
+          "judgment": "matches target",
+          "note": "She refers to the woman wearing black. Talk, tilt and hold remain separate. Tilt precedes hold. Her head remains a phrase in the probe."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "19",
+          "arm": "edited",
+          "judgment": "matches target",
+          "note": "She refers to the woman wearing white. Talk, tilt and hold remain separate. Tilt precedes hold. Her head remains a phrase in the probe."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "430",
+          "arm": "reference",
+          "judgment": "matches target",
+          "note": "The man controls the two -ing clauses. Putting on goggles overlaps draining the water and giving a thumbs up. Initial then has no earlier event in the caption."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "430",
+          "arm": "edited",
+          "judgment": "matches target",
+          "note": "The man gives a thumbs up before putting on goggles. He also controls draining, which overlaps putting on goggles."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "1106",
+          "arm": "reference",
+          "judgment": "matches target",
+          "note": "The man controls both events, and blowing smoke is before moving away. His nose and the cigar context remain in the blowing-smoke probe."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "1106",
+          "arm": "edited",
+          "judgment": "matches target",
+          "note": "The same two event predicates have opposite order. The man moves away before blowing smoke."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "694",
+          "arm": "edited",
+          "judgment": "partial",
+          "note": "Correctly resolves she to the young female tennis player. The gave-instructions predicate leaves the indirect object him as an unlinked pronoun."
+        },
+        {
+          "cohort": "diagnostic",
+          "id": "181",
+          "arm": "reference",
+          "judgment": "matches target",
+          "note": "The overt man subject supplies the understood subject of serving. Look precedes serve. The ball is the object of serve."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "348",
+          "arm": "reference",
+          "judgment": "matches target",
+          "note": "The woman demonstrates and sits. Sitting on the floor overlaps demonstrating."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "348",
+          "arm": "edited",
+          "judgment": "matches target",
+          "note": "The woman demonstrates and sits. Sitting on a chair overlaps demonstrating."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "1212",
+          "arm": "edited",
+          "judgment": "partial",
+          "note": "Preserves put before bake and bake before blend, with the same subject. Both object pronouns them remain unlinked to the ingredients."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "1424",
+          "arm": "edited",
+          "judgment": "partial",
+          "note": "The man throws, slips and falls. Throwing is constrained to precede slipping, but after throwing can scope over the coordinated slipping and falling events."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "351",
+          "arm": "reference",
+          "judgment": "matches target",
+          "note": "The woman controls motioning and talking. Turning on her side precedes laying down. The two -ing clauses overlap laying down."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "351",
+          "arm": "edited",
+          "judgment": "matches target",
+          "note": "The woman controls motioning and talking. Turning on her back precedes sitting up. The two -ing clauses overlap sitting up."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "1391",
+          "arm": "reference",
+          "judgment": "partial",
+          "note": "He resolves to the tattoo artist. The program omits her arm as the object of wiping, and after he finishes may scope over both actions."
+        },
+        {
+          "cohort": "disjoint text",
+          "id": "1391",
+          "arm": "edited",
+          "judgment": "partial",
+          "note": "He resolves to the tattoo artist. The program omits her arm as the object of wiping, and before he starts may scope over both actions."
+        }
+      ]
+    }
+  },
+  "av": {
+    "new_action": {
+      "summary": {
+        "whole": {
+          "original_question": {
+            "correct": 1,
+            "total": 6,
+            "ties": 0
+          }
+        },
+        "omni_target": {
+          "independent": {
+            "correct": 3,
+            "total": 6,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 1,
+            "total": 6,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 2,
+            "total": 6,
+            "ties": 0
+          }
+        },
+        "omni_context": {
+          "independent": {
+            "correct": 3,
+            "total": 6,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 2,
+            "total": 6,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 2,
+            "total": 6,
+            "ties": 0
+          }
+        },
+        "vl_target": {
+          "independent": {
+            "correct": 1,
+            "total": 6,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 1,
+            "total": 6,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 1,
+            "total": 6,
+            "ties": 0
+          }
+        },
+        "vl_context": {
+          "independent": {
+            "correct": 2,
+            "total": 6,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 3,
+            "total": 6,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 1,
+            "total": 6,
+            "ties": 0
+          }
+        }
+      },
+      "by_family": {
+        "action": {
+          "whole": {
+            "original_question": {
+              "correct": 1,
+              "total": 6,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 3,
+              "total": 6,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 1,
+              "total": 6,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 6,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 3,
+              "total": 6,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 2,
+              "total": 6,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 6,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 1,
+              "total": 6,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 1,
+              "total": 6,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 1,
+              "total": 6,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 2,
+              "total": 6,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 3,
+              "total": 6,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 1,
+              "total": 6,
+              "ties": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "omni_context_versus_omni_target": {
+          "gains": 1,
+          "losses": 0,
+          "gains_sources": [
+            "tKO8pw0E1Lo"
+          ],
+          "losses_sources": [],
+          "mcnemar_exact_p": 1.0
+        },
+        "vl_context_versus_vl_target": {
+          "gains": 2,
+          "losses": 0,
+          "gains_sources": [
+            "0qvpcfYFHcw",
+            "oSpMQ0WtrSs"
+          ],
+          "losses_sources": [],
+          "mcnemar_exact_p": 0.5
+        }
+      },
+      "grounding": {
+        "omni_target": {
+          "total": 0,
+          "gold_window": 0,
+          "correct_and_grounded": 0,
+          "visual_total": 0,
+          "visual_aligned": 0
+        },
+        "omni_context": {
+          "total": 0,
+          "gold_window": 0,
+          "correct_and_grounded": 0,
+          "visual_total": 0,
+          "visual_aligned": 0
+        },
+        "vl_target": {
+          "total": 0,
+          "gold_window": 0,
+          "correct_and_grounded": 0,
+          "visual_total": 0,
+          "visual_aligned": 0
+        },
+        "vl_context": {
+          "total": 0,
+          "gold_window": 0,
+          "correct_and_grounded": 0,
+          "visual_total": 0,
+          "visual_aligned": 0
+        }
+      },
+      "costs": {
+        "omni_target": {
+          "visual_calls": 144,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 3.291522161103785
+        },
+        "omni_context": {
+          "visual_calls": 144,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 3.2885981199797243
+        },
+        "vl_target": {
+          "visual_calls": 144,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 2.579267735593021
+        },
+        "vl_context": {
+          "visual_calls": 144,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 2.573225516360253
+        }
+      },
+      "native_checks": 32
+    },
+    "previous_fresh": {
+      "summary": {
+        "whole": {
+          "original_question": {
+            "correct": 14,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "omni_target": {
+          "independent": {
+            "correct": 9,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 13,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 6,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "omni_context": {
+          "independent": {
+            "correct": 9,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 12,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 5,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "vl_target": {
+          "independent": {
+            "correct": 8,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 16,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 3,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "vl_context": {
+          "independent": {
+            "correct": 7,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 13,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 4,
+            "total": 22,
+            "ties": 0
+          }
+        }
+      },
+      "by_family": {
+        "action": {
+          "whole": {
+            "original_question": {
+              "correct": 1,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 3,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            }
+          }
+        },
+        "speech": {
+          "whole": {
+            "original_question": {
+              "correct": 13,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 9,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 8,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 12,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 1,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 9,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 18,
+              "ties": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "omni_context_versus_omni_target": {
+          "gains": 1,
+          "losses": 2,
+          "gains_sources": [
+            "I0CPeFpSIbE"
+          ],
+          "losses_sources": [
+            "RH4PCJplc90",
+            "aKq8bkY5eTU"
+          ],
+          "mcnemar_exact_p": 1.0
+        },
+        "vl_context_versus_vl_target": {
+          "gains": 1,
+          "losses": 4,
+          "gains_sources": [
+            "aKq8bkY5eTU"
+          ],
+          "losses_sources": [
+            "FWAdfuPpLOc",
+            "HUwVxqQz25Y",
+            "RH4PCJplc90",
+            "cQ_dL_IMPP4"
+          ],
+          "mcnemar_exact_p": 0.375
+        }
+      },
+      "grounding": {
+        "omni_target": {
+          "total": 8,
+          "gold_window": 5,
+          "correct_and_grounded": 3,
+          "visual_total": 8,
+          "visual_aligned": 4
+        },
+        "omni_context": {
+          "total": 8,
+          "gold_window": 5,
+          "correct_and_grounded": 3,
+          "visual_total": 8,
+          "visual_aligned": 4
+        },
+        "vl_target": {
+          "total": 8,
+          "gold_window": 5,
+          "correct_and_grounded": 4,
+          "visual_total": 8,
+          "visual_aligned": 5
+        },
+        "vl_context": {
+          "total": 8,
+          "gold_window": 6,
+          "correct_and_grounded": 5,
+          "visual_total": 8,
+          "visual_aligned": 4
+        }
+      },
+      "costs": {
+        "omni_target": {
+          "visual_calls": 204,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 0.8208733170758933
+        },
+        "omni_context": {
+          "visual_calls": 204,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 0.822864554123953
+        },
+        "vl_target": {
+          "visual_calls": 204,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 0.6420942833647132
+        },
+        "vl_context": {
+          "visual_calls": 204,
+          "frame_counts": [
+            6
+          ],
+          "median_visual_seconds_per_item": 0.6431588944979012
+        }
+      },
+      "native_checks": 64
+    }
+  },
+  "tests": 774
+}

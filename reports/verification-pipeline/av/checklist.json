@@ -2,21 +2,40 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 101,
-      "title": "Choose visual inputs and improve caption compilation on new data",
+      "id": 102,
+      "title": "Check new compilations against the media and verify local relations",
       "status": "planned",
       "items": [
         {
-          "text": "Reserve more questions about visible actions and add a frame-budget-matched comparison. This separates the value of context from the value of extra frames.",
+          "text": "Run the repaired VideoCon captions on the same frames and whole-caption baselines to see whether additional coverage improves verification.",
           "done": false
         },
         {
-          "text": "Review the compiler’s missing roles and ordering errors before widening the VideoCon test. This shows which changes affect genuine automatic coverage.",
+          "text": "Use checked participant–object and event-order labels to measure local scores and test whether a referring phrase helps a particular relation.",
           "done": false
         },
         {
-          "text": "Evaluate visual and speech evidence separately before tuning the final verdict. This distinguishes a correct answer from a correct assignment.",
+          "text": "Choose the short-clip frame policy based on answer and evidence localization on separate recordings.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "title": "Test equal frame budgets, caption compilation, and local prompts",
+      "status": "comparison and audits run",
+      "items": [
+        {
+          "text": "Compared both frozen visual scorers at six frames per call, with new action clips and a separate earlier diagnostic.",
+          "done": true
+        },
+        {
+          "text": "Audited implicit subjects and pronouns on the earlier 31 VideoCon pairs and a separate caption-only set.",
+          "done": true
+        },
+        {
+          "text": "Compared local visual predicates with explicit arguments or short referring phrases while keeping the logic fixed.",
+          "done": true
         }
       ]
     },
@@ -1856,5 +1875,6 @@
   "fixed_clips_and_partial_labels_run": "exp/probabilistic_verification/fixed_clips_and_partial_labels_20261129",
   "short_clip_benchmarks_run": "exp/probabilistic_verification/short_clip_benchmarks_20261129",
   "external_binding_run": "exp/probabilistic_verification/external_binding_20261129",
-  "visual_context_run": "exp/probabilistic_verification/next_external_binding_20261129"
+  "visual_context_run": "exp/probabilistic_verification/next_external_binding_20261129",
+  "local_predicate_run": "exp/probabilistic_verification/binding_followup_20261129"
 }
