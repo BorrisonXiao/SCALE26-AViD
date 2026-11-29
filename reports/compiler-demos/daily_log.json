@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Scored the same speech windows with Whisper and time-aligned corpus text. The relation product accepts 16 valid claims with Whisper, 9 with all reference words, and 11 after filtering to the requested speaker.",
+          "href": "#same-speech-window-examples",
+          "label": "Reference text in fixed speech windows"
+        },
+        {
+          "text": "Added a checked search near tracked points at the end of each interval. The search recovers one natural link and three when matching full-frame boxes are withheld. All exits and all controls with both sources of matching boxes withheld stay unclear.",
+          "href": "#final-box-search-examples",
+          "label": "Final boxes near tracked points"
+        },
+        {
           "text": "Retested 16 ICSI utterances using automatically retrieved Whisper spans. With the relation check, 16 valid claims and zero false edits pass. Whole-claim scoring accepts 12 valid claims and two false edits.",
           "href": "#retrieved-speech-examples",
           "label": "Automatic speech retrieval"

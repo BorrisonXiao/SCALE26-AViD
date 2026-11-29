@@ -1430,17 +1430,41 @@
     {
       "id": 78,
       "title": "Separate transcription from speech retrieval",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Score the same automatically retrieved windows once with Whisper text and once with the corpus reference words inside those time bounds. Keep the sampled windows and scoring thresholds fixed. Goal is to measure how many lost supports come from transcription errors versus speaker assignment, span boundaries, or scoring."
-      ]
+        {
+          "text": "Score the same automatically retrieved windows once with Whisper text and once with the corpus reference words inside those time bounds. Keep the sampled windows and scoring thresholds fixed. Goal is to measure how many lost supports come from transcription errors versus speaker assignment, span boundaries, or scoring.",
+          "done": true
+        }
+      ],
+      "note": "In the same retrieved windows, whole-claim scoring accepts 12 of 32 valid claims with each transcript. The relation product accepts 16 with Whisper, 9 with all time-aligned reference words, and 11 with reference words restricted to the requested speaker."
     },
     {
       "id": 79,
       "title": "Compare ways to recover missing final boxes",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compare final-frame category proposals with a search near the tracked points that requires an independently checked object box in the final frame. Keep the starts and tracker fixed. Include exit and missing-box controls. Goal is to distinguish missing final boxes from tracking failures and measure any false links.",
+          "done": true
+        }
+      ],
+      "note": "Local search with an identity check adds a correct link for the burgundy car, taking visible links from 3 of 14 to 4 of 14. Supplying the marked final box lets the current tracker link 5 of 14. Both the six exits and the eight controls with all matching candidates removed stay unclear."
+    },
+    {
+      "id": 80,
+      "title": "Test speech score sensitivity to transcript formatting",
       "status": "planned",
       "items": [
-        "Compare final-frame category proposals with a search near the tracked points that requires an independently checked object box in the final frame. Keep the starts and tracker fixed. Include exit and missing-box controls. Goal is to distinguish missing final boxes from tracking failures and measure any false links."
+        "Apply the same fixed punctuation and disfluency normalization to both transcript sources without changing names, numbers or options. Keep window selection fixed and test on separate recordings with their own fixed calibration split. Goal is to measure whether formatting or lexical evidence explains the change in relation support."
+      ]
+    },
+    {
+      "id": 81,
+      "title": "Compare trackers with the same marked endpoints",
+      "status": "planned",
+      "items": [
+        "Test one stronger temporal association baseline on new intervals with occlusion and exits that retain background points. Hold endpoint candidates fixed. Goal is to recover correct links that current point tracks miss and measure false links caused by drift."
       ]
     },
     {
@@ -1454,7 +1478,7 @@
       ]
     }
   ],
-  "intro": "The latest work tests automatic speech retrieval and visual tracking over full intervals. Earlier milestones are listed below.",
+  "intro": "The latest tests hold windows and tracks fixed while changing the transcript text or the final-frame proposals. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1545,5 +1569,6 @@
   "calibration_and_tracking_run": "exp/probabilistic_verification/calibration_and_tracking_20261128",
   "speech_errors_and_automatic_tracks_run": "exp/probabilistic_verification/speech_errors_and_automatic_tracks_20261128",
   "relation_and_start_boxes_run": "exp/probabilistic_verification/relation_and_start_boxes_20261128",
-  "retrieved_relations_and_tracking_run": "exp/probabilistic_verification/retrieved_relations_and_tracking_20261128"
+  "retrieved_relations_and_tracking_run": "exp/probabilistic_verification/retrieved_relations_and_tracking_20261128",
+  "reference_text_and_final_boxes_run": "exp/probabilistic_verification/reference_text_and_final_boxes_20261128"
 }
