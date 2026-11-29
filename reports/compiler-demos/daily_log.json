@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Tested explicit alternatives versus combination on 16 new ICSI spans. The generic product accepts 19 valid claims and zero false edits. The explicit product accepts 17 valid claims and one false option edit. Both withhold all relation swaps.",
+          "href": "#explicit-relation-examples",
+          "label": "Speech relation and option edits"
+        },
+        {
+          "text": "Compared first boxes on seven new AViD clips and seven absence controls. The checked direct box matches all seven visible targets and withholds every absent box. Category proposals recover an earlier boat start and the tracker links the boat to its final box.",
+          "href": "#starting-box-examples",
+          "label": "Starting boxes and a recovered track"
+        },
+        {
           "text": "Reviewed speech decisions by edit. The product blocks the changed option and accepts a changed relation. It accepts eight valid paraphrases and the whole-claim score accepts eleven.",
           "href": "#speech-edits-examples",
           "label": "Speech error types"

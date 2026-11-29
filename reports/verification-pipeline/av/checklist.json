@@ -1382,17 +1382,41 @@
     {
       "id": 74,
       "title": "Check whether the speaker presents alternatives or a combination",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Test an explicit comparison between alternatives and joint requirements on separate speech spans. Keep whole-claim scoring fixed. Goal is to reject changes from OR to AND while retaining valid paraphrases."
-      ]
+        {
+          "text": "Test an explicit comparison between alternatives and joint requirements on separate speech spans. Keep whole-claim scoring fixed. Goal is to reject changes from OR to AND while retaining valid paraphrases.",
+          "done": true
+        }
+      ],
+      "note": "On 16 held-out transcript spans, both relation products withheld all relation swaps. The generic product accepted 19 valid claims and zero false edits. The explicit product accepted 17 valid claims and one false option edit."
     },
     {
       "id": 75,
       "title": "Recover missing initial boxes with category proposals",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compare direct description-based localization with ranking category boxes by the object description on fresh clips. Goal is to cover more starts and retain abstention when the object is absent.",
+          "done": true
+        }
+      ],
+      "note": "Checked direct boxes matched 7 of 7 new visible starts and were withheld in 7 of 7 absence controls. Checked category boxes matched 4 of 7 and recovered one of two earlier missed starts. That start let the tracker link the matching boat."
+    },
+    {
+      "id": 76,
+      "title": "Evaluate the fixed speech methods with automatically selected spans",
       "status": "planned",
       "items": [
-        "Compare direct description-based localization with ranking category boxes by the object description on fresh clips. Goal is to cover more starts and retain abstention when the object is absent."
+        "Lock the whole-claim and generic relation methods and compare on separate recordings with automatically retrieved spans. Measure false support, supported wording recall, and evidence coverage. Goal is to see whether the gains on marked spans survive evidence retrieval."
+      ]
+    },
+    {
+      "id": 77,
+      "title": "Evaluate the full visual interval with checked starting boxes",
+      "status": "planned",
+      "items": [
+        "Freeze checked direct starts and the tracking rule. On a larger set of new intervals, compare no category fallback with category fallback only after an unclear start. Include exits and missing end boxes. Goal is to measure recovered matches and any new false links."
       ]
     },
     {
@@ -1406,7 +1430,7 @@
       ]
     }
   ],
-  "intro": "The current work inspects speech errors at fixed thresholds and evaluates tracking with automatically proposed boxes. Earlier milestones are listed below.",
+  "intro": "The latest tests compare whole-claim and relation scores on new speech spans, and direct and category-based starting boxes on new video clips. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1495,5 +1519,6 @@
   "fixed_evidence_run": "exp/probabilistic_verification/fixed_evidence_20261128",
   "calibration_and_frames_run": "exp/probabilistic_verification/calibration_and_frames_20261128",
   "calibration_and_tracking_run": "exp/probabilistic_verification/calibration_and_tracking_20261128",
-  "speech_errors_and_automatic_tracks_run": "exp/probabilistic_verification/speech_errors_and_automatic_tracks_20261128"
+  "speech_errors_and_automatic_tracks_run": "exp/probabilistic_verification/speech_errors_and_automatic_tracks_20261128",
+  "relation_and_start_boxes_run": "exp/probabilistic_verification/relation_and_start_boxes_20261128"
 }
