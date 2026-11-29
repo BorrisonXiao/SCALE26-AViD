@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "steps": [
     {
       "id": 25,
@@ -1502,17 +1502,41 @@
     {
       "id": 84,
       "title": "Calibrate speech on matched false edits",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Keep raw Whisper as the reference. Calibrate and test on separate recordings with the same planned mix of option and relation edits and the same evidence retrieval. Goal is to measure whether the false-support threshold transfers when calibration and test controls are matched."
-      ]
+        {
+          "text": "Keep raw Whisper as the reference. Calibrate and test on separate recordings with the same planned mix of option and relation edits and the same evidence retrieval. Goal is to measure whether the false-support threshold transfers when calibration and test controls are matched.",
+          "done": true
+        }
+      ],
+      "note": "On 14 recordings with an option edit and a relation swap each, matched calibration changes the combined score from 23 valid and 7 false accepts to 20 valid and 3 false accepts. The shared dataset is an out-of-fold diagnostic."
     },
     {
       "id": 85,
       "title": "Improve and check endpoint boxes before tracking",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compare an independent endpoint description check and a bounded search for missing final boxes while keeping the tracker and vote rule fixed. Include no-match cases with real distractor boxes. Goal is to raise endpoint coverage and reduce links that start from the wrong region.",
+          "done": true
+        }
+      ],
+      "note": "Endpoint checks alone leave 5 correct and 5 incorrect links. One local search raises correct links to 7 of 23. It also makes three below-threshold selections on marked-distractor controls. Two are within 0.003 of the overlap cutoff."
+    },
+    {
+      "id": 86,
+      "title": "Prepare and fit the next speech relation model",
       "status": "planned",
       "items": [
-        "Compare an independent endpoint description check and a bounded search for missing final boxes while keeping the tracker and vote rule fixed. Include no-match cases with real distractor boxes. Goal is to raise endpoint coverage and reduce links that start from the wrong region."
+        "Add 40–60 reviewed passages with paired option and relation edits. Freeze a recording-disjoint split and score the same claims with marked and automatically retrieved evidence. Goal is to measure whether training adds value beyond the frozen relation check."
+      ]
+    },
+    {
+      "id": 87,
+      "title": "Prepare a small claim-level training set",
+      "status": "planned",
+      "items": [
+        "Verify the logical forms and evidence assignments for a bounded set of claims. Include near-miss edits, genuine evidence misses, and marked visual endpoints where needed. Goal is to teach a relation classifier from claim labels and measure errors from inference inputs separately."
       ]
     },
     {
@@ -1526,7 +1550,7 @@
       ]
     }
   ],
-  "intro": "The latest experiments test speech thresholds on separate recordings and compare trackers with automatic endpoints. Earlier milestones are listed below.",
+  "intro": "The current report gives a training-readiness estimate alongside matched speech calibration and the endpoint checks. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1620,5 +1644,6 @@
   "retrieved_relations_and_tracking_run": "exp/probabilistic_verification/retrieved_relations_and_tracking_20261128",
   "reference_text_and_final_boxes_run": "exp/probabilistic_verification/reference_text_and_final_boxes_20261128",
   "transcript_normalization_and_trackers_run": "exp/probabilistic_verification/transcript_normalization_and_trackers_20261128",
-  "threshold_transfer_and_automatic_tracking_run": "exp/probabilistic_verification/threshold_transfer_and_automatic_tracking_20261128"
+  "threshold_transfer_and_automatic_tracking_run": "exp/probabilistic_verification/threshold_transfer_and_automatic_tracking_20261128",
+  "matched_speech_and_checked_endpoints_run": "exp/probabilistic_verification/matched_speech_and_checked_endpoints_20261129"
 }

@@ -1,8 +1,28 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "text": "Audited the 224 existing supervised speech examples, the learned-head results and the remaining work for empirical claim-level training.",
+          "href": "#training-readiness",
+          "label": "Training readiness"
+        },
+        {
+          "text": "Matched option and relation edits across recording folds. The combined score accepts 20 valid and 3 false claims, compared with 23 and 7 before recalibration.",
+          "href": "#matched-calibration-examples",
+          "label": "Matched speech calibration"
+        },
+        {
+          "text": "Held CoTracker3 points fixed and tested new endpoint checks and a bounded local search. Search recovers two valid links and exposes three below-threshold boxes in marked-distractor tests.",
+          "href": "#checked-endpoint-examples",
+          "label": "Endpoint checks and search"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
