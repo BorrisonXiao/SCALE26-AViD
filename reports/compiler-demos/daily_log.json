@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Expanded speech calibration from three ICSI recordings to 15. The relation-product thresholds stay fixed. Punctuation normalization loses one valid acceptance on ICSI and AMI.",
+          "href": "#threshold-transfer-examples",
+          "label": "Speech threshold transfer"
+        },
+        {
+          "text": "Compared CoTracker3 and optical flow on identical automatic boxes across 33 intervals. CoTracker3 adds two correct links and two incorrect links. Automatic proposals cover both endpoints for 9 of 23 visible targets.",
+          "href": "#automatic-tracker-transfer-examples",
+          "label": "Tracking with automatic endpoints"
+        },
+        {
           "text": "Tested punctuation and filler normalization on 12 ICSI recordings with a separate calibration split. At fixed cutoffs, punctuation normalization recovers one valid claim in each source and adds one false accept in the reference text.",
           "href": "#transcript-format-examples",
           "label": "Transcript formatting"

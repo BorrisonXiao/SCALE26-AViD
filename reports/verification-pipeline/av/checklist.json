@@ -1478,17 +1478,41 @@
     {
       "id": 82,
       "title": "Check speech thresholds across more recordings",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Freeze the original Whisper scorer and the punctuation version. Use more recording groups for threshold calibration and evaluate the same fixed methods on separate recordings. Goal is to see whether the one-case gain and low false-support rates transfer."
-      ]
+        {
+          "text": "Freeze the original Whisper scorer and the punctuation version. Use more recording groups for threshold calibration and evaluate the same fixed methods on separate recordings. Goal is to see whether the one-case gain and low false-support rates transfer.",
+          "done": true
+        }
+      ],
+      "note": "Expanding calibration from three ICSI recordings to 15 leaves the relation-product cutoffs unchanged. Punctuation normalization loses one valid acceptance on both ICSI and AMI. Raw Whisper with the relation product accepts 9 of 32 ICSI false controls."
     },
     {
       "id": 83,
       "title": "Test CoTracker3 with automatic endpoint boxes",
+      "status": "done",
+      "items": [
+        {
+          "text": "Keep the same automatically proposed starts and final boxes for both trackers. Repeat the exit and missing-match controls, including surviving points on distractors. Goal is to see whether the gain with marked boxes improves decisions when boxes are proposed automatically.",
+          "done": true
+        }
+      ],
+      "note": "With shared automatic boxes, optical flow makes 3 correct and 3 incorrect links on 23 visible intervals. CoTracker3 makes 5 correct and 5 incorrect links. Both remain unclear on all ten exits and nine removed-box controls."
+    },
+    {
+      "id": 84,
+      "title": "Calibrate speech on matched false edits",
       "status": "planned",
       "items": [
-        "Keep the same automatically proposed starts and final boxes for both trackers. Repeat the exit and missing-match controls, including surviving points on distractors. Goal is to see whether the gain with marked boxes improves decisions when boxes are proposed automatically."
+        "Keep raw Whisper as the reference. Calibrate and test on separate recordings with the same planned mix of option and relation edits and the same evidence retrieval. Goal is to measure whether the false-support threshold transfers when calibration and test controls are matched."
+      ]
+    },
+    {
+      "id": 85,
+      "title": "Improve and check endpoint boxes before tracking",
+      "status": "planned",
+      "items": [
+        "Compare an independent endpoint description check and a bounded search for missing final boxes while keeping the tracker and vote rule fixed. Include no-match cases with real distractor boxes. Goal is to raise endpoint coverage and reduce links that start from the wrong region."
       ]
     },
     {
@@ -1502,7 +1526,7 @@
       ]
     }
   ],
-  "intro": "The latest tests compare transcript formatting and point trackers while keeping evidence windows or endpoint boxes fixed. Earlier milestones are listed below.",
+  "intro": "The latest experiments test speech thresholds on separate recordings and compare trackers with automatic endpoints. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1595,5 +1619,6 @@
   "relation_and_start_boxes_run": "exp/probabilistic_verification/relation_and_start_boxes_20261128",
   "retrieved_relations_and_tracking_run": "exp/probabilistic_verification/retrieved_relations_and_tracking_20261128",
   "reference_text_and_final_boxes_run": "exp/probabilistic_verification/reference_text_and_final_boxes_20261128",
-  "transcript_normalization_and_trackers_run": "exp/probabilistic_verification/transcript_normalization_and_trackers_20261128"
+  "transcript_normalization_and_trackers_run": "exp/probabilistic_verification/transcript_normalization_and_trackers_20261128",
+  "threshold_transfer_and_automatic_tracking_run": "exp/probabilistic_verification/threshold_transfer_and_automatic_tracking_20261128"
 }
