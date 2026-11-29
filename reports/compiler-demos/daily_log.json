@@ -7,6 +7,21 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Reviewed 42 additional ICSI passages and compared supervised and claim-level training on reserved recordings.",
+          "href": "#parallel-speech-results",
+          "label": "Speech and claim-label training"
+        },
+        {
+          "text": "Tested forward and reverse claims on 48 real clips with human-timed sound events.",
+          "href": "#parallel-sound-results",
+          "label": "Non-speech audio"
+        },
+        {
+          "text": "Changed only the starting boxes in 33 CoTracker3 intervals to measure their effect on the final links.",
+          "href": "#marked-start-comparison",
+          "label": "Visual starting boxes"
+        },
+        {
           "text": "Audited the 224 existing supervised speech examples, the learned-head results and the remaining work for empirical claim-level training.",
           "href": "#training-readiness",
           "label": "Training readiness"

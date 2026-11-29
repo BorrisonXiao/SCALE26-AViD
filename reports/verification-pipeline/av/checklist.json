@@ -1526,17 +1526,93 @@
     {
       "id": 86,
       "title": "Prepare and fit the next speech relation model",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Add 40–60 reviewed passages with paired option and relation edits. Freeze a recording-disjoint split and score the same claims with marked and automatically retrieved evidence. Goal is to measure whether training adds value beyond the frozen relation check."
-      ]
+        {
+          "text": "Freeze recording groups, add reviewed passages and fit the earlier classifier architecture with the extra data.",
+          "done": true
+        }
+      ],
+      "note": "The larger training set gives 36/45 on marked passages and 34/45 using the strongest retrieved window."
     },
     {
       "id": 87,
-      "title": "Prepare a small claim-level training set",
+      "title": "Run the small claim-level training comparison",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compare fixed relation scores, matched training with relation labels, and DeepProbLog training with claim labels.",
+          "done": true
+        }
+      ],
+      "note": "Claim-label training takes 7.20 seconds on CPU after feature extraction. With marked and nearby candidates it gives 34/45 versus 33/45 for matched local training."
+    },
+    {
+      "id": 88,
+      "title": "Compare marked and automatic starting boxes",
+      "status": "done",
+      "items": [
+        {
+          "text": "Rerun the same tracker on the same frames and final boxes, with marked or automatically proposed first boxes.",
+          "done": true
+        }
+      ],
+      "note": "On 23 visible targets the automatic starts give five correct and five wrong links. Marked starts give four of each."
+    },
+    {
+      "id": 89,
+      "title": "Run a frozen comparison on non-speech events",
+      "status": "done",
+      "items": [
+        {
+          "text": "Compare whole-clip claims with event order over timed sounds, and test silence and wrong-clip controls.",
+          "done": true
+        }
+      ],
+      "note": "Marked intervals get both orders right on 31/48 pairs. Sliding windows get both orders right on 6/48."
+    },
+    {
+      "id": 90,
+      "title": "Check speech evidence before combining windows",
       "status": "planned",
       "items": [
-        "Verify the logical forms and evidence assignments for a bounded set of claims. Include near-miss edits, genuine evidence misses, and marked visual endpoints where needed. Goal is to teach a relation classifier from claim labels and measure errors from inference inputs separately."
+        {
+          "text": "Group heavily overlapping Whisper windows and calibrate on different recordings before pooling their scores. Goal is to keep the extra valid supports without counting the same words several times.",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Collect harder audio event candidates",
+      "status": "planned",
+      "items": [
+        {
+          "text": "Measure sound matching on the marked intervals against shorter or event-based proposals. Goal is to tell detection failures from timing failures before fitting a sound relation classifier.",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "Add claims with two necessary relations",
+      "status": "planned",
+      "items": [
+        {
+          "text": "Prepare checked forms for claims that require two predicates, including claims supported by different modalities. Goal is to test when a whole-claim label can teach more than the current small speech comparison.",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "Measure visual final proposal coverage",
+      "status": "planned",
+      "items": [
+        {
+          "text": "Check whether final proposals cover the target in each interval before spending more time on starting boxes. Goal is to focus the next comparison on the step that limits correct links.",
+          "done": false
+        }
       ]
     },
     {
@@ -1550,7 +1626,7 @@
       ]
     }
   ],
-  "intro": "The current report gives a training-readiness estimate alongside matched speech calibration and the endpoint checks. Earlier milestones are listed below.",
+  "intro": "The four parallel experiments now have measured results. The current checklist prioritizes better evidence windows and a broader test of training with whole-claim labels.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1645,5 +1721,6 @@
   "reference_text_and_final_boxes_run": "exp/probabilistic_verification/reference_text_and_final_boxes_20261128",
   "transcript_normalization_and_trackers_run": "exp/probabilistic_verification/transcript_normalization_and_trackers_20261128",
   "threshold_transfer_and_automatic_tracking_run": "exp/probabilistic_verification/threshold_transfer_and_automatic_tracking_20261128",
-  "matched_speech_and_checked_endpoints_run": "exp/probabilistic_verification/matched_speech_and_checked_endpoints_20261129"
+  "matched_speech_and_checked_endpoints_run": "exp/probabilistic_verification/matched_speech_and_checked_endpoints_20261129",
+  "parallel_training_pilot_run": "exp/probabilistic_verification/parallel_training_pilot_20261129"
 }
