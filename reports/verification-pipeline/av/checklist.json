@@ -1454,17 +1454,41 @@
     {
       "id": 80,
       "title": "Test speech score sensitivity to transcript formatting",
-      "status": "planned",
+      "status": "done",
       "items": [
-        "Apply the same fixed punctuation and disfluency normalization to both transcript sources without changing names, numbers or options. Keep window selection fixed and test on separate recordings with their own fixed calibration split. Goal is to measure whether formatting or lexical evidence explains the change in relation support."
-      ]
+        {
+          "text": "Apply the same fixed punctuation and disfluency normalization to both transcript sources without changing names, numbers or options. Keep window selection fixed and test on separate recordings with their own fixed calibration split. Goal is to measure whether formatting or lexical evidence explains the change in relation support.",
+          "done": true
+        }
+      ],
+      "note": "At the original Whisper cutoffs, punctuation normalization recovers one valid claim from each transcript source. The combined score stays at two false accepts on Whisper, and its reference-text false count rises from one to two. Filler removal leaves those counts unchanged."
     },
     {
       "id": 81,
       "title": "Compare trackers with the same marked endpoints",
+      "status": "done",
+      "items": [
+        {
+          "text": "Test one stronger temporal association baseline on new intervals with occlusion and exits that retain background points. Hold endpoint candidates fixed. Goal is to recover correct links that current point tracks miss and measure false links caused by drift.",
+          "done": true
+        }
+      ],
+      "note": "On nine marked visible-target intervals, CoTracker3 links five and optical flow links three. Both stay unclear on all four exits and nine controls with the matching box removed. In the sedan exit, both retain four points on the mirror but still withhold the link."
+    },
+    {
+      "id": 82,
+      "title": "Check speech thresholds across more recordings",
       "status": "planned",
       "items": [
-        "Test one stronger temporal association baseline on new intervals with occlusion and exits that retain background points. Hold endpoint candidates fixed. Goal is to recover correct links that current point tracks miss and measure false links caused by drift."
+        "Freeze the original Whisper scorer and the punctuation version. Use more recording groups for threshold calibration and evaluate the same fixed methods on separate recordings. Goal is to see whether the one-case gain and low false-support rates transfer."
+      ]
+    },
+    {
+      "id": 83,
+      "title": "Test CoTracker3 with automatic endpoint boxes",
+      "status": "planned",
+      "items": [
+        "Keep the same automatically proposed starts and final boxes for both trackers. Repeat the exit and missing-match controls, including surviving points on distractors. Goal is to see whether the gain with marked boxes improves decisions when boxes are proposed automatically."
       ]
     },
     {
@@ -1478,7 +1502,7 @@
       ]
     }
   ],
-  "intro": "The latest tests hold windows and tracks fixed while changing the transcript text or the final-frame proposals. Earlier milestones are listed below.",
+  "intro": "The latest tests compare transcript formatting and point trackers while keeping evidence windows or endpoint boxes fixed. Earlier milestones are listed below.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1570,5 +1594,6 @@
   "speech_errors_and_automatic_tracks_run": "exp/probabilistic_verification/speech_errors_and_automatic_tracks_20261128",
   "relation_and_start_boxes_run": "exp/probabilistic_verification/relation_and_start_boxes_20261128",
   "retrieved_relations_and_tracking_run": "exp/probabilistic_verification/retrieved_relations_and_tracking_20261128",
-  "reference_text_and_final_boxes_run": "exp/probabilistic_verification/reference_text_and_final_boxes_20261128"
+  "reference_text_and_final_boxes_run": "exp/probabilistic_verification/reference_text_and_final_boxes_20261128",
+  "transcript_normalization_and_trackers_run": "exp/probabilistic_verification/transcript_normalization_and_trackers_20261128"
 }

@@ -7,6 +7,16 @@
       "date": "2026-11-28",
       "items": [
         {
+          "text": "Tested punctuation and filler normalization on 12 ICSI recordings with a separate calibration split. At fixed cutoffs, punctuation normalization recovers one valid claim in each source and adds one false accept in the reference text.",
+          "href": "#transcript-format-examples",
+          "label": "Transcript formatting"
+        },
+        {
+          "text": "Compared optical flow with CoTracker3 on 13 intervals with the same marked endpoint boxes. CoTracker3 links five visible objects and optical flow links three. Both stay unclear on all 13 no-match controls.",
+          "href": "#paired-tracker-examples",
+          "label": "Paired point trackers"
+        },
+        {
           "text": "Scored the same speech windows with Whisper and time-aligned corpus text. The relation product accepts 16 valid claims with Whisper, 9 with all reference words, and 11 after filtering to the requested speaker.",
           "href": "#same-speech-window-examples",
           "label": "Reference text in fixed speech windows"
