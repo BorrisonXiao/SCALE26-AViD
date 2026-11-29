@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Compared frozen Omni and Qwen3-VL with identical target windows and additional adjacent frames.",
+          "href": "#visual-scorer-comparison",
+          "label": "Visual scorer and context"
+        },
+        {
+          "text": "Compiled original VideoCon captions into predicates and compared frame-matched baselines.",
+          "href": "#automatic-videocon",
+          "label": "Automatic caption compilation"
+        },
+        {
           "text": "Compared frozen perception, local predicates and shared time on 24 new AV-SpeakerBench sources.",
           "href": "#speaker-interval-evaluation",
           "label": "Audiovisual inference comparison"

@@ -1,0 +1,1212 @@
+{
+  "av": {
+    "fresh": {
+      "summary": {
+        "whole": {
+          "original_question": {
+            "correct": 14,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "omni_target": {
+          "independent": {
+            "correct": 9,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 11,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 5,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "omni_context": {
+          "independent": {
+            "correct": 9,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 11,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 6,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "vl_target": {
+          "independent": {
+            "correct": 8,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 13,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 5,
+            "total": 22,
+            "ties": 0
+          }
+        },
+        "vl_context": {
+          "independent": {
+            "correct": 8,
+            "total": 22,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 13,
+            "total": 22,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 4,
+            "total": 22,
+            "ties": 0
+          }
+        }
+      },
+      "by_family": {
+        "speech": {
+          "whole": {
+            "original_question": {
+              "correct": 13,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 7,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 7,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 4,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 9,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 18,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 5,
+              "total": 18,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 9,
+              "total": 18,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 1,
+              "total": 18,
+              "ties": 0
+            }
+          }
+        },
+        "action": {
+          "whole": {
+            "original_question": {
+              "correct": 1,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 3,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 4,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 3,
+              "total": 4,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 4,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 4,
+              "ties": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "omni_context_versus_omni_target": {
+          "gains": 0,
+          "losses": 0
+        },
+        "vl_context_versus_vl_target": {
+          "gains": 3,
+          "losses": 3
+        },
+        "vl_target_versus_omni_target": {
+          "gains": 4,
+          "losses": 2
+        },
+        "vl_context_versus_omni_context": {
+          "gains": 3,
+          "losses": 1
+        }
+      },
+      "grounding": {
+        "omni_target": {
+          "total": 8,
+          "gold_window": 7,
+          "correct_and_grounded": 4,
+          "visual_total": 8,
+          "visual_aligned": 2
+        },
+        "omni_context": {
+          "total": 8,
+          "gold_window": 6,
+          "correct_and_grounded": 4,
+          "visual_total": 8,
+          "visual_aligned": 4
+        },
+        "vl_target": {
+          "total": 8,
+          "gold_window": 5,
+          "correct_and_grounded": 4,
+          "visual_total": 8,
+          "visual_aligned": 3
+        },
+        "vl_context": {
+          "total": 8,
+          "gold_window": 6,
+          "correct_and_grounded": 4,
+          "visual_total": 8,
+          "visual_aligned": 4
+        }
+      },
+      "costs": {
+        "omni_target": {
+          "visual_calls": 204,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            2
+          ],
+          "mean_frames_per_call": 2.0,
+          "median_visual_seconds_per_item": 0.404389257542789
+        },
+        "omni_context": {
+          "visual_calls": 204,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            4,
+            6
+          ],
+          "mean_frames_per_call": 5.333333333333333,
+          "median_visual_seconds_per_item": 0.5764941293746233
+        },
+        "vl_target": {
+          "visual_calls": 204,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            2
+          ],
+          "mean_frames_per_call": 2.0,
+          "median_visual_seconds_per_item": 0.3199310880154371
+        },
+        "vl_context": {
+          "visual_calls": 204,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            4,
+            6
+          ],
+          "mean_frames_per_call": 5.333333333333333,
+          "median_visual_seconds_per_item": 0.4140082586091012
+        }
+      },
+      "native_checks": 64,
+      "example": {
+        "source": "cQ_dL_IMPP4",
+        "answer": "A",
+        "note": "The man in the gray suit leans in and appears to point toward the dark book on the table in slot 4. The transcript gives “get back to the story, please” within that slot. Denser frames show the reaching hand stays close to the book.",
+        "slots": [
+          4
+        ],
+        "evidence": {
+          "omni_target": {
+            "prediction": "D",
+            "picked_slot": 6,
+            "grounded_prediction": false
+          },
+          "omni_context": {
+            "prediction": "C",
+            "picked_slot": 2,
+            "grounded_prediction": false
+          },
+          "vl_target": {
+            "prediction": "A",
+            "picked_slot": 4,
+            "grounded_prediction": true
+          },
+          "vl_context": {
+            "prediction": "D",
+            "picked_slot": 6,
+            "grounded_prediction": false
+          }
+        }
+      }
+    },
+    "prior": {
+      "summary": {
+        "whole": {
+          "original_question": {
+            "correct": 12,
+            "total": 24,
+            "ties": 0
+          }
+        },
+        "omni_target": {
+          "independent": {
+            "correct": 12,
+            "total": 24,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 13,
+            "total": 24,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 7,
+            "total": 24,
+            "ties": 0
+          }
+        },
+        "omni_context": {
+          "independent": {
+            "correct": 13,
+            "total": 24,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 13,
+            "total": 24,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 9,
+            "total": 24,
+            "ties": 0
+          }
+        },
+        "vl_target": {
+          "independent": {
+            "correct": 12,
+            "total": 24,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 11,
+            "total": 24,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 6,
+            "total": 24,
+            "ties": 0
+          }
+        },
+        "vl_context": {
+          "independent": {
+            "correct": 12,
+            "total": 24,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 15,
+            "total": 24,
+            "ties": 0
+          },
+          "shifted_intervals": {
+            "correct": 7,
+            "total": 24,
+            "ties": 0
+          }
+        },
+        "prior_prompt": {
+          "independent": {
+            "correct": 15,
+            "total": 24,
+            "ties": 0
+          },
+          "shared_interval": {
+            "correct": 15,
+            "total": 24,
+            "ties": 0
+          }
+        }
+      },
+      "by_family": {
+        "speech": {
+          "whole": {
+            "original_question": {
+              "correct": 4,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 6,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 6,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 2,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 9,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "prior_prompt": {
+            "independent": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 8,
+              "total": 12,
+              "ties": 0
+            }
+          }
+        },
+        "action": {
+          "whole": {
+            "original_question": {
+              "correct": 8,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "omni_target": {
+            "independent": {
+              "correct": 5,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 5,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "omni_context": {
+            "independent": {
+              "correct": 6,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 6,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 3,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "vl_target": {
+            "independent": {
+              "correct": 5,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 4,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 4,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "vl_context": {
+            "independent": {
+              "correct": 5,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 6,
+              "total": 12,
+              "ties": 0
+            },
+            "shifted_intervals": {
+              "correct": 4,
+              "total": 12,
+              "ties": 0
+            }
+          },
+          "prior_prompt": {
+            "independent": {
+              "correct": 8,
+              "total": 12,
+              "ties": 0
+            },
+            "shared_interval": {
+              "correct": 7,
+              "total": 12,
+              "ties": 0
+            }
+          }
+        }
+      },
+      "paired": {
+        "omni_context_versus_omni_target": {
+          "gains": 1,
+          "losses": 1
+        },
+        "vl_context_versus_vl_target": {
+          "gains": 4,
+          "losses": 0
+        },
+        "vl_target_versus_omni_target": {
+          "gains": 3,
+          "losses": 5
+        },
+        "vl_context_versus_omni_context": {
+          "gains": 5,
+          "losses": 3
+        }
+      },
+      "grounding": {
+        "omni_target": {
+          "total": 6,
+          "gold_window": 6,
+          "correct_and_grounded": 3,
+          "visual_total": 0,
+          "visual_aligned": 0
+        },
+        "omni_context": {
+          "total": 6,
+          "gold_window": 5,
+          "correct_and_grounded": 3,
+          "visual_total": 0,
+          "visual_aligned": 0
+        },
+        "vl_target": {
+          "total": 6,
+          "gold_window": 5,
+          "correct_and_grounded": 3,
+          "visual_total": 0,
+          "visual_aligned": 0
+        },
+        "vl_context": {
+          "total": 6,
+          "gold_window": 5,
+          "correct_and_grounded": 3,
+          "visual_total": 0,
+          "visual_aligned": 0
+        }
+      },
+      "costs": {
+        "omni_target": {
+          "visual_calls": 360,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            2
+          ],
+          "mean_frames_per_call": 2.0,
+          "median_visual_seconds_per_item": 1.575769101968035
+        },
+        "omni_context": {
+          "visual_calls": 360,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            4,
+            6
+          ],
+          "mean_frames_per_call": 5.333333333333333,
+          "median_visual_seconds_per_item": 1.405848876107484
+        },
+        "vl_target": {
+          "visual_calls": 360,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            2
+          ],
+          "mean_frames_per_call": 2.0,
+          "median_visual_seconds_per_item": 1.1003052254673094
+        },
+        "vl_context": {
+          "visual_calls": 360,
+          "visual_calls_per_item": [
+            6,
+            24
+          ],
+          "frame_counts": [
+            4,
+            6
+          ],
+          "mean_frames_per_call": 5.333333333333333,
+          "median_visual_seconds_per_item": 1.027964761480689
+        }
+      },
+      "native_checks": 64,
+      "example": {
+        "source": "6e55W8bJlB0",
+        "answer": "D",
+        "note": "The man in black hugs the woman near the end. The man in blue asks a question while they embrace. Other speakers say a plausible answer option earlier.",
+        "slots": [
+          5,
+          6
+        ],
+        "evidence": {
+          "omni_target": {
+            "prediction": "B",
+            "picked_slot": 4,
+            "grounded_prediction": false
+          },
+          "omni_context": {
+            "prediction": "D",
+            "picked_slot": 5,
+            "grounded_prediction": true
+          },
+          "vl_target": {
+            "prediction": "D",
+            "picked_slot": 5,
+            "grounded_prediction": true
+          },
+          "vl_context": {
+            "prediction": "D",
+            "picked_slot": 5,
+            "grounded_prediction": true
+          }
+        }
+      }
+    }
+  },
+  "video": {
+    "scope": {
+      "max_full_clip_seconds": 24.0,
+      "endpoint_tolerance": "max(0.25 seconds, two frame periods)",
+      "coverage": {
+        "all_mirror": {
+          "pairs": 39,
+          "compiled": 61,
+          "both_compiled": 29,
+          "scored": 31
+        },
+        "earlier_mirror": {
+          "pairs": 23,
+          "compiled": 34,
+          "both_compiled": 16,
+          "scored": 15
+        },
+        "eligible": {
+          "pairs": 31,
+          "compiled": 50,
+          "both_compiled": 24,
+          "scored": 31
+        },
+        "main": {
+          "pairs": 31,
+          "compiled": 50,
+          "both_compiled": 24,
+          "scored": 31
+        },
+        "prefix": {
+          "pairs": 0,
+          "compiled": 0,
+          "both_compiled": 0,
+          "scored": 0
+        },
+        "additional": {
+          "pairs": 16,
+          "compiled": 27,
+          "both_compiled": 13,
+          "scored": 16
+        }
+      },
+      "refusal_reasons": {
+        "Multiple or absent antecedents for a clause subject pronoun.": 8,
+        "A temporal connective has no separately recoverable event clause.": 1,
+        "Temporal subordinate clause has no recoverable subject.": 1,
+        "Missing an overt or inherited clause subject.": 2
+      },
+      "source_quality_flags": {
+        "1010": "The two captions express the same order despite opposite source labels.",
+        "159": "The visible clip is a title card for much of the interval and lacks the described event.",
+        "944": "A person dances earlier as well, so the two orders may both be visible."
+      }
+    },
+    "metrics": {
+      "matched_main": {
+        "whole": {
+          "total": 24,
+          "valid": 12,
+          "false": 5,
+          "both": 9,
+          "ranked": 16
+        },
+        "paired_whole": {
+          "total": 24,
+          "valid": 10,
+          "false": 1,
+          "both": 10,
+          "ranked": 18
+        },
+        "automatic": {
+          "total": 24,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20
+        },
+        "without_order": {
+          "total": 24,
+          "valid": 10,
+          "false": 4,
+          "both": 6,
+          "ranked": 18
+        }
+      },
+      "matched_prefix": {
+        "whole": {
+          "total": 0,
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 0
+        },
+        "paired_whole": {
+          "total": 0,
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 0
+        },
+        "automatic": {
+          "total": 0,
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 0
+        },
+        "without_order": {
+          "total": 0,
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 0
+        }
+      },
+      "matched_temporal": {
+        "whole": {
+          "total": 10,
+          "valid": 2,
+          "false": 2,
+          "both": 1,
+          "ranked": 5
+        },
+        "paired_whole": {
+          "total": 10,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 8
+        },
+        "automatic": {
+          "total": 10,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 8
+        },
+        "without_order": {
+          "total": 10,
+          "valid": 3,
+          "false": 2,
+          "both": 1,
+          "ranked": 6
+        }
+      },
+      "matched_decomposed": {
+        "whole": {
+          "total": 17,
+          "valid": 6,
+          "false": 3,
+          "both": 5,
+          "ranked": 10
+        },
+        "paired_whole": {
+          "total": 17,
+          "valid": 6,
+          "false": 1,
+          "both": 6,
+          "ranked": 13
+        },
+        "automatic": {
+          "total": 17,
+          "valid": 3,
+          "false": 0,
+          "both": 3,
+          "ranked": 14
+        },
+        "without_order": {
+          "total": 17,
+          "valid": 4,
+          "false": 2,
+          "both": 2,
+          "ranked": 12
+        }
+      },
+      "available_main": {
+        "whole": {
+          "total": 31,
+          "valid": 17,
+          "false": 6,
+          "both": 13,
+          "ranked": 22
+        },
+        "paired_whole": {
+          "total": 31,
+          "valid": 13,
+          "false": 2,
+          "both": 13,
+          "ranked": 24
+        },
+        "automatic": {
+          "total": 24,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20
+        },
+        "without_order": {
+          "total": 24,
+          "valid": 10,
+          "false": 4,
+          "both": 6,
+          "ranked": 18
+        }
+      },
+      "matched_additional": {
+        "whole": {
+          "total": 13,
+          "valid": 8,
+          "false": 2,
+          "both": 6,
+          "ranked": 9
+        },
+        "paired_whole": {
+          "total": 13,
+          "valid": 6,
+          "false": 0,
+          "both": 6,
+          "ranked": 11
+        },
+        "automatic": {
+          "total": 13,
+          "valid": 7,
+          "false": 1,
+          "both": 6,
+          "ranked": 12
+        },
+        "without_order": {
+          "total": 13,
+          "valid": 7,
+          "false": 1,
+          "both": 6,
+          "ranked": 11
+        }
+      },
+      "matched_excluding_source_flags": {
+        "whole": {
+          "total": 23,
+          "valid": 12,
+          "false": 5,
+          "both": 9,
+          "ranked": 16
+        },
+        "paired_whole": {
+          "total": 23,
+          "valid": 10,
+          "false": 1,
+          "both": 10,
+          "ranked": 18
+        },
+        "automatic": {
+          "total": 23,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 19
+        },
+        "without_order": {
+          "total": 23,
+          "valid": 10,
+          "false": 4,
+          "both": 6,
+          "ranked": 17
+        }
+      },
+      "eligible_end_to_end": {
+        "whole": {
+          "total": 31,
+          "valid": 17,
+          "false": 6,
+          "both": 13,
+          "ranked": 22
+        },
+        "paired_whole": {
+          "total": 31,
+          "valid": 13,
+          "false": 2,
+          "both": 13,
+          "ranked": 24
+        },
+        "automatic": {
+          "total": 31,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20
+        },
+        "without_order": {
+          "total": 31,
+          "valid": 10,
+          "false": 4,
+          "both": 6,
+          "ranked": 18
+        }
+      }
+    },
+    "examples": [
+      {
+        "label": "An explicit order rules out the edit",
+        "id": "498",
+        "captions": [
+          "A woman takes a cook book and gathers ingredients and materials on the counter.",
+          "A woman gathers ingredients and materials on the counter and then takes a cook book."
+        ],
+        "forms": [
+          {
+            "status": "compiled",
+            "reason": "",
+            "probes": [
+              "A woman takes a cook book.",
+              "A woman gathers ingredients and materials on the counter."
+            ],
+            "order": []
+          },
+          {
+            "status": "compiled",
+            "reason": "",
+            "probes": [
+              "A woman gathers ingredients and materials on the counter.",
+              "A woman takes a cook book."
+            ],
+            "order": [
+              "gather before take"
+            ]
+          }
+        ],
+        "scores": {
+          "automatic": [
+            0.9994728276567226,
+            0.02889311379233409
+          ],
+          "without_order": [
+            0.9994728276567226,
+            0.9418204760805753
+          ],
+          "whole": [
+            0.9999842702478415,
+            0.3704277205526954
+          ],
+          "paired_whole": [
+            0.9999250907033368,
+            5.829029691860952e-05
+          ]
+        }
+      },
+      {
+        "label": "Correct roles with weak visual support",
+        "id": "1204",
+        "captions": [
+          "A man is riding a horse and roping a calf.",
+          "A man is riding a calf and roping a horse"
+        ],
+        "forms": [
+          {
+            "status": "compiled",
+            "reason": "",
+            "probes": [
+              "A man is riding a horse.",
+              "A man roping a calf."
+            ],
+            "order": []
+          },
+          {
+            "status": "compiled",
+            "reason": "",
+            "probes": [
+              "A man is riding a calf.",
+              "A man roping a horse."
+            ],
+            "order": []
+          }
+        ],
+        "scores": {
+          "automatic": [
+            0.3857588574448534,
+            0.005734246102491035
+          ],
+          "without_order": [
+            0.3857588574448534,
+            0.005734246102491035
+          ],
+          "whole": [
+            0.8861288135723024,
+            0.0002936186936340553
+          ],
+          "paired_whole": [
+            0.888579656452456,
+            1.9755243699943986e-05
+          ]
+        }
+      },
+      {
+        "label": "Missing subject in a temporal clause",
+        "id": "181",
+        "captions": [
+          "The man looks at the ground behind him before serving the ball.",
+          "The man serves the ball and then looks at the ground behind him."
+        ],
+        "forms": [
+          {
+            "status": "refused",
+            "reason": "Temporal subordinate clause has no recoverable subject.",
+            "probes": [],
+            "order": []
+          },
+          {
+            "status": "compiled",
+            "reason": "",
+            "probes": [
+              "The man serves the ball.",
+              "The man looks at the ground behind him."
+            ],
+            "order": [
+              "serve before look"
+            ]
+          }
+        ],
+        "scores": {
+          "whole": [
+            0.0012912413076424938,
+            0.000117074446045742
+          ],
+          "paired_whole": [
+            9.562863678587072e-05,
+            2.9198990363013448e-05
+          ]
+        }
+      }
+    ],
+    "model": {
+      "model": "Qwen3-VL-8B-Instruct",
+      "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+      "versions": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6"
+      }
+    }
+  },
+  "tests": 770
+}

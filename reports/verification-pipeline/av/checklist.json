@@ -2,21 +2,40 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 100,
-      "title": "Test evidence quality on a larger external set",
+      "id": 101,
+      "title": "Choose visual inputs and improve caption compilation on new data",
       "status": "planned",
       "items": [
         {
-          "text": "Score visible actions with more temporal context while keeping speech windows short. Test on untouched sources to check whether coarse action windows caused misses.",
+          "text": "Reserve more questions about visible actions and add a frame-budget-matched comparison. This separates the value of context from the value of extra frames.",
           "done": false
         },
         {
-          "text": "Use paired whole-caption controls in visual verification. Audit a larger set of unambiguous role swaps and preserve the original evaluation protocol to test whether gains generalize.",
+          "text": "Review the compiler’s missing roles and ordering errors before widening the VideoCon test. This shows which changes affect genuine automatic coverage.",
           "done": false
         },
         {
-          "text": "Track which correct guesses have matching evidence and how many model calls each method uses. This shows whether the method improves both verdicts and the evidence behind them.",
+          "text": "Evaluate visual and speech evidence separately before tuning the final verdict. This distinguishes a correct answer from a correct assignment.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "Test evidence quality on a larger external set",
+      "status": "controls and external evaluation run",
+      "items": [
+        {
+          "text": "Compare both visual models with two target frames and with adjacent frames on the same 22 new AV-SpeakerBench clips.",
+          "done": true
+        },
+        {
+          "text": "Check evidence localization, shifted-interval controls, and visual model calls.",
+          "done": true
+        },
+        {
+          "text": "Compile original VideoCon captions automatically and compare against the frame-matched whole-caption baselines.",
+          "done": true
         }
       ]
     },
@@ -1836,5 +1855,6 @@
   "evidence_selection_followup_run": "exp/probabilistic_verification/evidence_selection_followup_20261129",
   "fixed_clips_and_partial_labels_run": "exp/probabilistic_verification/fixed_clips_and_partial_labels_20261129",
   "short_clip_benchmarks_run": "exp/probabilistic_verification/short_clip_benchmarks_20261129",
-  "external_binding_run": "exp/probabilistic_verification/external_binding_20261129"
+  "external_binding_run": "exp/probabilistic_verification/external_binding_20261129",
+  "visual_context_run": "exp/probabilistic_verification/next_external_binding_20261129"
 }
