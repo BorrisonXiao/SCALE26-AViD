@@ -2,6 +2,35 @@
   "updated": "2026-11-29",
   "steps": [
     {
+      "id": 98,
+      "title": "Collect and evaluate grounded roles on short clips",
+      "status": "planned",
+      "items": [
+        "Create source-disjoint clips with two plausible people or objects and an independently checked original and swapped assignment. This isolates relation binding.",
+        "Include a few claims that need both a depicted action and a speech or sound observation. This checks composition across sources.",
+        "Fit the same small classifier with claim, relation and mixed labels. Test on untouched clips and count correct relation decisions, correct claim pairs and annotation cost."
+      ]
+    },
+    {
+      "id": 97,
+      "title": "Test short-clip verification and mixed supervision",
+      "status": "pilot complete",
+      "items": [
+        {
+          "text": "Compared whole-claim, independent and shared-frame inference on six reviewed examples.",
+          "done": true
+        },
+        {
+          "text": "Ran three seeds per supervision condition with 34 optional relation labels in the mixed condition.",
+          "done": true
+        },
+        {
+          "text": "Validated the native training loop and checked exact inference.",
+          "done": true
+        }
+      ]
+    },
+    {
       "id": 25,
       "title": "Freeze compiler and start a controlled relation-learning experiment",
       "status": "deferred",
@@ -1632,29 +1661,34 @@
       "title": "Build conjunctions with marked speech, sound, or visual evidence",
       "status": "planned",
       "items": [
-        "Give each required part its own checked evidence and edit one part at a time. Goal is to test when mixed evidence and whole-claim labels can recover individual relations."
+        "Give each required part its own checked evidence and edit one part at a time. Goal is to test when mixed evidence and whole-claim labels can recover individual relations.",
+        {
+          "text": "Record optional local labels for action roles, sound or speech with source and time. This tests whether mixed supervision helps across modalities.",
+          "done": false
+        }
       ]
     },
     {
       "id": 96,
       "title": "Test target-specific visual final proposals",
-      "status": "planned",
+      "status": "deferred extension",
       "items": [
         "Keep fixed tracker points and compare generic final boxes with proposals conditioned on the target crop. Goal is to isolate proposal recovery from vote failures."
-      ]
+      ],
+      "note": "Continue the short-clip verification comparison first. Long-recording retrieval and tracking can be evaluated later."
     },
     {
       "id": 38,
       "title": "Design features and training data separately",
       "status": "planned",
       "items": [
-        "Write a feature comparison using uniform frames, keyframes for long clips and attention scores when available. For speech and sound specify aligned windows and speaker-timed transcript spans. Goal is to isolate the effect of selection.",
+        "Use the same uniform frame budget and full short audio across methods. Defer long recordings and learned selection to an extension.",
         "Use one evidence set per binding pair and compare each assignment on that same evidence. Goal is to measure binding without changing the input.",
         "Plan independent labels and a source-disjoint training set before fitting. Goal is to reserve the current logical forms and frame pairs for benchmark development."
       ]
     }
   ],
-  "intro": "The current report explains how evidence is selected and presents the four follow-up comparisons.",
+  "intro": "Use supplied short clips for the first paper experiments. Finding evidence in long recordings is an extension.",
   "temporal_diagnostic": {
     "source_path": "exp/probabilistic_verification/temporal_audit_20261028/current_behavior.json",
     "artifact": "temporal_compilation_check.json",
@@ -1751,5 +1785,6 @@
   "threshold_transfer_and_automatic_tracking_run": "exp/probabilistic_verification/threshold_transfer_and_automatic_tracking_20261128",
   "matched_speech_and_checked_endpoints_run": "exp/probabilistic_verification/matched_speech_and_checked_endpoints_20261129",
   "parallel_training_pilot_run": "exp/probabilistic_verification/parallel_training_pilot_20261129",
-  "evidence_selection_followup_run": "exp/probabilistic_verification/evidence_selection_followup_20261129"
+  "evidence_selection_followup_run": "exp/probabilistic_verification/evidence_selection_followup_20261129",
+  "fixed_clips_and_partial_labels_run": "exp/probabilistic_verification/fixed_clips_and_partial_labels_20261129"
 }

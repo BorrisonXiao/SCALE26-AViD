@@ -1,0 +1,1534 @@
+{
+  "training": [
+    {
+      "method": "claim_only",
+      "seed": 17,
+      "fit": {
+        "epochs": 15,
+        "training_examples": 136,
+        "elapsed_seconds": 10.185304556041956,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.5676841246814912,
+            "parameter_change_l2": 1.2711227108256151
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5296513674985047,
+            "parameter_change_l2": 1.5126781220158072
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5092608623876247,
+            "parameter_change_l2": 1.7079596021793264
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.508057203212131,
+            "parameter_change_l2": 1.8821929166720575
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.5042731659099201,
+            "parameter_change_l2": 2.133391540650995
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.49707795300973934,
+            "parameter_change_l2": 2.294543968143829
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.4937617105473092,
+            "parameter_change_l2": 2.442107783623774
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.4810058582180073,
+            "parameter_change_l2": 2.634243096826886
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.48082689517905874,
+            "parameter_change_l2": 2.7762338812900906
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.4785031837772535,
+            "parameter_change_l2": 2.9623912170380744
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.47065823940193624,
+            "parameter_change_l2": 3.1643660573739867
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.4631602635562891,
+            "parameter_change_l2": 3.3615247223153366
+          },
+          {
+            "epoch": 13,
+            "mean_nll": 0.46071749761561037,
+            "parameter_change_l2": 3.5229115643792275
+          },
+          {
+            "epoch": 14,
+            "mean_nll": 0.45847329191495423,
+            "parameter_change_l2": 3.727461949781966
+          },
+          {
+            "epoch": 15,
+            "mean_nll": 0.45034628709412144,
+            "parameter_change_l2": 3.9389448462577503
+          }
+        ],
+        "parameter_change_l2": 3.9389448462577503,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of the supplied root state",
+        "label_scope": "claim only",
+        "device": "cpu",
+        "seed": 17
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 3,
+          "false_accepted": 1,
+          "groups": 3,
+          "strict_groups": 2,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 10,
+          "cutoff": 0.36934878637577173
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 3,
+          "false_accepted": 1,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 5,
+          "distinct_relations": 24,
+          "correct_relations": 18,
+          "cutoff": 0.36934878637577173
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 136,
+      "relation_labels": 0
+    },
+    {
+      "method": "mixed",
+      "seed": 17,
+      "fit": {
+        "epochs": 12,
+        "training_examples": 170,
+        "elapsed_seconds": 8.910829884931445,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.5768841289092111,
+            "parameter_change_l2": 1.3118867400613288
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5405828227234112,
+            "parameter_change_l2": 1.5824529020114564
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5247555722454457,
+            "parameter_change_l2": 1.916997452583637
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.5152072708392602,
+            "parameter_change_l2": 2.1767024324531294
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.4971195137431326,
+            "parameter_change_l2": 2.4428610789929954
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.48919113764895916,
+            "parameter_change_l2": 2.7200042251816594
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.49463562230613634,
+            "parameter_change_l2": 2.9564543732164186
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.487036881744852,
+            "parameter_change_l2": 3.2206911008996775
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.4740928385159377,
+            "parameter_change_l2": 3.4489294945873086
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.4622171848886243,
+            "parameter_change_l2": 3.676175400873898
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.46718996383267897,
+            "parameter_change_l2": 3.881430475775256
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.4574200547731032,
+            "parameter_change_l2": 4.105330430616676
+          }
+        ],
+        "parameter_change_l2": 4.105330430616676,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of each supplied query state",
+        "label_scope": "claim and relation",
+        "device": "cpu",
+        "seed": 17,
+        "claim_examples": 136,
+        "relation_examples": 34
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 2,
+          "false_accepted": 1,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 10,
+          "cutoff": 0.3627256338979228
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 3,
+          "false_accepted": 0,
+          "groups": 6,
+          "strict_groups": 3,
+          "ranked_groups": 5,
+          "distinct_relations": 24,
+          "correct_relations": 20,
+          "cutoff": 0.3627256338979228
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 136,
+      "relation_labels": 34
+    },
+    {
+      "method": "relation_only",
+      "seed": 17,
+      "fit": {
+        "epochs": 15,
+        "training_examples": 136,
+        "elapsed_seconds": 2.9674155432730913,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.6424969578672505,
+            "parameter_change_l2": 0.9532585884377596
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5979564718302742,
+            "parameter_change_l2": 1.2244391518879625
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5699098062020593,
+            "parameter_change_l2": 1.4750921518011275
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.5702510585202784,
+            "parameter_change_l2": 1.7094898392987636
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.5575381982250839,
+            "parameter_change_l2": 1.9297262488944869
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.5568580117805524,
+            "parameter_change_l2": 2.1847612581662417
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.546935538310549,
+            "parameter_change_l2": 2.4448694232297643
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.5368730139463539,
+            "parameter_change_l2": 2.653186125747661
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.5201818268123065,
+            "parameter_change_l2": 2.8871845313974527
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.5171110868883355,
+            "parameter_change_l2": 3.1199021958530424
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.5158235885988314,
+            "parameter_change_l2": 3.3188582005801464
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.4999389030686789,
+            "parameter_change_l2": 3.531046574644036
+          },
+          {
+            "epoch": 13,
+            "mean_nll": 0.48469776001716647,
+            "parameter_change_l2": 3.7452091832424212
+          },
+          {
+            "epoch": 14,
+            "mean_nll": 0.500952208047299,
+            "parameter_change_l2": 3.9421057488366698
+          },
+          {
+            "epoch": 15,
+            "mean_nll": 0.475378347381832,
+            "parameter_change_l2": 4.139358263578574
+          }
+        ],
+        "parameter_change_l2": 4.139358263578574,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of each supplied query state",
+        "label_scope": "relation only",
+        "device": "cpu",
+        "seed": 17,
+        "claim_examples": 0,
+        "relation_examples": 136
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 1,
+          "false_accepted": 0,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 9,
+          "cutoff": 0.4434575476536638
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 3,
+          "false_accepted": 1,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 6,
+          "distinct_relations": 24,
+          "correct_relations": 18,
+          "cutoff": 0.4434575476536638
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 0,
+      "relation_labels": 136
+    },
+    {
+      "method": "claim_only",
+      "seed": 23,
+      "fit": {
+        "epochs": 15,
+        "training_examples": 136,
+        "elapsed_seconds": 11.056057751178741,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.5740962549303937,
+            "parameter_change_l2": 0.910959539778833
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5146857062255298,
+            "parameter_change_l2": 1.1853768540108183
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5089024892997616,
+            "parameter_change_l2": 1.3941720245812221
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.5081153910193684,
+            "parameter_change_l2": 1.653285166852716
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.4943385305549241,
+            "parameter_change_l2": 1.8593811940037932
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.49715972193447844,
+            "parameter_change_l2": 2.07050093384498
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.4752572173299085,
+            "parameter_change_l2": 2.2613424459803086
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.4854682274511132,
+            "parameter_change_l2": 2.4400918585441254
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.4648468124096367,
+            "parameter_change_l2": 2.643045789339037
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.469582684090161,
+            "parameter_change_l2": 2.83134045607432
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.46974986079763176,
+            "parameter_change_l2": 3.015841477003137
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.46630477702225653,
+            "parameter_change_l2": 3.2171201476281097
+          },
+          {
+            "epoch": 13,
+            "mean_nll": 0.45220464377263003,
+            "parameter_change_l2": 3.403165239162803
+          },
+          {
+            "epoch": 14,
+            "mean_nll": 0.4445559248095793,
+            "parameter_change_l2": 3.615116227763876
+          },
+          {
+            "epoch": 15,
+            "mean_nll": 0.4459234466411041,
+            "parameter_change_l2": 3.8123836735216505
+          }
+        ],
+        "parameter_change_l2": 3.8123836735216505,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of the supplied root state",
+        "label_scope": "claim only",
+        "device": "cpu",
+        "seed": 23
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 2,
+          "false_accepted": 0,
+          "groups": 3,
+          "strict_groups": 2,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 10,
+          "cutoff": 0.36377545354904156
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 2,
+          "false_accepted": 1,
+          "groups": 6,
+          "strict_groups": 1,
+          "ranked_groups": 5,
+          "distinct_relations": 24,
+          "correct_relations": 17,
+          "cutoff": 0.36377545354904156
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 136,
+      "relation_labels": 0
+    },
+    {
+      "method": "mixed",
+      "seed": 23,
+      "fit": {
+        "epochs": 12,
+        "training_examples": 170,
+        "elapsed_seconds": 9.175483092665672,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.5843407428036015,
+            "parameter_change_l2": 1.0105168452974167
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5212704055645366,
+            "parameter_change_l2": 1.3631461719715152
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.517068195430939,
+            "parameter_change_l2": 1.6569305330770905
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.4972025752965284,
+            "parameter_change_l2": 1.9013482207260268
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.4969370821855113,
+            "parameter_change_l2": 2.1640015551623537
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.4884633973001351,
+            "parameter_change_l2": 2.418226315387612
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.485247510944577,
+            "parameter_change_l2": 2.6582873166329026
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.47584249123522315,
+            "parameter_change_l2": 2.885429271297375
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.46504247394734916,
+            "parameter_change_l2": 3.1242496100546138
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.4699262669532593,
+            "parameter_change_l2": 3.35050739436885
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.45843306704652526,
+            "parameter_change_l2": 3.5748466537160777
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.4448541792296724,
+            "parameter_change_l2": 3.820200603889288
+          }
+        ],
+        "parameter_change_l2": 3.820200603889288,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of each supplied query state",
+        "label_scope": "claim and relation",
+        "device": "cpu",
+        "seed": 23,
+        "claim_examples": 136,
+        "relation_examples": 34
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 2,
+          "false_accepted": 1,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 10,
+          "cutoff": 0.43312090912560597
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 3,
+          "false_accepted": 1,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 5,
+          "distinct_relations": 24,
+          "correct_relations": 20,
+          "cutoff": 0.43312090912560597
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 136,
+      "relation_labels": 34
+    },
+    {
+      "method": "relation_only",
+      "seed": 23,
+      "fit": {
+        "epochs": 15,
+        "training_examples": 136,
+        "elapsed_seconds": 2.9440159630030394,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.648994888382191,
+            "parameter_change_l2": 0.9287770877967817
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5961916773766347,
+            "parameter_change_l2": 1.2092845195884312
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5777531475537789,
+            "parameter_change_l2": 1.4807701993903213
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.56174095898162,
+            "parameter_change_l2": 1.7044405705783212
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.5642676646233653,
+            "parameter_change_l2": 1.9490077046869898
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.5426046087629368,
+            "parameter_change_l2": 2.195991917200329
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.5362226467631255,
+            "parameter_change_l2": 2.4523914450821893
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.5255609010980247,
+            "parameter_change_l2": 2.6675667627189448
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.5136439557519552,
+            "parameter_change_l2": 2.9058376037519085
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.5252602386609833,
+            "parameter_change_l2": 3.139252550784934
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.49976487228449973,
+            "parameter_change_l2": 3.3445606688093727
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.5011141467279346,
+            "parameter_change_l2": 3.591539065946935
+          },
+          {
+            "epoch": 13,
+            "mean_nll": 0.5180338082226633,
+            "parameter_change_l2": 3.8296110379920396
+          },
+          {
+            "epoch": 14,
+            "mean_nll": 0.4927889143590935,
+            "parameter_change_l2": 4.045288141709715
+          },
+          {
+            "epoch": 15,
+            "mean_nll": 0.47205039517930414,
+            "parameter_change_l2": 4.267134713475061
+          }
+        ],
+        "parameter_change_l2": 4.267134713475061,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of each supplied query state",
+        "label_scope": "relation only",
+        "device": "cpu",
+        "seed": 23,
+        "claim_examples": 0,
+        "relation_examples": 136
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 1,
+          "false_accepted": 0,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 9,
+          "cutoff": 0.34055942312683535
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 3,
+          "false_accepted": 3,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 6,
+          "distinct_relations": 24,
+          "correct_relations": 18,
+          "cutoff": 0.34055942312683535
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 0,
+      "relation_labels": 136
+    },
+    {
+      "method": "claim_only",
+      "seed": 41,
+      "fit": {
+        "epochs": 15,
+        "training_examples": 136,
+        "elapsed_seconds": 10.147646769881248,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.5673501598290486,
+            "parameter_change_l2": 1.0124316747982305
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5171809240076222,
+            "parameter_change_l2": 1.3490744422446346
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5109196654407211,
+            "parameter_change_l2": 1.5630343065650636
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.4935342117839285,
+            "parameter_change_l2": 1.7943907752024741
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.4825581614661491,
+            "parameter_change_l2": 2.0231892146035997
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.48471910034304033,
+            "parameter_change_l2": 2.2432166171553867
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.477416196970163,
+            "parameter_change_l2": 2.4828892870914956
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.4797479162179043,
+            "parameter_change_l2": 2.7002851093811095
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.46908932344900856,
+            "parameter_change_l2": 2.941715441847493
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.46907051788364257,
+            "parameter_change_l2": 3.1641969880729826
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.4602366754505236,
+            "parameter_change_l2": 3.37045607717508
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.4524680497464665,
+            "parameter_change_l2": 3.5728479479745454
+          },
+          {
+            "epoch": 13,
+            "mean_nll": 0.45156647817790857,
+            "parameter_change_l2": 3.7930639421269756
+          },
+          {
+            "epoch": 14,
+            "mean_nll": 0.43881615716453254,
+            "parameter_change_l2": 3.9862153884929317
+          },
+          {
+            "epoch": 15,
+            "mean_nll": 0.4395561225865613,
+            "parameter_change_l2": 4.1621881940569985
+          }
+        ],
+        "parameter_change_l2": 4.1621881940569985,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of the supplied root state",
+        "label_scope": "claim only",
+        "device": "cpu",
+        "seed": 41
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 2,
+          "false_accepted": 1,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 10,
+          "cutoff": 0.4239851453296515
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 4,
+          "false_accepted": 3,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 5,
+          "distinct_relations": 24,
+          "correct_relations": 19,
+          "cutoff": 0.4239851453296515
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 136,
+      "relation_labels": 0
+    },
+    {
+      "method": "mixed",
+      "seed": 41,
+      "fit": {
+        "epochs": 12,
+        "training_examples": 170,
+        "elapsed_seconds": 8.784538993611932,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.5768791062137694,
+            "parameter_change_l2": 1.0596715815483146
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.5321832678571681,
+            "parameter_change_l2": 1.3987268466559013
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5101866694374076,
+            "parameter_change_l2": 1.6860110330110487
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.5074140318292637,
+            "parameter_change_l2": 1.927920463385459
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.49696081273598236,
+            "parameter_change_l2": 2.3086438660792403
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.4908874200720959,
+            "parameter_change_l2": 2.579580395339261
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.48243418738900745,
+            "parameter_change_l2": 2.8606036483168498
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.473095214089313,
+            "parameter_change_l2": 3.1089131115682727
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.47456229222657853,
+            "parameter_change_l2": 3.355739983556017
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.4586528874260252,
+            "parameter_change_l2": 3.5874860545527465
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.4626871696396767,
+            "parameter_change_l2": 3.8361111755823787
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.4543198084711334,
+            "parameter_change_l2": 4.076793928434802
+          }
+        ],
+        "parameter_change_l2": 4.076793928434802,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of each supplied query state",
+        "label_scope": "claim and relation",
+        "device": "cpu",
+        "seed": 41,
+        "claim_examples": 136,
+        "relation_examples": 34
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 2,
+          "false_accepted": 1,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 11,
+          "cutoff": 0.36112735991331796
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 4,
+          "false_accepted": 3,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 5,
+          "distinct_relations": 24,
+          "correct_relations": 18,
+          "cutoff": 0.36112735991331796
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 136,
+      "relation_labels": 34
+    },
+    {
+      "method": "relation_only",
+      "seed": 41,
+      "fit": {
+        "epochs": 15,
+        "training_examples": 136,
+        "elapsed_seconds": 2.948535168543458,
+        "history": [
+          {
+            "epoch": 1,
+            "mean_nll": 0.6393717350462331,
+            "parameter_change_l2": 0.9627136776843307
+          },
+          {
+            "epoch": 2,
+            "mean_nll": 0.593095550671139,
+            "parameter_change_l2": 1.25276090584192
+          },
+          {
+            "epoch": 3,
+            "mean_nll": 0.5738400798184052,
+            "parameter_change_l2": 1.5200736941742605
+          },
+          {
+            "epoch": 4,
+            "mean_nll": 0.5712813227567604,
+            "parameter_change_l2": 1.7617232668174951
+          },
+          {
+            "epoch": 5,
+            "mean_nll": 0.5525581876817294,
+            "parameter_change_l2": 2.008877467214301
+          },
+          {
+            "epoch": 6,
+            "mean_nll": 0.5466707211970153,
+            "parameter_change_l2": 2.2651519414907884
+          },
+          {
+            "epoch": 7,
+            "mean_nll": 0.5306261058456724,
+            "parameter_change_l2": 2.4780623029947106
+          },
+          {
+            "epoch": 8,
+            "mean_nll": 0.5333118238784,
+            "parameter_change_l2": 2.7018794873023055
+          },
+          {
+            "epoch": 9,
+            "mean_nll": 0.5399541531437945,
+            "parameter_change_l2": 2.9223916889936654
+          },
+          {
+            "epoch": 10,
+            "mean_nll": 0.5073298239666412,
+            "parameter_change_l2": 3.1374574674627618
+          },
+          {
+            "epoch": 11,
+            "mean_nll": 0.5142452994531058,
+            "parameter_change_l2": 3.3505001498365146
+          },
+          {
+            "epoch": 12,
+            "mean_nll": 0.5076374284460824,
+            "parameter_change_l2": 3.569185078469014
+          },
+          {
+            "epoch": 13,
+            "mean_nll": 0.5054778062650669,
+            "parameter_change_l2": 3.7940561483754527
+          },
+          {
+            "epoch": 14,
+            "mean_nll": 0.5000466418288037,
+            "parameter_change_l2": 4.039675488842843
+          },
+          {
+            "epoch": 15,
+            "mean_nll": 0.48359455356794,
+            "parameter_change_l2": 4.284519734411161
+          }
+        ],
+        "parameter_change_l2": 4.284519734411161,
+        "trainable_parameters": 50817,
+        "feature_names": [
+          "frozen media-and-proposition representation"
+        ],
+        "loss": "negative log probability of each supplied query state",
+        "label_scope": "relation only",
+        "device": "cpu",
+        "seed": 41,
+        "claim_examples": 0,
+        "relation_examples": 136
+      },
+      "metrics": {
+        "test": {
+          "positive": 3,
+          "negative": 9,
+          "valid_accepted": 1,
+          "false_accepted": 0,
+          "groups": 3,
+          "strict_groups": 1,
+          "ranked_groups": 3,
+          "distinct_relations": 12,
+          "correct_relations": 9,
+          "cutoff": 0.34073628914913695
+        },
+        "new_test": {
+          "positive": 6,
+          "negative": 18,
+          "valid_accepted": 3,
+          "false_accepted": 3,
+          "groups": 6,
+          "strict_groups": 2,
+          "ranked_groups": 6,
+          "distinct_relations": 24,
+          "correct_relations": 17,
+          "cutoff": 0.34073628914913695
+        }
+      },
+      "updates": 2040,
+      "exact_checks": 36,
+      "claim_labels": 0,
+      "relation_labels": 136
+    }
+  ],
+  "example": {
+    "id": "o_617f383958b971996c0f",
+    "target": "supported",
+    "statement": "The speaker presents using a search engine and using a content repository as alternatives.",
+    "passage": "Bed017:534",
+    "text": "now, depending on what the search engine or the content repository - depending on which -",
+    "pair": "ICSI:Bed017:0"
+  },
+  "video": {
+    "rows": [
+      {
+        "id": "presenter_and_chart",
+        "clip": "AsP-FZHuSGndV61Y_0000",
+        "claim": "At least one sampled frame shows both a presenter seated at a desk and a polling line chart.",
+        "supported": false,
+        "targets": [
+          "a presenter seated at a desk",
+          "a polling line chart"
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "sha256": "9f291163194d78a0cd20d219639e0eb08605b4d411439fdff999ce724596d5ec",
+            "presence": [
+              [
+                0.999999041719179,
+                9.364391726928176e-07,
+                2.184164839050437e-08
+              ],
+              [
+                9.729401055966764e-07,
+                0.9999938983059347,
+                5.128753959896952e-06
+              ]
+            ]
+          },
+          {
+            "time": 4,
+            "sha256": "9d34929a70a56ea184ca8bae8d5631cc8fcb3b08512bfd03d76f62e3ed6b5a65",
+            "presence": [
+              [
+                7.292996948473563e-07,
+                0.9999981064102874,
+                1.164290017665991e-06
+              ],
+              [
+                2.787525804944891e-07,
+                0.9999989302719171,
+                7.909755024722049e-07
+              ]
+            ]
+          },
+          {
+            "time": 8,
+            "sha256": "96c54fa6b87cd5b15d59f81ad181d8a6db4421522c893c3841ca4dbe2e8604b7",
+            "presence": [
+              [
+                4.853489227111575e-07,
+                0.9999987990546544,
+                7.155964229216528e-07
+              ],
+              [
+                0.999997022524491,
+                2.8640603097226637e-06,
+                1.1341519932348863e-07
+              ]
+            ]
+          }
+        ],
+        "scores": {
+          "whole_claim": 0.9982072195766718,
+          "independent_frames": 0.9999960642514137,
+          "shared_frame": 1.4582863826159245e-06,
+          "text_only": 0.5895739082434406
+        }
+      },
+      {
+        "id": "live_broadcast",
+        "clip": "cOlpi3JO6DAKxR3c_0000",
+        "claim": "At least one sampled frame shows both a mission control room full of computer desks and two presenters sitting at a studio desk.",
+        "supported": false,
+        "targets": [
+          "a mission control room full of computer desks",
+          "two presenters sitting at a studio desk"
+        ],
+        "frames": [
+          {
+            "time": 10,
+            "sha256": "969fd059cf8653ba3aad67188ea5d95a463999b9fa6f8dc3bb9d83206fc81753",
+            "presence": [
+              [
+                0.9999853192948391,
+                1.4183600511266892e-05,
+                4.971046495617422e-07
+              ],
+              [
+                6.616663802323631e-05,
+                0.9998991634131464,
+                3.466994883026683e-05
+              ]
+            ]
+          },
+          {
+            "time": 12,
+            "sha256": "189c5f3f3fa3fcc940a9ed9b8516cea6be9888ae7b1ed4740992ad1a4e5846a7",
+            "presence": [
+              [
+                0.9999833384923054,
+                1.607206633629613e-05,
+                5.894413582436746e-07
+              ],
+              [
+                5.2520672290483515e-05,
+                0.9999170534373838,
+                3.0425890325641954e-05
+              ]
+            ]
+          },
+          {
+            "time": 14,
+            "sha256": "47158fc2879176674c64b47dfc7e9fdf14061bf4c54d5d92d1ef0ce7e788a261",
+            "presence": [
+              [
+                0.0010938792828781658,
+                0.9986240752230595,
+                0.0002820454940623168
+              ],
+              [
+                0.99999915230254,
+                8.108768653930643e-07,
+                3.6820594446775236e-08
+              ]
+            ]
+          }
+        ],
+        "scores": {
+          "whole_claim": 0.9999796686574076,
+          "independent_frames": 0.9999991521588109,
+          "shared_frame": 0.0012124305207996105,
+          "text_only": 0.0010641972219237394
+        }
+      },
+      {
+        "id": "lander_and_globe",
+        "clip": "mN-IA2q2qzs3ViUj_0000",
+        "claim": "At least one sampled frame shows both a photograph of a lander in an indoor workshop and a labeled globe of the Moon.",
+        "supported": false,
+        "targets": [
+          "a photograph of a lander in an indoor workshop",
+          "a labeled globe of the Moon"
+        ],
+        "frames": [
+          {
+            "time": 4,
+            "sha256": "053a9d95360d4e9e55bc55219d53e986e29157b2f257445ece855705aa37aa93",
+            "presence": [
+              [
+                0.9999933069342595,
+                6.15514494515287e-06,
+                5.379207953663869e-07
+              ],
+              [
+                1.3430634506978143e-05,
+                0.9999478657375962,
+                3.8703627896896036e-05
+              ]
+            ]
+          },
+          {
+            "time": 8,
+            "sha256": "35c8bd6d83d728d79860d837d769f5009b440151538dba360932d7fec4f963e2",
+            "presence": [
+              [
+                6.755734814328393e-06,
+                0.999989658018513,
+                3.5862466725706312e-06
+              ],
+              [
+                0.006731120906884979,
+                0.9928346352625698,
+                0.00043424383054528804
+              ]
+            ]
+          },
+          {
+            "time": 14,
+            "sha256": "1480705fd8564cd57ef13177f3d14ef3194d74be8bdd379875193a3801a16e7d",
+            "presence": [
+              [
+                1.8439603901530751e-07,
+                0.9999992691975467,
+                5.46406414303704e-07
+              ],
+              [
+                0.9999484665558562,
+                5.0162555707598466e-05,
+                1.3708884361405828e-06
+              ]
+            ]
+          }
+        ],
+        "scores": {
+          "whole_claim": 0.9850849239859197,
+          "independent_frames": 0.9999421214444653,
+          "shared_frame": 1.366040172363286e-05,
+          "text_only": 0.00826250676959195
+        }
+      },
+      {
+        "id": "sign_and_flag",
+        "clip": "AsP-FZHuSGndV61Y_0000",
+        "claim": "At least one sampled frame shows both a hand-lettered white protest sign and a blue and yellow flag.",
+        "supported": true,
+        "targets": [
+          "a hand-lettered white protest sign",
+          "a blue and yellow flag"
+        ],
+        "frames": [
+          {
+            "time": 2,
+            "sha256": "31b7ad1f9c1c15d8ac6ec34f73d834139fd0e0f2b2cb9347eb749bdc4c5e6709",
+            "presence": [
+              [
+                3.207065417577194e-06,
+                0.9999957137016507,
+                1.0792329316258037e-06
+              ],
+              [
+                2.6640036135254437e-07,
+                0.9999993955755824,
+                3.380240563542842e-07
+              ]
+            ]
+          },
+          {
+            "time": 4,
+            "sha256": "9d34929a70a56ea184ca8bae8d5631cc8fcb3b08512bfd03d76f62e3ed6b5a65",
+            "presence": [
+              [
+                0.9999930741128211,
+                6.2732309818341445e-06,
+                6.526561970060564e-07
+              ],
+              [
+                0.9999837203560853,
+                1.4897984951173993e-05,
+                1.3816589634345353e-06
+              ]
+            ]
+          },
+          {
+            "time": 6,
+            "sha256": "c0c5c51c05749f7710e8e4a52ff2894d4b9796606a6f755c2c25ed68313ce2d2",
+            "presence": [
+              [
+                1.3302964886820773e-06,
+                0.9999961421779586,
+                2.5275255528483106e-06
+              ],
+              [
+                2.7171636761471284e-05,
+                0.9998024428144673,
+                0.0001703855487713744
+              ]
+            ]
+          }
+        ],
+        "scores": {
+          "whole_claim": 0.999998008120295,
+          "independent_frames": 0.9999767950597596,
+          "shared_frame": 0.9999767945816577,
+          "text_only": 0.38444380473840023
+        }
+      },
+      {
+        "id": "foreground_and_hill",
+        "clip": "1_vFCdDg0FbtNRhy_0000",
+        "claim": "At least one sampled frame shows both a person draped in white cloth and a rocky hillside.",
+        "supported": true,
+        "targets": [
+          "a person draped in white cloth",
+          "a rocky hillside"
+        ],
+        "frames": [
+          {
+            "time": 4,
+            "sha256": "9d0c302fc0149d0d22b4199a43c6ab2eb1427e7a4ceaa4ecdf2c58002dea2920",
+            "presence": [
+              [
+                0.9999978451731227,
+                1.9982981678930825e-06,
+                1.5652870943126393e-07
+              ],
+              [
+                0.9999939813252796,
+                5.350741358193474e-06,
+                6.679333621332717e-07
+              ]
+            ]
+          },
+          {
+            "time": 8,
+            "sha256": "190bd29fe2c25a0208a79b388d47e3cbdbdf3f70d0cc14a437fcab93adf5e001",
+            "presence": [
+              [
+                0.9999963542343067,
+                3.357836607883877e-06,
+                2.8792908544711336e-07
+              ],
+              [
+                0.9999910833466048,
+                7.974416315256467e-06,
+                9.422370800564737e-07
+              ]
+            ]
+          },
+          {
+            "time": 12,
+            "sha256": "8180f35cc722ce8db9e4710e4da5ab3bc13ab61bae14274b31a54d23a0e98b3f",
+            "presence": [
+              [
+                0.9999943969550307,
+                5.261386289451472e-06,
+                3.4165867982639486e-07
+              ],
+              [
+                0.9999913767251589,
+                7.840606810633946e-06,
+                7.826680304423878e-07
+              ]
+            ]
+          }
+        ],
+        "scores": {
+          "whole_claim": 0.9999997107450418,
+          "independent_frames": 0.9999999999999996,
+          "shared_frame": 0.9999999999999984,
+          "text_only": 0.3101138887404188
+        }
+      },
+      {
+        "id": "vans_on_road",
+        "clip": "q31-ku3atOqc8j-N_0000",
+        "claim": "At least one sampled frame shows both a white police van and a dark blue van.",
+        "supported": true,
+        "targets": [
+          "a white police van",
+          "a dark blue van"
+        ],
+        "frames": [
+          {
+            "time": 0,
+            "sha256": "e15f8999eab7c887475acfbe47bd842118a8f6551a394ecfafca97d888a19c8b",
+            "presence": [
+              [
+                0.9999951299699101,
+                4.257874989149663e-06,
+                6.121551007391114e-07
+              ],
+              [
+                0.8143795914484624,
+                0.18530945819221506,
+                0.00031095035932254014
+              ]
+            ]
+          },
+          {
+            "time": 2,
+            "sha256": "07f6f2c8169676fb2809398592d8e0c391813b61cf3b040a5900be2133ae5047",
+            "presence": [
+              [
+                0.9999933202317424,
+                5.841739919085867e-06,
+                8.380283385323015e-07
+              ],
+              [
+                0.6693022169288021,
+                0.33000450992329067,
+                0.000693273147907354
+              ]
+            ]
+          },
+          {
+            "time": 4,
+            "sha256": "90ec43f13edf7661a519a835dac0a3b150eae65ae7d5f66853105f44e12227b0",
+            "presence": [
+              [
+                0.9999992546499813,
+                6.389730539116213e-07,
+                1.063769647894097e-07
+              ],
+              [
+                0.9986849944812921,
+                0.0012666460999388764,
+                4.835941876902323e-05
+              ]
+            ]
+          }
+        ],
+        "scores": {
+          "whole_claim": 0.9993964066749204,
+          "independent_frames": 0.9999192793624931,
+          "shared_frame": 0.9999192308522863,
+          "text_only": 0.18213226426207535
+        }
+      }
+    ],
+    "summary": {
+      "whole_claim": {
+        "valid": 3,
+        "false": 3
+      },
+      "independent_frames": {
+        "valid": 3,
+        "false": 3
+      },
+      "shared_frame": {
+        "valid": 3,
+        "false": 0
+      },
+      "text_only": {
+        "valid": 0,
+        "false": 1
+      }
+    },
+    "threshold": 0.5,
+    "scorer": {
+      "model": "Qwen3-VL-8B-Instruct",
+      "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+      "versions": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6"
+      }
+    },
+    "recordings": 5,
+    "verified_programs": 12
+  },
+  "tests": 765
+}

@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Adopted supplied short clips for the first paper experiments and compared four methods on the same frames.",
+          "href": "#fixed-clip-comparison",
+          "label": "Fixed-clip comparison"
+        },
+        {
+          "text": "Trained DeepProbLog from whole-claim and grounded speech relation labels, separately and together.",
+          "href": "#partial-supervision-results",
+          "label": "Mixed supervision"
+        },
+        {
           "text": "Audited speech windows, tested grouping repeated words and measured final visual box coverage.",
           "href": "#how-evidence-is-selected",
           "label": "Evidence selection"
