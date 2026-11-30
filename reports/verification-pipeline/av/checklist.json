@@ -2,21 +2,44 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 102,
-      "title": "Check new compilations against the media and verify local relations",
+      "id": 103,
+      "title": "Improve visual relation scores and reliable logical forms",
       "status": "planned",
       "items": [
         {
-          "text": "Run the repaired VideoCon captions on the same frames and whole-caption baselines to see whether additional coverage improves verification.",
+          "text": "Compare short video inputs and matched still frames on the reviewed cases to see whether motion cues recover missed actions and event times.",
           "done": false
         },
         {
-          "text": "Use checked participant–object and event-order labels to measure local scores and test whether a referring phrase helps a particular relation.",
+          "text": "Repair lexical time cues and noun-phrase reference links, then repeat the caption audit on new source text.",
           "done": false
         },
         {
-          "text": "Choose the short-clip frame policy based on answer and evidence localization on separate recordings.",
+          "text": "Test whether better local scoring improves strict claim decisions on a separate clip set without losing proof localization.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Rescore original captions and test individual relations",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Rescored the repaired VideoCon forms on the original 31 frame-matched caption pairs.",
+          "done": true
+        },
+        {
+          "text": "Wrote and reviewed 12 separate VideoCon pairs that each change one assignment or event order.",
+          "done": true
+        },
+        {
+          "text": "Compared short reference phrases and checked labels with the same local scoring and DeepProbLog rules.",
+          "done": true
+        },
+        {
+          "text": "Compared equal frame budgets on 12 held-out Charades clips with checked action times.",
+          "done": true
         }
       ]
     },
@@ -1876,5 +1899,6 @@
   "short_clip_benchmarks_run": "exp/probabilistic_verification/short_clip_benchmarks_20261129",
   "external_binding_run": "exp/probabilistic_verification/external_binding_20261129",
   "visual_context_run": "exp/probabilistic_verification/next_external_binding_20261129",
-  "local_predicate_run": "exp/probabilistic_verification/binding_followup_20261129"
+  "local_predicate_run": "exp/probabilistic_verification/binding_followup_20261129",
+  "reviewed_relations_run": "exp/probabilistic_verification/relation_diagnostic_20261129"
 }

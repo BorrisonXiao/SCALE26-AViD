@@ -1,0 +1,3690 @@
+{
+  "repaired": {
+    "model": {
+      "model": "Qwen3-VL-8B-Instruct",
+      "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+      "versions": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6"
+      }
+    },
+    "compiler_sha256": "a6f0a38c9199af83042c0806c7e593ce8f3039463de15e7963958a1d077f8ff8",
+    "coverage": {
+      "before": {
+        "pairs": 31,
+        "captions": 62,
+        "compiled_captions": 50,
+        "both_compiled": 24
+      },
+      "after": {
+        "pairs": 31,
+        "captions": 62,
+        "compiled_captions": 56,
+        "both_compiled": 28
+      }
+    },
+    "reuse": {
+      "predicates_reused": 156,
+      "predicates_new": 32,
+      "pairs_with_new_probes": [
+        "19",
+        "1106",
+        "694",
+        "181"
+      ]
+    },
+    "cohorts": {
+      "all_31": [
+        "19",
+        "25",
+        "332",
+        "498",
+        "843",
+        "1010",
+        "1106",
+        "1204",
+        "1230",
+        "1303",
+        "1307",
+        "694",
+        "785",
+        "1397",
+        "1489",
+        "287",
+        "261",
+        "944",
+        "1491",
+        "243",
+        "1354",
+        "990",
+        "864",
+        "898",
+        "359",
+        "185",
+        "772",
+        "995",
+        "286",
+        "181",
+        "159"
+      ],
+      "common": [
+        "25",
+        "332",
+        "498",
+        "843",
+        "1204",
+        "1230",
+        "1303",
+        "1307",
+        "785",
+        "1397",
+        "1489",
+        "287",
+        "261",
+        "944",
+        "1491",
+        "1354",
+        "990",
+        "864",
+        "898",
+        "359",
+        "185",
+        "772",
+        "995",
+        "286"
+      ],
+      "newly_complete": [
+        "19",
+        "1106",
+        "694",
+        "181"
+      ],
+      "repaired_with_both_compiled": [
+        "25",
+        "332",
+        "498",
+        "843",
+        "1204",
+        "1230",
+        "1303",
+        "1307",
+        "785",
+        "1397",
+        "1489",
+        "287",
+        "261",
+        "944",
+        "1491",
+        "1354",
+        "990",
+        "864",
+        "898",
+        "359",
+        "185",
+        "772",
+        "995",
+        "286",
+        "19",
+        "1106",
+        "694",
+        "181"
+      ],
+      "excluding_flagged_source_rows": [
+        "19",
+        "25",
+        "332",
+        "498",
+        "843",
+        "1106",
+        "1204",
+        "1230",
+        "1303",
+        "1307",
+        "694",
+        "785",
+        "1397",
+        "1489",
+        "287",
+        "261",
+        "1491",
+        "243",
+        "1354",
+        "990",
+        "864",
+        "898",
+        "359",
+        "185",
+        "772",
+        "995",
+        "286",
+        "181"
+      ]
+    },
+    "metrics": {
+      "all_31": {
+        "whole": {
+          "total": 31,
+          "valid": 17,
+          "false": 6,
+          "both": 13,
+          "ranked": 22,
+          "scored": 31
+        },
+        "paired_whole": {
+          "total": 31,
+          "valid": 13,
+          "false": 2,
+          "both": 13,
+          "ranked": 24,
+          "scored": 31
+        },
+        "previous": {
+          "total": 31,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20,
+          "scored": 24
+        },
+        "repaired": {
+          "total": 31,
+          "valid": 10,
+          "false": 2,
+          "both": 8,
+          "ranked": 24,
+          "scored": 28
+        },
+        "repaired_without_order": {
+          "total": 31,
+          "valid": 11,
+          "false": 4,
+          "both": 7,
+          "ranked": 22,
+          "scored": 28
+        }
+      },
+      "common": {
+        "whole": {
+          "total": 24,
+          "valid": 12,
+          "false": 5,
+          "both": 9,
+          "ranked": 16,
+          "scored": 24
+        },
+        "paired_whole": {
+          "total": 24,
+          "valid": 10,
+          "false": 1,
+          "both": 10,
+          "ranked": 18,
+          "scored": 24
+        },
+        "previous": {
+          "total": 24,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20,
+          "scored": 24
+        },
+        "repaired": {
+          "total": 24,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20,
+          "scored": 24
+        },
+        "repaired_without_order": {
+          "total": 24,
+          "valid": 10,
+          "false": 4,
+          "both": 6,
+          "ranked": 18,
+          "scored": 24
+        }
+      },
+      "newly_complete": {
+        "whole": {
+          "total": 4,
+          "valid": 3,
+          "false": 0,
+          "both": 3,
+          "ranked": 4,
+          "scored": 4
+        },
+        "paired_whole": {
+          "total": 4,
+          "valid": 2,
+          "false": 0,
+          "both": 2,
+          "ranked": 4,
+          "scored": 4
+        },
+        "previous": {
+          "total": 4,
+          "valid": 0,
+          "false": 0,
+          "both": 0,
+          "ranked": 0,
+          "scored": 0
+        },
+        "repaired": {
+          "total": 4,
+          "valid": 1,
+          "false": 0,
+          "both": 1,
+          "ranked": 4,
+          "scored": 4
+        },
+        "repaired_without_order": {
+          "total": 4,
+          "valid": 1,
+          "false": 0,
+          "both": 1,
+          "ranked": 4,
+          "scored": 4
+        }
+      },
+      "repaired_with_both_compiled": {
+        "whole": {
+          "total": 28,
+          "valid": 15,
+          "false": 5,
+          "both": 12,
+          "ranked": 20,
+          "scored": 28
+        },
+        "paired_whole": {
+          "total": 28,
+          "valid": 12,
+          "false": 1,
+          "both": 12,
+          "ranked": 22,
+          "scored": 28
+        },
+        "previous": {
+          "total": 28,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 20,
+          "scored": 24
+        },
+        "repaired": {
+          "total": 28,
+          "valid": 10,
+          "false": 2,
+          "both": 8,
+          "ranked": 24,
+          "scored": 28
+        },
+        "repaired_without_order": {
+          "total": 28,
+          "valid": 11,
+          "false": 4,
+          "both": 7,
+          "ranked": 22,
+          "scored": 28
+        }
+      },
+      "excluding_flagged_source_rows": {
+        "whole": {
+          "total": 28,
+          "valid": 16,
+          "false": 6,
+          "both": 12,
+          "ranked": 20,
+          "scored": 28
+        },
+        "paired_whole": {
+          "total": 28,
+          "valid": 12,
+          "false": 2,
+          "both": 12,
+          "ranked": 22,
+          "scored": 28
+        },
+        "previous": {
+          "total": 28,
+          "valid": 9,
+          "false": 2,
+          "both": 7,
+          "ranked": 19,
+          "scored": 23
+        },
+        "repaired": {
+          "total": 28,
+          "valid": 10,
+          "false": 2,
+          "both": 8,
+          "ranked": 23,
+          "scored": 27
+        },
+        "repaired_without_order": {
+          "total": 28,
+          "valid": 11,
+          "false": 4,
+          "both": 7,
+          "ranked": 21,
+          "scored": 27
+        }
+      }
+    },
+    "validation": {
+      "unchanged_caption_verdicts": 50,
+      "abstentions": [
+        "1010",
+        "243",
+        "159"
+      ],
+      "frame_hashes_verified_on_gpu": 32,
+      "frame_hashes_recorded": 248,
+      "inputs_sha256": "31c8bd98cd3fb8ac781fa7967359bf39051b04d57b1f8c25831eef498edf0c8b"
+    }
+  },
+  "relations": {
+    "model": {
+      "model": "Qwen3-VL-8B-Instruct",
+      "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+      "versions": {
+        "torch": "2.10.0+cu128",
+        "transformers": "4.57.6"
+      }
+    },
+    "input_sha256": "d8bad5e2082333840c32fa3da04f53f5ad2029fe63f88587249349f8bf63ec8d",
+    "pair_metrics": {
+      "all": {
+        "plain": {
+          "total": 12,
+          "ranked": 11,
+          "both": 9,
+          "reference": 12,
+          "edit_accepted": 3,
+          "categorical_correct": 16,
+          "categorical_total": 24
+        },
+        "hint": {
+          "total": 12,
+          "ranked": 10,
+          "both": 8,
+          "reference": 12,
+          "edit_accepted": 4,
+          "categorical_correct": 16,
+          "categorical_total": 24
+        },
+        "reviewed": {
+          "total": 12,
+          "ranked": 12,
+          "both": 12,
+          "reference": 12,
+          "edit_accepted": 0,
+          "categorical_correct": 19,
+          "categorical_total": 24
+        },
+        "plain_without_order": {
+          "total": 12,
+          "ranked": 6,
+          "both": 5,
+          "reference": 12,
+          "edit_accepted": 7,
+          "categorical_correct": 16,
+          "categorical_total": 24
+        },
+        "reviewed_without_order": {
+          "total": 12,
+          "ranked": 7,
+          "both": 7,
+          "reference": 12,
+          "edit_accepted": 5,
+          "categorical_correct": 19,
+          "categorical_total": 24
+        },
+        "whole": {
+          "total": 12,
+          "ranked": 11,
+          "both": 7,
+          "reference": 12,
+          "edit_accepted": 5,
+          "categorical_correct": 18,
+          "categorical_total": 24
+        }
+      },
+      "role": {
+        "plain": {
+          "total": 7,
+          "ranked": 6,
+          "both": 5,
+          "reference": 7,
+          "edit_accepted": 2,
+          "categorical_correct": 11,
+          "categorical_total": 14
+        },
+        "hint": {
+          "total": 7,
+          "ranked": 5,
+          "both": 4,
+          "reference": 7,
+          "edit_accepted": 3,
+          "categorical_correct": 11,
+          "categorical_total": 14
+        },
+        "reviewed": {
+          "total": 7,
+          "ranked": 7,
+          "both": 7,
+          "reference": 7,
+          "edit_accepted": 0,
+          "categorical_correct": 14,
+          "categorical_total": 14
+        },
+        "plain_without_order": {
+          "total": 7,
+          "ranked": 6,
+          "both": 5,
+          "reference": 7,
+          "edit_accepted": 2,
+          "categorical_correct": 11,
+          "categorical_total": 14
+        },
+        "reviewed_without_order": {
+          "total": 7,
+          "ranked": 7,
+          "both": 7,
+          "reference": 7,
+          "edit_accepted": 0,
+          "categorical_correct": 14,
+          "categorical_total": 14
+        },
+        "whole": {
+          "total": 7,
+          "ranked": 6,
+          "both": 5,
+          "reference": 7,
+          "edit_accepted": 2,
+          "categorical_correct": 11,
+          "categorical_total": 14
+        }
+      },
+      "order": {
+        "plain": {
+          "total": 5,
+          "ranked": 5,
+          "both": 4,
+          "reference": 5,
+          "edit_accepted": 1,
+          "categorical_correct": 5,
+          "categorical_total": 10
+        },
+        "hint": {
+          "total": 5,
+          "ranked": 5,
+          "both": 4,
+          "reference": 5,
+          "edit_accepted": 1,
+          "categorical_correct": 5,
+          "categorical_total": 10
+        },
+        "reviewed": {
+          "total": 5,
+          "ranked": 5,
+          "both": 5,
+          "reference": 5,
+          "edit_accepted": 0,
+          "categorical_correct": 5,
+          "categorical_total": 10
+        },
+        "plain_without_order": {
+          "total": 5,
+          "ranked": 0,
+          "both": 0,
+          "reference": 5,
+          "edit_accepted": 5,
+          "categorical_correct": 5,
+          "categorical_total": 10
+        },
+        "reviewed_without_order": {
+          "total": 5,
+          "ranked": 0,
+          "both": 0,
+          "reference": 5,
+          "edit_accepted": 5,
+          "categorical_correct": 5,
+          "categorical_total": 10
+        },
+        "whole": {
+          "total": 5,
+          "ranked": 5,
+          "both": 2,
+          "reference": 5,
+          "edit_accepted": 3,
+          "categorical_correct": 7,
+          "categorical_total": 10
+        }
+      },
+      "with_hints": {
+        "plain": {
+          "total": 11,
+          "ranked": 10,
+          "both": 8,
+          "reference": 11,
+          "edit_accepted": 3,
+          "categorical_correct": 15,
+          "categorical_total": 22
+        },
+        "hint": {
+          "total": 11,
+          "ranked": 9,
+          "both": 7,
+          "reference": 11,
+          "edit_accepted": 4,
+          "categorical_correct": 15,
+          "categorical_total": 22
+        },
+        "reviewed": {
+          "total": 11,
+          "ranked": 11,
+          "both": 11,
+          "reference": 11,
+          "edit_accepted": 0,
+          "categorical_correct": 18,
+          "categorical_total": 22
+        },
+        "plain_without_order": {
+          "total": 11,
+          "ranked": 6,
+          "both": 5,
+          "reference": 11,
+          "edit_accepted": 6,
+          "categorical_correct": 15,
+          "categorical_total": 22
+        },
+        "reviewed_without_order": {
+          "total": 11,
+          "ranked": 7,
+          "both": 7,
+          "reference": 11,
+          "edit_accepted": 4,
+          "categorical_correct": 18,
+          "categorical_total": 22
+        },
+        "whole": {
+          "total": 11,
+          "ranked": 10,
+          "both": 6,
+          "reference": 11,
+          "edit_accepted": 5,
+          "categorical_correct": 16,
+          "categorical_total": 22
+        }
+      }
+    },
+    "local": {
+      "all": {
+        "plain": {
+          "total": 61,
+          "correct": 39,
+          "labels": {
+            "supported": 29,
+            "refuted": 26,
+            "unknown": 6
+          }
+        },
+        "hint": {
+          "total": 61,
+          "correct": 34,
+          "labels": {
+            "supported": 29,
+            "refuted": 26,
+            "unknown": 6
+          }
+        }
+      },
+      "role": {
+        "plain": {
+          "total": 21,
+          "correct": 18,
+          "labels": {
+            "supported": 14,
+            "refuted": 7
+          }
+        },
+        "hint": {
+          "total": 21,
+          "correct": 18,
+          "labels": {
+            "supported": 14,
+            "refuted": 7
+          }
+        }
+      },
+      "order": {
+        "plain": {
+          "total": 40,
+          "correct": 21,
+          "labels": {
+            "supported": 15,
+            "refuted": 19,
+            "unknown": 6
+          }
+        },
+        "hint": {
+          "total": 40,
+          "correct": 16,
+          "labels": {
+            "supported": 15,
+            "refuted": 19,
+            "unknown": 6
+          }
+        }
+      },
+      "with_hints": {
+        "plain": {
+          "total": 53,
+          "correct": 35,
+          "labels": {
+            "supported": 26,
+            "refuted": 21,
+            "unknown": 6
+          }
+        },
+        "hint": {
+          "total": 53,
+          "correct": 30,
+          "labels": {
+            "supported": 26,
+            "refuted": 21,
+            "unknown": 6
+          }
+        }
+      }
+    },
+    "local_changed": {
+      "plain": {
+        "total": 38,
+        "correct": 23,
+        "labels": {
+          "supported": 15,
+          "refuted": 18,
+          "unknown": 5
+        }
+      },
+      "hint": {
+        "total": 38,
+        "correct": 18,
+        "labels": {
+          "supported": 15,
+          "refuted": 18,
+          "unknown": 5
+        }
+      }
+    },
+    "rows": [
+      {
+        "id": "19",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9999707325325936,
+              9.748090196392903e-06,
+              1.951937721004027e-05
+            ],
+            [
+              0.01038380711909154,
+              0.9590137650598642,
+              0.030602427821044186
+            ]
+          ],
+          "plain": [
+            [
+              0.9999725338548023,
+              1.7155012697105304e-05,
+              1.031113250038328e-05
+            ],
+            [
+              3.8023536347334416e-05,
+              0.9973363252154658,
+              0.0026256512481867577
+            ]
+          ],
+          "hint": [
+            [
+              0.9999731536231307,
+              1.7299400637137836e-05,
+              9.546976232211741e-06
+            ],
+            [
+              0.0002821966167141343,
+              0.9248454784160699,
+              0.07487232496721666
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9999725338548023,
+              1.7155012697105304e-05,
+              1.031113250038328e-05
+            ],
+            [
+              3.8023536347334416e-05,
+              0.9973363252154658,
+              0.0026256512481867577
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "holds_bottle",
+            "text": "The woman holds up a small bottle.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.99999513875392,
+              3.1648489064510996e-06,
+              1.6963971736085843e-06
+            ],
+            "hint": [
+              0.99999513875392,
+              3.1648489064510996e-06,
+              1.6963971736085843e-06
+            ]
+          },
+          {
+            "probe": "wears_black",
+            "text": "The woman wears black clothing.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9999773949909937,
+              1.3990208068297866e-05,
+              8.614800938005308e-06
+            ],
+            "hint": [
+              0.999978014762335,
+              1.4134596464598558e-05,
+              7.850641200382059e-06
+            ]
+          },
+          {
+            "probe": "wears_white",
+            "text": "The woman wears white clothing.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              3.802372119011345e-05,
+              0.9973363167853112,
+              0.0026256594934986888
+            ],
+            "hint": [
+              0.00028219798854759847,
+              0.9248452405626117,
+              0.07487256144884066
+            ]
+          }
+        ],
+        "times": [
+          1.0625,
+          3.1875,
+          5.3125,
+          7.4375,
+          9.5625,
+          11.6875,
+          13.8125,
+          15.9375
+        ]
+      },
+      {
+        "id": "1204",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9998710974959075,
+              6.380337689638633e-05,
+              6.509912719600222e-05
+            ],
+            [
+              0.3973190771651037,
+              0.3331029974486579,
+              0.26957792538623837
+            ]
+          ],
+          "plain": [
+            [
+              0.9992673799389146,
+              0.0004958251713442435,
+              0.0002367948897411818
+            ],
+            [
+              0.41110427699202107,
+              0.14991863603699662,
+              0.43897708697098153
+            ]
+          ],
+          "hint": [
+            [
+              0.9992431895993247,
+              0.0005176799652749598,
+              0.0002391304353985251
+            ],
+            [
+              0.9646186981692865,
+              0.007257408990588465,
+              0.02812389284012412
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9992673799389146,
+              0.0004958251713442435,
+              0.0002367948897411818
+            ],
+            [
+              0.41110427699202107,
+              0.14991863603699662,
+              0.43897708697098153
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "calf_runs",
+            "text": "A calf runs across the dirt arena.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9993183625775283,
+              0.00046911988270738905,
+              0.00021251753976430556
+            ],
+            "hint": [
+              0.9993183625775283,
+              0.00046911988270738905,
+              0.00021251753976430556
+            ]
+          },
+          {
+            "probe": "rides_horse",
+            "text": "A man is riding a horse.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9999489825860075,
+              2.6717822498773085e-05,
+              2.4299591493760745e-05
+            ],
+            "hint": [
+              0.9999247757461304,
+              4.8582873760279424e-05,
+              2.6641380109280783e-05
+            ]
+          },
+          {
+            "probe": "rides_calf",
+            "text": "A man is riding a calf.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.41138469219325186,
+              0.14951965879908816,
+              0.43909564900766007
+            ],
+            "hint": [
+              0.9652766668684635,
+              0.0067914751238947095,
+              0.02793185800764173
+            ]
+          }
+        ],
+        "times": [
+          0.5625,
+          1.6875,
+          2.8125,
+          3.9375,
+          5.0625,
+          6.1875,
+          7.3125,
+          8.4375
+        ]
+      },
+      {
+        "id": "287",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9999563176727015,
+              2.685076561193415e-05,
+              1.683156168652335e-05
+            ],
+            [
+              0.0005450772613507009,
+              0.997102268766042,
+              0.0023526539726073685
+            ]
+          ],
+          "plain": [
+            [
+              0.9993441189512849,
+              0.0005439530840285876,
+              0.00011192796468644806
+            ],
+            [
+              5.150764088335468e-05,
+              0.9969555824083354,
+              0.002992909950781417
+            ]
+          ],
+          "hint": [
+            [
+              0.9992272243054994,
+              0.0006994725023711119,
+              7.330319212955584e-05
+            ],
+            [
+              0.0001149276313290567,
+              0.9810323185472128,
+              0.018852753821458096
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9993441189512849,
+              0.0005439530840285876,
+              0.00011192796468644806
+            ],
+            [
+              5.150764088335468e-05,
+              0.9969555824083354,
+              0.002992909950781417
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "towel",
+            "text": "A pink towel lies at the pool edge.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9999898687971432,
+              7.903320204686646e-06,
+              2.2278826520673955e-06
+            ],
+            "hint": [
+              0.9999898687971432,
+              7.903320204686646e-06,
+              2.2278826520673955e-06
+            ]
+          },
+          {
+            "probe": "adult_guides_child",
+            "text": "The woman guides the child down into the pool.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9993542436118532,
+              0.0005360540004299397,
+              0.0001097023877168501
+            ],
+            "hint": [
+              0.9992373477817724,
+              0.0006915746479018254,
+              7.107757032565634e-05
+            ]
+          },
+          {
+            "probe": "child_guides_adult",
+            "text": "The child guides the woman down into the pool.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              5.150816272315271e-05,
+              0.9969555583471379,
+              0.00299293349013902
+            ],
+            "hint": [
+              0.000114928795696104,
+              0.9810321686383681,
+              0.01885290256593584
+            ]
+          }
+        ],
+        "times": [
+          1.0075,
+          3.0225,
+          5.0375000000000005,
+          7.0525,
+          9.0675,
+          11.082500000000001,
+          13.0975,
+          15.1125
+        ]
+      },
+      {
+        "id": "785",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9992805990331552,
+              0.000670817956670054,
+              4.8583010174607046e-05
+            ],
+            [
+              0.999967412340308,
+              2.600662596089085e-05,
+              6.581033731230467e-06
+            ]
+          ],
+          "plain": [
+            [
+              0.9876793722778772,
+              0.011693595605211098,
+              0.0006270321169116885
+            ],
+            [
+              0.9974784689120176,
+              0.0020653920203793598,
+              0.00045613906760303514
+            ]
+          ],
+          "hint": [
+            [
+              0.9803495019134963,
+              0.0194090110162833,
+              0.00024148707022032378
+            ],
+            [
+              0.9988551383056808,
+              0.001098548830845225,
+              4.6312863473982724e-05
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9876793722778772,
+              0.011693595605211098,
+              0.0006270321169116885
+            ],
+            [
+              0.9974784689120176,
+              0.0020653920203793598,
+              0.00045613906760303514
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "crowd",
+            "text": "A crowd watches from behind the barrier.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9999958933650872,
+              2.8162273115480366e-06,
+              1.290407601199692e-06
+            ],
+            "hint": [
+              0.9999958933650872,
+              2.8162273115480366e-06,
+              1.290407601199692e-06
+            ]
+          },
+          {
+            "probe": "bull_runs_after_horse",
+            "text": "The bull runs after the horse.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9876834283331271,
+              0.011690812301883912,
+              0.000625759364988989
+            ],
+            "hint": [
+              0.9803535278675213,
+              0.01940624944138091,
+              0.00024022269109789886
+            ]
+          },
+          {
+            "probe": "horse_runs_after_bull",
+            "text": "The horse runs after the bull.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.9974825652087451,
+              0.0020625816017661755,
+              0.0004548531894886047
+            ],
+            "hint": [
+              0.99885924025591,
+              0.0010957356893744044,
+              4.502405471558753e-05
+            ]
+          }
+        ],
+        "times": [
+          6.625,
+          7.875,
+          9.125,
+          10.375,
+          11.625,
+          12.875,
+          14.125,
+          15.375
+        ]
+      },
+      {
+        "id": "185",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9999194198493154,
+              3.928541545993257e-05,
+              4.12947352247033e-05
+            ],
+            [
+              0.038648293258257915,
+              0.9126718203952342,
+              0.04867988634650792
+            ]
+          ],
+          "plain": [
+            [
+              0.9302973858157958,
+              0.015903114310201402,
+              0.05379949987400286
+            ],
+            [
+              0.00020722136892019049,
+              0.8873558823426794,
+              0.11243689628840049
+            ]
+          ],
+          "hint": [
+            [
+              0.9740311654738434,
+              0.006672905379144277,
+              0.01929592914701228
+            ],
+            [
+              0.0005463622199335691,
+              0.9039630066906696,
+              0.0954906310893967
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9302973858157958,
+              0.015903114310201402,
+              0.05379949987400286
+            ],
+            [
+              0.00020722136892019049,
+              0.8873558823426794,
+              0.11243689628840049
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "court",
+            "text": "The man stands on an indoor court.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9999980534390518,
+              1.6744918899141448e-06,
+              2.720690582666203e-07
+            ],
+            "hint": [
+              0.9999980534390518,
+              1.6744918899141448e-06,
+              2.720690582666203e-07
+            ]
+          },
+          {
+            "probe": "swings_racket",
+            "text": "The man swings the racket.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9302991966998818,
+              0.01590146644518771,
+              0.053799336854930435
+            ],
+            "hint": [
+              0.9740330614885631,
+              0.006671242058195192,
+              0.019295696453241716
+            ]
+          },
+          {
+            "probe": "swings_net",
+            "text": "The man swings the net.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.00020722177229013272,
+              0.8873556937207017,
+              0.11243708450700814
+            ],
+            "hint": [
+              0.000546363283463243,
+              0.9039628458772335,
+              0.09549079083930327
+            ]
+          }
+        ],
+        "times": [
+          0.298125,
+          0.8943749999999999,
+          1.4906249999999999,
+          2.086875,
+          2.6831249999999995,
+          3.279375,
+          3.8756249999999994,
+          4.471875
+        ]
+      },
+      {
+        "id": "995",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9996241781997617,
+              0.00021970412745519035,
+              0.0001561176727832036
+            ],
+            [
+              0.06331304344374815,
+              0.9124760387076623,
+              0.02421091784858962
+            ]
+          ],
+          "plain": [
+            [
+              0.99902204730969,
+              0.0005828013155954571,
+              0.00039515137471454373
+            ],
+            [
+              0.0001944672410785791,
+              0.961606715445766,
+              0.038198817313155414
+            ]
+          ],
+          "hint": [
+            [
+              0.9995144962882068,
+              0.0002695093879738325,
+              0.0002159943238193503
+            ],
+            [
+              0.00046036158527144443,
+              0.9241344410361206,
+              0.07540519737860792
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.99902204730969,
+              0.0005828013155954571,
+              0.00039515137471454373
+            ],
+            [
+              0.0001944672410785791,
+              0.961606715445766,
+              0.038198817313155414
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "woman_foreground",
+            "text": "A woman with brown hair stands in the foreground.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9997430289473462,
+              0.00011917692677083225,
+              0.00013779412588289444
+            ],
+            "hint": [
+              0.9997430289473462,
+              0.00011917692677083225,
+              0.00013779412588289444
+            ]
+          },
+          {
+            "probe": "man_gray_hair",
+            "text": "The man beside the woman has gray hair.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9992788330433122,
+              0.0004636796487395049,
+              0.0002574873079482323
+            ],
+            "hint": [
+              0.9997714085994884,
+              0.0001503503794989716,
+              7.824102101263784e-05
+            ]
+          },
+          {
+            "probe": "man_brown_hair",
+            "text": "The man beside the woman has brown hair.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.00019451722637543707,
+              0.9616021393067341,
+              0.03820334346689055
+            ],
+            "hint": [
+              0.00046047991528002773,
+              0.9241253985342979,
+              0.07541412155042207
+            ]
+          }
+        ],
+        "times": [
+          0.260625,
+          0.781875,
+          1.303125,
+          1.8243749999999999,
+          2.345625,
+          2.866875,
+          3.388125,
+          3.909375
+        ]
+      },
+      {
+        "id": "1489",
+        "kind": "roles",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9983479954209515,
+              0.0014423970776621063,
+              0.00020960750138642888
+            ],
+            [
+              0.9962410689666761,
+              0.0034144892675759416,
+              0.0003444417657479884
+            ]
+          ],
+          "plain": [
+            [
+              0.9912820550957282,
+              0.007827812160662747,
+              0.0008901327436090888
+            ],
+            [
+              0.9906960056073989,
+              0.00854282617549714,
+              0.0007611682171040406
+            ]
+          ],
+          "hint": [
+            [
+              0.9820419148806325,
+              0.016679783661406763,
+              0.0012783014579596935
+            ],
+            [
+              0.9888264210786325,
+              0.010630840807699458,
+              0.0005427381136680249
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9912820550957282,
+              0.007827812160662747,
+              0.0008901327436090888
+            ],
+            [
+              0.9906960056073989,
+              0.00854282617549714,
+              0.0007611682171040406
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "girl_lifted",
+            "text": "The girl is lifted off the bed.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9984788296299963,
+              0.001413980124076045,
+              0.00010719024592766637
+            ],
+            "hint": [
+              0.9984788296299963,
+              0.001413980124076045,
+              0.00010719024592766637
+            ]
+          },
+          {
+            "probe": "white_boy_holds_legs",
+            "text": "The boy in white holds the girl’s lower legs.",
+            "window": -1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9927922612671366,
+              0.006422913909192944,
+              0.0007848248236704053
+            ],
+            "hint": [
+              0.9835380438106491,
+              0.01528741964485738,
+              0.0011745365444932807
+            ]
+          },
+          {
+            "probe": "striped_boy_holds_legs",
+            "text": "The boy in red and blue holds the girl’s lower legs.",
+            "window": -1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.9922053189395303,
+              0.007138940371212551,
+              0.0006557406892570133
+            ],
+            "hint": [
+              0.9903328861214412,
+              0.00922991159516592,
+              0.00043720228339276735
+            ]
+          }
+        ],
+        "times": [
+          0.5725,
+          1.7175,
+          2.8625,
+          4.0075,
+          5.1525,
+          6.2975,
+          7.4425,
+          8.5875
+        ]
+      },
+      {
+        "id": "25",
+        "kind": "order",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9991350383255326,
+              0.0006914595270305549,
+              0.00017350214743681853
+            ],
+            [
+              0.004520354486852211,
+              0.9712417219021477,
+              0.02423792361100006
+            ]
+          ],
+          "plain": [
+            [
+              0.6244212682538781,
+              0.0,
+              0.375578731746123
+            ],
+            [
+              0.07935573463474849,
+              0.0,
+              0.9206442653652537
+            ]
+          ],
+          "hint": [
+            [
+              0.6244212682538781,
+              0.0,
+              0.375578731746123
+            ],
+            [
+              0.07935573463474849,
+              0.0,
+              0.9206442653652537
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.6859446578792873,
+              0.0,
+              0.3140553421207148
+            ],
+            [
+              0.6859446578792873,
+              0.0,
+              0.3140553421207148
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "sun_shot",
+            "text": "The screen shows a full-screen shot of the sun over the water.",
+            "window": 0,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.4739194555850182,
+              0.40878842053943476,
+              0.117292123875547
+            ],
+            "hint": [
+              0.4739194555850182,
+              0.40878842053943476,
+              0.117292123875547
+            ]
+          },
+          {
+            "probe": "sun_shot",
+            "text": "The screen shows a full-screen shot of the sun over the water.",
+            "window": 1,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              0.520144034297096,
+              0.20136141850955133,
+              0.27849454719335265
+            ],
+            "hint": [
+              0.520144034297096,
+              0.20136141850955133,
+              0.27849454719335265
+            ]
+          },
+          {
+            "probe": "sun_shot",
+            "text": "The screen shows a full-screen shot of the sun over the water.",
+            "window": 2,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              0.007154072672435861,
+              0.6211200644613953,
+              0.3717258628661687
+            ],
+            "hint": [
+              0.007154072672435861,
+              0.6211200644613953,
+              0.3717258628661687
+            ]
+          },
+          {
+            "probe": "sun_shot",
+            "text": "The screen shows a full-screen shot of the sun over the water.",
+            "window": 3,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              0.12070636992678405,
+              0.4626605840469776,
+              0.41663304602623835
+            ],
+            "hint": [
+              0.12070636992678405,
+              0.4626605840469776,
+              0.41663304602623835
+            ]
+          },
+          {
+            "probe": "rail_balance",
+            "text": "A person balances on the rail.",
+            "window": 0,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              0.001602759388211723,
+              0.24663520498631056,
+              0.7517620356254777
+            ],
+            "hint": [
+              0.001602759388211723,
+              0.24663520498631056,
+              0.7517620356254777
+            ]
+          },
+          {
+            "probe": "rail_balance",
+            "text": "A person balances on the rail.",
+            "window": 1,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              0.5109073688411188,
+              0.4320424363992435,
+              0.057050194759637726
+            ],
+            "hint": [
+              0.5109073688411188,
+              0.4320424363992435,
+              0.057050194759637726
+            ]
+          },
+          {
+            "probe": "rail_balance",
+            "text": "A person balances on the rail.",
+            "window": 2,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.23149439938000826,
+              0.5932122236094131,
+              0.17529337701057865
+            ],
+            "hint": [
+              0.23149439938000826,
+              0.5932122236094131,
+              0.17529337701057865
+            ]
+          },
+          {
+            "probe": "rail_balance",
+            "text": "A person balances on the rail.",
+            "window": 3,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.6798254388619509,
+              0.13603005150414474,
+              0.18414450963390427
+            ],
+            "hint": [
+              0.6798254388619509,
+              0.13603005150414474,
+              0.18414450963390427
+            ]
+          }
+        ],
+        "times": [
+          16.96875,
+          18.90625,
+          20.84375,
+          22.78125,
+          24.71875,
+          26.65625,
+          28.59375,
+          30.53125
+        ]
+      },
+      {
+        "id": "1106",
+        "kind": "order",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9995558869987078,
+              0.0003252603041554936,
+              0.00011885269713672379
+            ],
+            [
+              0.5452565572087649,
+              0.16542810857628737,
+              0.2893153342149477
+            ]
+          ],
+          "plain": [
+            [
+              0.7715057066628082,
+              0.0,
+              0.22849429333719293
+            ],
+            [
+              0.00015210904412313127,
+              0.0,
+              0.9998478909558769
+            ]
+          ],
+          "hint": [
+            [
+              0.7188943072083842,
+              0.0,
+              0.2811056927916148
+            ],
+            [
+              0.0001528912427793786,
+              0.0,
+              0.9998471087572206
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.7941531988590056,
+              0.0,
+              0.20584680114099382
+            ],
+            [
+              0.7941531988590056,
+              0.0,
+              0.20584680114099382
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "face_smoke",
+            "text": "A visible puff of smoke is close to the face of the man on the right.",
+            "window": 0,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9992134014513328,
+              0.0005884777598092572,
+              0.00019812078885789972
+            ],
+            "hint": [
+              0.9992134014513328,
+              0.0005884777598092572,
+              0.00019812078885789972
+            ]
+          },
+          {
+            "probe": "face_smoke",
+            "text": "A visible puff of smoke is close to the face of the man on the right.",
+            "window": 1,
+            "label": "unknown",
+            "has_hint": false,
+            "plain": [
+              0.001022263174048461,
+              0.2884725181641828,
+              0.7105052186617687
+            ],
+            "hint": [
+              0.001022263174048461,
+              0.2884725181641828,
+              0.7105052186617687
+            ]
+          },
+          {
+            "probe": "face_smoke",
+            "text": "A visible puff of smoke is close to the face of the man on the right.",
+            "window": 2,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              1.9952355806404147e-05,
+              0.4817623482814036,
+              0.5182176993627902
+            ],
+            "hint": [
+              1.9952355806404147e-05,
+              0.4817623482814036,
+              0.5182176993627902
+            ]
+          },
+          {
+            "probe": "face_smoke",
+            "text": "A visible puff of smoke is close to the face of the man on the right.",
+            "window": 3,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              5.0597331858980614e-05,
+              0.499956169437384,
+              0.49999323323075706
+            ],
+            "hint": [
+              5.0597331858980614e-05,
+              0.499956169437384,
+              0.49999323323075706
+            ]
+          },
+          {
+            "probe": "withdraws_from_closeup",
+            "text": "The man on the right straightens up out of the close-up.",
+            "window": 0,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.09945738927815045,
+              0.5501838085640852,
+              0.3503588021577643
+            ],
+            "hint": [
+              0.10273502300414282,
+              0.24922304840078813,
+              0.648041928595069
+            ]
+          },
+          {
+            "probe": "withdraws_from_closeup",
+            "text": "The man on the right straightens up out of the close-up.",
+            "window": 1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.4858635200458135,
+              0.5121202054987946,
+              0.002016274455391986
+            ],
+            "hint": [
+              0.44603780285317635,
+              0.5414058741400091,
+              0.012556323006814574
+            ]
+          },
+          {
+            "probe": "withdraws_from_closeup",
+            "text": "The man on the right straightens up out of the close-up.",
+            "window": 2,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.5361447147803082,
+              0.15239575847663756,
+              0.31145952674305427
+            ],
+            "hint": [
+              0.49281500835799985,
+              0.016782543272132664,
+              0.4904024483698674
+            ]
+          },
+          {
+            "probe": "withdraws_from_closeup",
+            "text": "The man on the right straightens up out of the close-up.",
+            "window": 3,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.044436873896806034,
+              0.24117186304173213,
+              0.7143912630614618
+            ],
+            "hint": [
+              0.0014989561560343487,
+              0.062044376984220384,
+              0.9364566668597452
+            ]
+          }
+        ],
+        "times": [
+          0.16875,
+          0.5062500000000001,
+          0.84375,
+          1.1812500000000001,
+          1.51875,
+          1.8562500000000002,
+          2.19375,
+          2.53125
+        ]
+      },
+      {
+        "id": "1354",
+        "kind": "order",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.998947568694186,
+              0.0009809628798127421,
+              7.146842600122952e-05
+            ],
+            [
+              0.6234005526630632,
+              0.3674651074876612,
+              0.009134339849275632
+            ]
+          ],
+          "plain": [
+            [
+              0.9997688575001072,
+              0.0,
+              0.00023114249989169682
+            ],
+            [
+              0.6967491409543103,
+              0.0,
+              0.30325085904568877
+            ]
+          ],
+          "hint": [
+            [
+              0.9999677201742596,
+              0.0,
+              3.2279825739328694e-05
+            ],
+            [
+              0.7081637922315234,
+              0.0,
+              0.29183620776847646
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.9997744626601331,
+              0.0,
+              0.00022553733986579048
+            ],
+            [
+              0.9997744626601331,
+              0.0,
+              0.00022553733986579048
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "bucket_held",
+            "text": "The child holds a blue bucket upright.",
+            "window": 0,
+            "label": "unknown",
+            "has_hint": true,
+            "plain": [
+              0.9989212770272229,
+              0.0009739369160559736,
+              0.000104786056721191
+            ],
+            "hint": [
+              0.9997927632233143,
+              0.0001923801765472225,
+              1.4856600138357686e-05
+            ]
+          },
+          {
+            "probe": "bucket_held",
+            "text": "The child holds a blue bucket upright.",
+            "window": 1,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.6726184373439512,
+              0.2679943749964975,
+              0.059387187659551186
+            ],
+            "hint": [
+              0.803541220528919,
+              0.1274576806379,
+              0.06900109883318097
+            ]
+          },
+          {
+            "probe": "bucket_held",
+            "text": "The child holds a blue bucket upright.",
+            "window": 2,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.34550404076641683,
+              0.14585677224749086,
+              0.5086391869860923
+            ],
+            "hint": [
+              0.20715444888700185,
+              0.25872738084239705,
+              0.534118170270601
+            ]
+          },
+          {
+            "probe": "bucket_held",
+            "text": "The child holds a blue bucket upright.",
+            "window": 3,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.02423027612068923,
+              0.835589185805828,
+              0.14018053807348288
+            ],
+            "hint": [
+              0.012080616224945682,
+              0.8233974740468082,
+              0.1645219097282461
+            ]
+          },
+          {
+            "probe": "bucket_upside_down",
+            "text": "The blue bucket is upside down on the sand.",
+            "window": 0,
+            "label": "refuted",
+            "has_hint": false,
+            "plain": [
+              0.7808365576948659,
+              0.2091661553874148,
+              0.009997286917719325
+            ],
+            "hint": [
+              0.7808365576948659,
+              0.2091661553874148,
+              0.009997286917719325
+            ]
+          },
+          {
+            "probe": "bucket_upside_down",
+            "text": "The blue bucket is upside down on the sand.",
+            "window": 1,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9996063714808358,
+              0.0003621863653912401,
+              3.1442153773093415e-05
+            ],
+            "hint": [
+              0.9996063714808358,
+              0.0003621863653912401,
+              3.1442153773093415e-05
+            ]
+          },
+          {
+            "probe": "bucket_upside_down",
+            "text": "The blue bucket is upside down on the sand.",
+            "window": 2,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9999357351438658,
+              5.544501455197564e-05,
+              8.819841582227409e-06
+            ],
+            "hint": [
+              0.9999357351438658,
+              5.544501455197564e-05,
+              8.819841582227409e-06
+            ]
+          },
+          {
+            "probe": "bucket_upside_down",
+            "text": "The blue bucket is upside down on the sand.",
+            "window": 3,
+            "label": "supported",
+            "has_hint": false,
+            "plain": [
+              0.9999621115794634,
+              3.363077440853548e-05,
+              4.2576461282279325e-06
+            ],
+            "hint": [
+              0.9999621115794634,
+              3.363077440853548e-05,
+              4.2576461282279325e-06
+            ]
+          }
+        ],
+        "times": [
+          0.876875,
+          2.6306249999999998,
+          4.3843749999999995,
+          6.138125,
+          7.891875,
+          9.645624999999999,
+          11.399375,
+          13.153125
+        ]
+      },
+      {
+        "id": "1230",
+        "kind": "order",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9937279153788839,
+              0.004733469544539773,
+              0.0015386150765763057
+            ],
+            [
+              0.13221690551917617,
+              0.5229280053954828,
+              0.34485508908534096
+            ]
+          ],
+          "plain": [
+            [
+              0.8689827226855312,
+              0.0,
+              0.13101727731446677
+            ],
+            [
+              6.794657904332859e-05,
+              0.0,
+              0.9999320534209545
+            ]
+          ],
+          "hint": [
+            [
+              0.8371847425367795,
+              0.0,
+              0.16281525746321937
+            ],
+            [
+              3.914498788847295e-05,
+              0.0,
+              0.9999608550121104
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.8689876205665386,
+              0.0,
+              0.13101237943345853
+            ],
+            [
+              0.8689876205665386,
+              0.0,
+              0.13101237943345853
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "adult_kick",
+            "text": "The man throws a mock kick toward the boy.",
+            "window": 0,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.9919014355991573,
+              0.002984687812051115,
+              0.005113876588791481
+            ],
+            "hint": [
+              0.9878171335530292,
+              0.0034010212120168604,
+              0.00878184523495384
+            ]
+          },
+          {
+            "probe": "adult_kick",
+            "text": "The man throws a mock kick toward the boy.",
+            "window": 1,
+            "label": "unknown",
+            "has_hint": true,
+            "plain": [
+              0.8451721417087465,
+              0.006989950542000303,
+              0.14783790774925315
+            ],
+            "hint": [
+              0.7144656260899513,
+              0.008511521583911259,
+              0.27702285232613744
+            ]
+          },
+          {
+            "probe": "adult_kick",
+            "text": "The man throws a mock kick toward the boy.",
+            "window": 2,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.0033632135394254807,
+              0.26497150958445403,
+              0.7316652768761206
+            ],
+            "hint": [
+              0.0013127498303357622,
+              0.1265365384969739,
+              0.8721507116726903
+            ]
+          },
+          {
+            "probe": "adult_kick",
+            "text": "The man throws a mock kick toward the boy.",
+            "window": 3,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              6.447866814824985e-05,
+              0.44058162811540635,
+              0.5593538932164455
+            ],
+            "hint": [
+              4.347089183196141e-05,
+              0.16149013001025614,
+              0.8384663990979118
+            ]
+          },
+          {
+            "probe": "boy_tumbles",
+            "text": "The boy tumbles across the pavement.",
+            "window": 0,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              2.7743095235977275e-05,
+              0.6110823382573186,
+              0.38888991864744543
+            ],
+            "hint": [
+              9.421467373104518e-06,
+              0.4955351394413701,
+              0.5044554390912568
+            ]
+          },
+          {
+            "probe": "boy_tumbles",
+            "text": "The boy tumbles across the pavement.",
+            "window": 1,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              1.4372839645267411e-05,
+              0.5910113886556241,
+              0.4089742385047306
+            ],
+            "hint": [
+              5.009624122628725e-06,
+              0.49725308511417016,
+              0.5027419052617071
+            ]
+          },
+          {
+            "probe": "boy_tumbles",
+            "text": "The boy tumbles across the pavement.",
+            "window": 2,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.6891701860745794,
+              0.2841939417276805,
+              0.026635872197740145
+            ],
+            "hint": [
+              0.7454114112492414,
+              0.2531332845827756,
+              0.0014553041679830506
+            ]
+          },
+          {
+            "probe": "boy_tumbles",
+            "text": "The boy tumbles across the pavement.",
+            "window": 3,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.5819879156004175,
+              0.11477784034626407,
+              0.30323424405331845
+            ],
+            "hint": [
+              0.37194617741646335,
+              0.22996213640604102,
+              0.3980916861774957
+            ]
+          }
+        ],
+        "times": [
+          1.191875,
+          3.575625,
+          5.959375,
+          8.343125,
+          10.726875,
+          13.110625,
+          15.494375,
+          17.878125
+        ]
+      },
+      {
+        "id": "498",
+        "kind": "order",
+        "expected": [
+          "supported",
+          "refuted"
+        ],
+        "results": {
+          "whole": [
+            [
+              0.9994841082534165,
+              0.0004755360740406593,
+              4.0355672542870816e-05
+            ],
+            [
+              0.6065603085527822,
+              0.36555705449505593,
+              0.027882636952161866
+            ]
+          ],
+          "plain": [
+            [
+              0.8817808379979674,
+              0.0,
+              0.11821916200203333
+            ],
+            [
+              0.1888178025909272,
+              0.0,
+              0.8111821974090739
+            ]
+          ],
+          "hint": [
+            [
+              0.8897512213574397,
+              0.0,
+              0.11024877864256043
+            ],
+            [
+              0.06971578056557555,
+              0.0,
+              0.9302842194344265
+            ]
+          ],
+          "reviewed": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              1.0
+            ]
+          ],
+          "plain_without_order": [
+            [
+              0.8866959906245813,
+              0.0,
+              0.11330400937541917
+            ],
+            [
+              0.8866959906245813,
+              0.0,
+              0.11330400937541917
+            ]
+          ],
+          "reviewed_without_order": [
+            [
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "local": [
+          {
+            "probe": "opens_book",
+            "text": "The woman opens a cookbook.",
+            "window": 0,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.975353579367086,
+              0.0038151374792056957,
+              0.020831283153708375
+            ],
+            "hint": [
+              0.9825712889561944,
+              0.001530894593918038,
+              0.015897816449887456
+            ]
+          },
+          {
+            "probe": "opens_book",
+            "text": "The woman opens a cookbook.",
+            "window": 1,
+            "label": "unknown",
+            "has_hint": true,
+            "plain": [
+              0.6274744971110229,
+              0.027911168374482716,
+              0.3446143345144943
+            ],
+            "hint": [
+              0.49414225122655286,
+              0.01202060522157152,
+              0.4938371435518756
+            ]
+          },
+          {
+            "probe": "opens_book",
+            "text": "The woman opens a cookbook.",
+            "window": 2,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              0.28291753580653056,
+              0.1168445537966967,
+              0.6002379103967728
+            ],
+            "hint": [
+              0.08402746631046237,
+              0.1632178039927678,
+              0.7527547296967698
+            ]
+          },
+          {
+            "probe": "opens_book",
+            "text": "The woman opens a cookbook.",
+            "window": 3,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              6.334583231664048e-05,
+              0.3428943500955739,
+              0.6570423040721095
+            ],
+            "hint": [
+              2.6853062010634016e-05,
+              0.13491974037919088,
+              0.8650534065587986
+            ]
+          },
+          {
+            "probe": "adds_ingredients",
+            "text": "The woman places packaged ingredients on the counter.",
+            "window": 0,
+            "label": "refuted",
+            "has_hint": true,
+            "plain": [
+              5.532301640514989e-05,
+              0.44934376067826043,
+              0.5506009163053344
+            ],
+            "hint": [
+              7.31920234201181e-05,
+              0.19077831004968557,
+              0.8091484979268944
+            ]
+          },
+          {
+            "probe": "adds_ingredients",
+            "text": "The woman places packaged ingredients on the counter.",
+            "window": 1,
+            "label": "unknown",
+            "has_hint": true,
+            "plain": [
+              0.6671407843600378,
+              0.03997232542709243,
+              0.2928868902128698
+            ],
+            "hint": [
+              0.8290085991034168,
+              0.024829745713503288,
+              0.14616165518307997
+            ]
+          },
+          {
+            "probe": "adds_ingredients",
+            "text": "The woman places packaged ingredients on the counter.",
+            "window": 2,
+            "label": "supported",
+            "has_hint": true,
+            "plain": [
+              0.5487434794985977,
+              0.037015916308872264,
+              0.41424060419253
+            ],
+            "hint": [
+              0.3742547413318246,
+              0.02612932125751892,
+              0.5996159374106564
+            ]
+          },
+          {
+            "probe": "adds_ingredients",
+            "text": "The woman places packaged ingredients on the counter.",
+            "window": 3,
+            "label": "unknown",
+            "has_hint": true,
+            "plain": [
+              0.28475180888831114,
+              0.02519165464831811,
+              0.6900565364633707
+            ],
+            "hint": [
+              0.08168986845351628,
+              0.010950772004710752,
+              0.9073593595417729
+            ]
+          }
+        ],
+        "times": [
+          4.625,
+          5.875,
+          7.125,
+          8.375,
+          9.625,
+          10.875,
+          12.125,
+          13.375
+        ]
+      }
+    ],
+    "examples": [
+      {
+        "id": "1204",
+        "start": 0.0,
+        "end": 9.0,
+        "reference": "A man in a light-colored cowboy hat is riding a horse, and a calf runs across the dirt arena.",
+        "edited": "A man in a light-colored cowboy hat is riding a calf, and a calf runs across the dirt arena.",
+        "probes": [
+          {
+            "id": "calf_runs",
+            "text": "A calf runs across the dirt arena.",
+            "gloss": null,
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 7.25,
+                "end": 8.52,
+                "note": "A small calf runs free and separates from the larger mounted animal."
+              }
+            ]
+          },
+          {
+            "id": "rides_horse",
+            "text": "A man is riding a horse.",
+            "gloss": {
+              "argument": "a man",
+              "text": "a man in a light-colored cowboy hat",
+              "source_span": "A man in a light-colored cowboy hat",
+              "source": "diagnostic_claim"
+            },
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 0.52,
+                "end": 8.53,
+                "note": "The rider remains astride the large saddled horse, clearly separated from the calf in the last two frames."
+              }
+            ]
+          },
+          {
+            "id": "rides_calf",
+            "text": "A man is riding a calf.",
+            "gloss": {
+              "argument": "a man",
+              "text": "a man in a light-colored cowboy hat",
+              "source_span": "A man in a light-colored cowboy hat",
+              "source": "diagnostic_claim"
+            },
+            "label": "refuted",
+            "evidence": [
+              {
+                "start": 7.25,
+                "end": 8.52,
+                "note": "The calf is on the ground to the side. The man is on the horse."
+              }
+            ]
+          }
+        ],
+        "reference_expression": {
+          "all": [
+            "calf_runs",
+            "rides_horse"
+          ],
+          "order": [],
+          "label": "supported"
+        },
+        "edited_expression": {
+          "all": [
+            "calf_runs",
+            "rides_calf"
+          ],
+          "order": [],
+          "label": "refuted"
+        }
+      },
+      {
+        "id": "1489",
+        "start": 0.0,
+        "end": 9.16,
+        "reference": "The girl is lifted off the bed, and the boy in the white graphic T-shirt holds her lower legs.",
+        "edited": "The girl is lifted off the bed, and the boy in the striped red-and-blue jersey holds her lower legs.",
+        "probes": [
+          {
+            "id": "girl_lifted",
+            "text": "The girl is lifted off the bed.",
+            "gloss": null,
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 6.56,
+                "end": 7.73,
+                "note": "The girl’s feet are in the air, with her torso and legs supported by the other children."
+              }
+            ]
+          },
+          {
+            "id": "white_boy_holds_legs",
+            "text": "The boy in white holds the girl’s lower legs.",
+            "gloss": {
+              "argument": "the boy in white",
+              "text": "the boy in the white graphic T-shirt",
+              "source_span": "the boy in the white graphic T-shirt",
+              "source": "diagnostic_claim"
+            },
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 7.14,
+                "end": 7.72,
+                "note": "The boy on the left, wearing white, holds the girl’s lower legs as her feet project toward him."
+              }
+            ]
+          },
+          {
+            "id": "striped_boy_holds_legs",
+            "text": "The boy in red and blue holds the girl’s lower legs.",
+            "gloss": {
+              "argument": "the boy in red and blue",
+              "text": "the boy in the striped red-and-blue jersey",
+              "source_span": "the boy in the striped red-and-blue jersey",
+              "source": "diagnostic_claim"
+            },
+            "label": "refuted",
+            "evidence": [
+              {
+                "start": 7.14,
+                "end": 7.72,
+                "note": "The striped-shirt boy, on the right, is at her upper body. The boy in white holds her lower legs."
+              }
+            ]
+          }
+        ],
+        "reference_expression": {
+          "all": [
+            "girl_lifted",
+            "white_boy_holds_legs"
+          ],
+          "order": [],
+          "label": "supported"
+        },
+        "edited_expression": {
+          "all": [
+            "girl_lifted",
+            "striped_boy_holds_legs"
+          ],
+          "order": [],
+          "label": "refuted"
+        }
+      },
+      {
+        "id": "25",
+        "start": 16.0,
+        "end": 31.5,
+        "reference": "A full-screen shot of the sun over the water appears before a person balances on the rail.",
+        "edited": "A full-screen shot of the sun over the water appears after a person balances on the rail.",
+        "probes": [
+          {
+            "id": "sun_shot",
+            "text": "The screen shows a full-screen shot of the sun over the water.",
+            "gloss": null,
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 16.0,
+                "end": 18.43,
+                "note": "A landscape fills the screen, with sun reflected in water. The next wide shot is inset and contains the rail."
+              }
+            ],
+            "reviewed_window_labels": [
+              "supported",
+              "refuted",
+              "refuted",
+              "refuted"
+            ],
+            "exhaustive": true
+          },
+          {
+            "id": "rail_balance",
+            "text": "A person balances on the rail.",
+            "gloss": null,
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 24.2,
+                "end": 29.08,
+                "note": "The person rises onto the rail and balances with arms extended; the feet are most clearly on the rail around 25–28 seconds."
+              }
+            ],
+            "reviewed_window_labels": [
+              "refuted",
+              "refuted",
+              "supported",
+              "supported"
+            ],
+            "exhaustive": true
+          }
+        ],
+        "reference_expression": {
+          "all": [
+            "sun_shot",
+            "rail_balance"
+          ],
+          "order": [
+            {
+              "before": "sun_shot",
+              "after": "rail_balance"
+            }
+          ],
+          "label": "supported"
+        },
+        "edited_expression": {
+          "all": [
+            "sun_shot",
+            "rail_balance"
+          ],
+          "order": [
+            {
+              "before": "rail_balance",
+              "after": "sun_shot"
+            }
+          ],
+          "label": "refuted"
+        }
+      },
+      {
+        "id": "1354",
+        "start": 0.0,
+        "end": 14.03,
+        "reference": "The child in patterned shorts holds a blue bucket upright before setting it upside down on the sand.",
+        "edited": "The child in patterned shorts holds a blue bucket upright after setting it upside down on the sand.",
+        "probes": [
+          {
+            "id": "bucket_held",
+            "text": "The child holds a blue bucket upright.",
+            "gloss": {
+              "argument": "the child",
+              "text": "the child in patterned shorts",
+              "source_span": "The child in patterned shorts",
+              "source": "diagnostic_claim"
+            },
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 2.13,
+                "end": 4.38,
+                "note": "He stands with the opening of the blue bucket facing upward and holds it off the ground."
+              }
+            ],
+            "reviewed_window_labels": [
+              "insufficient_evidence",
+              "supported",
+              "refuted",
+              "refuted"
+            ],
+            "exhaustive": false
+          },
+          {
+            "id": "bucket_upside_down",
+            "text": "The blue bucket is upside down on the sand.",
+            "gloss": null,
+            "label": "supported",
+            "evidence": [
+              {
+                "start": 5.0,
+                "end": 13.9,
+                "note": "He puts it rim-first on the sand. It stays inverted as he stands and walks away. The upright red bucket is separate."
+              }
+            ],
+            "reviewed_window_labels": [
+              "refuted",
+              "supported",
+              "supported",
+              "supported"
+            ],
+            "exhaustive": true
+          }
+        ],
+        "reference_expression": {
+          "all": [
+            "bucket_held",
+            "bucket_upside_down"
+          ],
+          "order": [
+            {
+              "before": "bucket_held",
+              "after": "bucket_upside_down"
+            }
+          ],
+          "label": "supported"
+        },
+        "edited_expression": {
+          "all": [
+            "bucket_held",
+            "bucket_upside_down"
+          ],
+          "order": [
+            {
+              "before": "bucket_upside_down",
+              "after": "bucket_held"
+            }
+          ],
+          "label": "refuted"
+        }
+      }
+    ],
+    "compilation_review": {
+      "inputs_sha256": "d8bad5e2082333840c32fa3da04f53f5ad2029fe63f88587249349f8bf63ec8d",
+      "compilation_sha256": "eb5c6f709beeb9581bcfe80b730acad6a6b0e99558eabc1e33d07316710946aa",
+      "review": "Independent text-only reading by an assistant. Compared each caption and its intended expression with the compiled probes, arguments, and temporal edges. Media support and model scores are outside this review.",
+      "rubric": {
+        "faithful": "Retains the intended predicates, participant descriptions and links, and temporal edge where required.",
+        "partial": "Produces a form but detaches a required description, adds a separate condition, or leaves a key participant identity unlinked.",
+        "refused": "Returns no form."
+      },
+      "summary": {
+        "pairs": 12,
+        "captions": 24,
+        "partial": 11,
+        "faithful": 7,
+        "refused": 6,
+        "by_kind": {
+          "roles": {
+            "partial": 7,
+            "faithful": 5,
+            "refused": 2
+          },
+          "order": {
+            "refused": 4,
+            "faithful": 2,
+            "partial": 4
+          }
+        },
+        "pair_judgments": {
+          "at_least_one_partial": 6,
+          "both_faithful": 3,
+          "both_refused": 3
+        },
+        "reason_codes": {
+          "descriptor_promoted_to_predicate": 2,
+          "participant_descriptor_detached": 5,
+          "pursuit_read_as_time": 2,
+          "participant_reference_unlinked": 8,
+          "verb_mistagged_as_noun": 2,
+          "action_versus_result_state": 2,
+          "compound_mistag_blocks_coreference": 2
+        }
+      },
+      "rows": [
+        {
+          "id": "19",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "partial",
+              "reason": "The clothing and bottle predicates have the correct subject, but the compiler promotes the hairstyle descriptor to a required pull predicate. It removes pulled back from the subject description and treats the woman as the subject of pull.",
+              "reason_codes": [
+                "descriptor_promoted_to_predicate",
+                "participant_descriptor_detached"
+              ]
+            },
+            "edited": {
+              "judgment": "partial",
+              "reason": "The clothing and bottle predicates have the correct subject, but the compiler promotes the hairstyle descriptor to a required pull predicate. It removes pulled back from the subject description and treats the woman as the subject of pull.",
+              "reason_codes": [
+                "descriptor_promoted_to_predicate",
+                "participant_descriptor_detached"
+              ]
+            }
+          }
+        },
+        {
+          "id": "1204",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "faithful",
+              "reason": "The man in the cowboy hat rides the horse, and the calf separately runs across the dirt arena. The two predicates and their arguments match the intended conjunction.",
+              "reason_codes": []
+            },
+            "edited": {
+              "judgment": "faithful",
+              "reason": "Only the animal attached to riding changes to calf. The running-calf predicate and the rider descriptor remain present.",
+              "reason_codes": []
+            }
+          }
+        },
+        {
+          "id": "287",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "partial",
+              "reason": "The woman and child remain the guide and the person guided, but in a white swim cap becomes an event-level oblique. The compiled object the child lacks that identifying descriptor.",
+              "reason_codes": [
+                "participant_descriptor_detached"
+              ]
+            },
+            "edited": {
+              "judgment": "faithful",
+              "reason": "The child in the white swim cap is the subject of guides, with the woman as its object. The pool direction and independent towel predicate survive.",
+              "reason_codes": []
+            }
+          }
+        },
+        {
+          "id": "785",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "refused",
+              "reason": "The compiler treats the preposition after in runs after the horse or bull as requiring a temporal clause. It expresses pursuit here, and the intended logic has no order constraint.",
+              "reason_codes": [
+                "pursuit_read_as_time"
+              ],
+              "compiler_reason": "A temporal connective has no separately recoverable event clause."
+            },
+            "edited": {
+              "judgment": "refused",
+              "reason": "The compiler treats the preposition after in runs after the horse or bull as requiring a temporal clause. It expresses pursuit here, and the intended logic has no order constraint.",
+              "reason_codes": [
+                "pursuit_read_as_time"
+              ],
+              "compiler_reason": "A temporal connective has no separately recoverable event clause."
+            }
+          }
+        },
+        {
+          "id": "185",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "faithful",
+              "reason": "The man in a white cap is the subject of swings and stands. The racket and indoor court are attached to their intended predicates.",
+              "reason_codes": []
+            },
+            "edited": {
+              "judgment": "faithful",
+              "reason": "The net is the object of swings. The subject description and independent indoor-court predicate are preserved.",
+              "reason_codes": []
+            }
+          }
+        },
+        {
+          "id": "995",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "partial",
+              "reason": "The right person has the stated hair color, and both event probes remain readable. The beside the woman description contains no explicit link to the first predicate’s brown-haired woman in the foreground.",
+              "reason_codes": [
+                "participant_reference_unlinked"
+              ]
+            },
+            "edited": {
+              "judgment": "partial",
+              "reason": "The right person has the stated hair color, and both event probes remain readable. The beside the woman description contains no explicit link to the first predicate’s brown-haired woman in the foreground.",
+              "reason_codes": [
+                "participant_reference_unlinked"
+              ]
+            }
+          }
+        },
+        {
+          "id": "1489",
+          "kind": "roles",
+          "arms": {
+            "reference": {
+              "judgment": "partial",
+              "reason": "Lifting and holding remain separate, and the boy’s clothing distinguishes the two arms. The object her lower legs retains an unresolved possessive pronoun, so it is not explicitly the lifted girl’s legs.",
+              "reason_codes": [
+                "participant_reference_unlinked"
+              ]
+            },
+            "edited": {
+              "judgment": "partial",
+              "reason": "Lifting and holding remain separate, and the boy’s clothing distinguishes the two arms. The object her lower legs retains an unresolved possessive pronoun, so it is not explicitly the lifted girl’s legs.",
+              "reason_codes": [
+                "participant_reference_unlinked"
+              ]
+            }
+          }
+        },
+        {
+          "id": "25",
+          "kind": "order",
+          "arms": {
+            "reference": {
+              "judgment": "refused",
+              "reason": "The dependency parser tags balances as a noun and treats a person balances on the rail as a nominal phrase. The compiler has no separate balance event for the before or after relation.",
+              "reason_codes": [
+                "verb_mistagged_as_noun"
+              ],
+              "compiler_reason": "A temporal connective has no separately recoverable event clause."
+            },
+            "edited": {
+              "judgment": "refused",
+              "reason": "The dependency parser tags balances as a noun and treats a person balances on the rail as a nominal phrase. The compiler has no separate balance event for the before or after relation.",
+              "reason_codes": [
+                "verb_mistagged_as_noun"
+              ],
+              "compiler_reason": "A temporal connective has no separately recoverable event clause."
+            }
+          }
+        },
+        {
+          "id": "1106",
+          "kind": "order",
+          "arms": {
+            "reference": {
+              "judgment": "faithful",
+              "reason": "The smoke-near-face predicate and the man-withdraws predicate preserve the right-side man description. Smoke is ordered before withdrawal.",
+              "reason_codes": []
+            },
+            "edited": {
+              "judgment": "faithful",
+              "reason": "Reuses the same two predicates and reverses the before edge, so withdrawal is before smoke.",
+              "reason_codes": []
+            }
+          }
+        },
+        {
+          "id": "1354",
+          "kind": "order",
+          "arms": {
+            "reference": {
+              "judgment": "partial",
+              "reason": "The two predicates and reversed order are present. The set-down predicate takes it as its object without linking it to a blue bucket. The intended probe checks the bucket’s resulting state, while the compiler keeps the source action of setting it down.",
+              "reason_codes": [
+                "participant_reference_unlinked",
+                "action_versus_result_state"
+              ]
+            },
+            "edited": {
+              "judgment": "partial",
+              "reason": "The two predicates and reversed order are present. The set-down predicate takes it as its object without linking it to a blue bucket. The intended probe checks the bucket’s resulting state, while the compiler keeps the source action of setting it down.",
+              "reason_codes": [
+                "participant_reference_unlinked",
+                "action_versus_result_state"
+              ]
+            }
+          }
+        },
+        {
+          "id": "1230",
+          "kind": "order",
+          "arms": {
+            "reference": {
+              "judgment": "partial",
+              "reason": "Mock kicking and tumbling both appear with the intended ordering. In the light-gray hoodie is a separate kick oblique, and no explicit link identifies the tumble subject as the boy targeted by the kick.",
+              "reason_codes": [
+                "participant_descriptor_detached",
+                "participant_reference_unlinked"
+              ]
+            },
+            "edited": {
+              "judgment": "partial",
+              "reason": "Mock kicking and tumbling both appear with the intended ordering. In the light-gray hoodie is a separate kick oblique, and no explicit link identifies the tumble subject as the boy targeted by the kick.",
+              "reason_codes": [
+                "participant_descriptor_detached",
+                "participant_reference_unlinked"
+              ]
+            }
+          }
+        },
+        {
+          "id": "498",
+          "kind": "order",
+          "arms": {
+            "reference": {
+              "judgment": "refused",
+              "reason": "The T in T-shirt is tagged as a proper noun and remains a possible antecedent for she under the conservative lexical rules. The intended antecedent is the woman, so both temporal claims stop before predicate compilation.",
+              "reason_codes": [
+                "compound_mistag_blocks_coreference"
+              ],
+              "compiler_reason": "Multiple or absent antecedents for a clause subject pronoun."
+            },
+            "edited": {
+              "judgment": "refused",
+              "reason": "The T in T-shirt is tagged as a proper noun and remains a possible antecedent for she under the conservative lexical rules. The intended antecedent is the woman, so both temporal claims stop before predicate compilation.",
+              "reason_codes": [
+                "compound_mistag_blocks_coreference"
+              ],
+              "compiler_reason": "Multiple or absent antecedents for a clause subject pronoun."
+            }
+          }
+        }
+      ]
+    },
+    "display_notes": [
+      "In clip 1204 a short description of the rider raises support for the edited claim from 0.411 to 0.965, even though the man rides the horse",
+      "In clip 1489 the scorer accepts both claims about which boy holds the girl’s legs. The reviewed local labels give the program the correct participant",
+      "In clip 1354 the model assigns 0.781 support to the upside-down bucket in the first window, where the reviewer marks that state refuted. This contributes a false witness for the reversed order",
+      "With reviewed labels, all 12 pairs meet the 0.50 support test. The logic returns insufficient evidence for the five reversed orders because it requires a supporting witness and leaves uncovered alternatives open"
+    ]
+  },
+  "action": {
+    "summary": {
+      "omni_target": {
+        "action_identity": {
+          "correct": 17,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 12,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 10,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 10,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 5,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      },
+      "omni_context": {
+        "action_identity": {
+          "correct": 21,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 11,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 10,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 11,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 2,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 8,
+          "total": 12
+        }
+      },
+      "vl_target": {
+        "action_identity": {
+          "correct": 18,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 17,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 10,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 7,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 9,
+          "total": 12
+        }
+      },
+      "vl_context": {
+        "action_identity": {
+          "correct": 20,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 9,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 9,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 9,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 1,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 9,
+          "total": 12
+        }
+      }
+    },
+    "paired": {
+      "omni": {
+        "action_identity": {
+          "gains": 4,
+          "losses": 0
+        },
+        "action_window": {
+          "gains": 5,
+          "losses": 6
+        },
+        "identity_and_window": {
+          "gains": 5,
+          "losses": 5
+        },
+        "event_order": {
+          "gains": 2,
+          "losses": 1
+        },
+        "order_and_windows": {
+          "gains": 2,
+          "losses": 5
+        },
+        "order_from_peak_windows": {
+          "gains": 2,
+          "losses": 1
+        }
+      },
+      "vl": {
+        "action_identity": {
+          "gains": 4,
+          "losses": 2
+        },
+        "action_window": {
+          "gains": 3,
+          "losses": 11
+        },
+        "identity_and_window": {
+          "gains": 3,
+          "losses": 10
+        },
+        "event_order": {
+          "gains": 1,
+          "losses": 2
+        },
+        "order_and_windows": {
+          "gains": 1,
+          "losses": 7
+        },
+        "order_from_peak_windows": {
+          "gains": 1,
+          "losses": 1
+        }
+      }
+    },
+    "costs": {
+      "omni_target": {
+        "visual_calls": 144,
+        "frames_per_call": 6,
+        "median_visual_seconds": 1.6736042271368206
+      },
+      "omni_context": {
+        "visual_calls": 144,
+        "frames_per_call": 6,
+        "median_visual_seconds": 1.6770295242313296
+      },
+      "vl_target": {
+        "visual_calls": 144,
+        "frames_per_call": 6,
+        "median_visual_seconds": 1.3201074707321823
+      },
+      "vl_context": {
+        "visual_calls": 144,
+        "frames_per_call": 6,
+        "median_visual_seconds": 1.3349999682977796
+      }
+    },
+    "localization_misses": {
+      "omni_target": {
+        "total": 12,
+        "gold_slot_in_context": 7
+      },
+      "omni_context": {
+        "total": 13,
+        "gold_slot_in_context": 8
+      },
+      "vl_target": {
+        "total": 7,
+        "gold_slot_in_context": 4
+      },
+      "vl_context": {
+        "total": 15,
+        "gold_slot_in_context": 11
+      }
+    },
+    "inputs_sha256": "0893f030d95e71eb4dbb2bcd10992cb39d8a24ee8c3d7a81f55ac8cfaf17efd2",
+    "native_checks": 8
+  },
+  "tests": 774
+}

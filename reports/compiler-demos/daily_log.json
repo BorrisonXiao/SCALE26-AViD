@@ -7,6 +7,21 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Rescored original captions after the VideoCon compiler repair on the same sampled frames.",
+          "href": "#videocon-repaired-verification",
+          "label": "Repaired-caption verification"
+        },
+        {
+          "text": "Derived 12 reviewed VideoCon claim pairs with one changed relation and compared model scores with checked labels.",
+          "href": "#videocon-reviewed-relations",
+          "label": "Reviewed VideoCon relations"
+        },
+        {
+          "text": "Compared equal frame budgets on held-out Charades clips with checked action times.",
+          "href": "#checked-action-localization",
+          "label": "Action localization"
+        },
+        {
           "text": "Documented how natural claims, captions and question options enter the verifier and tested shorter local prompts.",
           "href": "#inputs-and-evidence",
           "label": "Dataset inputs and local predicate prompts"
