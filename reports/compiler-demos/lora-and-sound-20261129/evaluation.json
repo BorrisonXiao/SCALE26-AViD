@@ -1,0 +1,764 @@
+{
+  "visual": {
+    "videocon": {
+      "reviewed": {
+        "metrics": {
+          "all": {
+            "frozen": {
+              "total": 12,
+              "ranked": 11,
+              "both": 8,
+              "reference": 12,
+              "edit_accepted": 4,
+              "categorical_correct": 17,
+              "categorical_total": 24
+            },
+            "lora": {
+              "total": 12,
+              "ranked": 11,
+              "both": 6,
+              "reference": 10,
+              "edit_accepted": 4,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "whole": {
+              "total": 12,
+              "ranked": 11,
+              "both": 8,
+              "reference": 12,
+              "edit_accepted": 4,
+              "categorical_correct": 20,
+              "categorical_total": 24
+            }
+          },
+          "roles": {
+            "frozen": {
+              "total": 7,
+              "ranked": 6,
+              "both": 5,
+              "reference": 7,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "lora": {
+              "total": 7,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "whole": {
+              "total": 7,
+              "ranked": 6,
+              "both": 5,
+              "reference": 7,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            }
+          },
+          "order": {
+            "frozen": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 5,
+              "categorical_total": 10
+            },
+            "lora": {
+              "total": 5,
+              "ranked": 5,
+              "both": 2,
+              "reference": 4,
+              "edit_accepted": 2,
+              "categorical_correct": 4,
+              "categorical_total": 10
+            },
+            "whole": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 8,
+              "categorical_total": 10
+            }
+          }
+        },
+        "local": {
+          "frozen": {
+            "supported": {
+              "total": 29,
+              "correct": 27
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 11
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 2
+            },
+            "all": {
+              "total": 61,
+              "correct": 40
+            }
+          },
+          "lora": {
+            "supported": {
+              "total": 29,
+              "correct": 28
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 19
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 1
+            },
+            "all": {
+              "total": 61,
+              "correct": 48
+            }
+          }
+        },
+        "timing": {
+          "frozen": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 3
+          },
+          "lora": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 2
+          }
+        },
+        "example": {
+          "id": "1204",
+          "reference": "A man in a light-colored cowboy hat is riding a horse, and a calf runs across the dirt arena.",
+          "edited": "A man in a light-colored cowboy hat is riding a calf, and a calf runs across the dirt arena.",
+          "results": {
+            "whole": [
+              [
+                0.9880729000411472,
+                0.0015695434271482168,
+                0.010357556531704507
+              ],
+              [
+                0.03903671106851824,
+                0.735422124485839,
+                0.22554116444564273
+              ]
+            ],
+            "frozen": [
+              [
+                0.6162742709491744,
+                0.14262687675886157,
+                0.241098852291963
+              ],
+              [
+                0.04864128859081175,
+                0.5231527713032922,
+                0.428205940105894
+              ]
+            ],
+            "lora": [
+              [
+                0.47349860333369875,
+                0.3522653880385763,
+                0.174236008627724
+              ],
+              [
+                0.03796473534421473,
+                0.788198299443316,
+                0.1738369652124694
+              ]
+            ]
+          },
+          "grounding": {}
+        }
+      },
+      "fresh": {
+        "metrics": {
+          "all": {
+            "frozen": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 15,
+              "categorical_total": 24
+            },
+            "lora": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "whole": {
+              "total": 12,
+              "ranked": 12,
+              "both": 6,
+              "reference": 12,
+              "edit_accepted": 6,
+              "categorical_correct": 17,
+              "categorical_total": 24
+            }
+          },
+          "roles": {
+            "frozen": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            },
+            "lora": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 10,
+              "categorical_total": 12
+            },
+            "whole": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            }
+          },
+          "order": {
+            "frozen": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "lora": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "whole": {
+              "total": 6,
+              "ranked": 6,
+              "both": 2,
+              "reference": 6,
+              "edit_accepted": 4,
+              "categorical_correct": 8,
+              "categorical_total": 12
+            }
+          }
+        },
+        "local": {
+          "frozen": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 17
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 1
+            },
+            "all": {
+              "total": 66,
+              "correct": 49
+            }
+          },
+          "lora": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 25
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 1
+            },
+            "all": {
+              "total": 66,
+              "correct": 57
+            }
+          }
+        },
+        "timing": {
+          "frozen": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          },
+          "lora": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          }
+        },
+        "example": {
+          "id": "1572",
+          "reference": "The passerby in the pale shirt crosses in front of the table, and two players stay beside it.",
+          "edited": "The passerby in the pale shirt crosses behind the table, and two players stay beside it.",
+          "results": {
+            "whole": [
+              [
+                0.9994418535115208,
+                0.00040846418641167693,
+                0.00014968230206736325
+              ],
+              [
+                0.9990105098211819,
+                0.0007625175143622517,
+                0.00022697266445594443
+              ]
+            ],
+            "frozen": [
+              [
+                0.9677398283161465,
+                0.019761666077947992,
+                0.012498505605906518
+              ],
+              [
+                0.9615983472029151,
+                0.024617238201209608,
+                0.013784414595876256
+              ]
+            ],
+            "lora": [
+              [
+                0.7812319857631125,
+                0.15272726509423762,
+                0.06604074914264996
+              ],
+              [
+                0.7303453657723535,
+                0.19404329498047718,
+                0.07561133924716935
+              ]
+            ]
+          },
+          "grounding": {}
+        }
+      }
+    },
+    "charades": {
+      "summary": {
+        "frozen": {
+          "action_identity": {
+            "correct": 22,
+            "total": 24
+          },
+          "action_window": {
+            "correct": 16,
+            "total": 24
+          },
+          "identity_and_window": {
+            "correct": 16,
+            "total": 24
+          },
+          "event_order": {
+            "correct": 8,
+            "total": 12
+          },
+          "order_and_windows": {
+            "correct": 6,
+            "total": 12
+          },
+          "order_from_peak_windows": {
+            "correct": 7,
+            "total": 12
+          }
+        },
+        "lora": {
+          "action_identity": {
+            "correct": 21,
+            "total": 24
+          },
+          "action_window": {
+            "correct": 16,
+            "total": 24
+          },
+          "identity_and_window": {
+            "correct": 16,
+            "total": 24
+          },
+          "event_order": {
+            "correct": 7,
+            "total": 12
+          },
+          "order_and_windows": {
+            "correct": 6,
+            "total": 12
+          },
+          "order_from_peak_windows": {
+            "correct": 7,
+            "total": 12
+          }
+        }
+      },
+      "native_checks": 4
+    },
+    "training": {
+      "model": {
+        "model": "Qwen3-VL-8B-Instruct",
+        "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+        "versions": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "config": {
+        "rank": 8,
+        "alpha": 16,
+        "seed": 79,
+        "learning_rate": 5e-05,
+        "epochs": 1,
+        "clips_per_update": 2,
+        "labels": [
+          "supported",
+          "refuted",
+          "unknown"
+        ]
+      },
+      "trainable_parameters": 3833856,
+      "training_log": [
+        {
+          "epoch": 1,
+          "update": 1,
+          "clips": [
+            "625",
+            "AH1N1"
+          ],
+          "mean_loss": 1.132798846387995,
+          "gradient_norm": 4.629019737243652,
+          "labels": {
+            "refuted": 3,
+            "supported": 4
+          }
+        },
+        {
+          "epoch": 1,
+          "update": 29,
+          "clips": [
+            "999",
+            "512"
+          ],
+          "mean_loss": 0.7010607127317185,
+          "gradient_norm": 5.648253917694092,
+          "labels": {
+            "supported": 6,
+            "refuted": 5
+          }
+        }
+      ],
+      "gpu": {
+        "name": "NVIDIA L40S",
+        "allocated_gib": 16.799526691436768,
+        "reserved_gib": 16.935546875
+      },
+      "seconds": 108.73071447294205,
+      "baseline_before_adapter": [
+        0.9999796045062759,
+        1.781302948327894e-05,
+        2.5824642406366966e-06
+      ],
+      "baseline_with_zero_adapter": [
+        0.9999796045062759,
+        1.781302948327894e-05,
+        2.5824642406366966e-06
+      ],
+      "training_sha256": "2f56b11a61379713226f0485310b51e3a89d979ba876c7e4013b635f08178e2a",
+      "training_counts": {
+        "videocon": {
+          "clips": 33,
+          "labels": {
+            "supported": 81,
+            "refuted": 80,
+            "unknown": 13
+          }
+        },
+        "charades": {
+          "clips": 25,
+          "labels": {
+            "supported": 40,
+            "refuted": 40,
+            "unknown": 38
+          }
+        }
+      },
+      "adapter_sha256": "ddb17fd96b0c2dfe9241f71eb420b4f62bf0a28208fedada72c1ad5bae47a0fb"
+    }
+  },
+  "sound": {
+    "summary": {
+      "omni": {
+        "marked": {
+          "local": {
+            "total": 144,
+            "positive": 72,
+            "negative": 72,
+            "ignored": 0,
+            "correct": 110,
+            "positive_accepts": 63,
+            "false_accepts": 25,
+            "roc_auc": 0.8742283950617284,
+            "brier": 0.18379374290422734
+          },
+          "max_min_order": {
+            "forward_accept": 28,
+            "reverse_false_accept": 3,
+            "both_correct": 25,
+            "correct_ranking": 35
+          },
+          "exact_order": {
+            "forward_accept": 28,
+            "reverse_false_accept": 2,
+            "both_correct": 26,
+            "correct_ranking": 36
+          },
+          "examples": 36,
+          "localized": 67,
+          "localization_candidates": 72,
+          "best_pair_grounded": 36,
+          "grounded_and_accepted": 28
+        },
+        "automatic": {
+          "local": {
+            "total": 616,
+            "positive": 246,
+            "negative": 370,
+            "ignored": 32,
+            "correct": 373,
+            "positive_accepts": 212,
+            "false_accepts": 209,
+            "roc_auc": 0.7830037354427598,
+            "brier": 0.32774591805760384
+          },
+          "max_min_order": {
+            "forward_accept": 34,
+            "reverse_false_accept": 29,
+            "both_correct": 5,
+            "correct_ranking": 32
+          },
+          "exact_order": {
+            "forward_accept": 36,
+            "reverse_false_accept": 32,
+            "both_correct": 4,
+            "correct_ranking": 35
+          },
+          "examples": 36,
+          "localized": 62,
+          "localization_candidates": 72,
+          "best_pair_grounded": 23,
+          "grounded_and_accepted": 22
+        }
+      },
+      "clap": {
+        "marked": {
+          "local": {
+            "total": 144,
+            "positive": 72,
+            "negative": 72,
+            "ignored": 0,
+            "correct": 122,
+            "positive_accepts": 54,
+            "false_accepts": 4,
+            "roc_auc": 0.9135802469135802,
+            "brier": 0.12114424944569076
+          },
+          "max_min_order": {
+            "forward_accept": 20,
+            "reverse_false_accept": 0,
+            "both_correct": 20,
+            "correct_ranking": 35
+          },
+          "exact_order": {
+            "forward_accept": 20,
+            "reverse_false_accept": 0,
+            "both_correct": 20,
+            "correct_ranking": 35
+          },
+          "examples": 36,
+          "localized": 66,
+          "localization_candidates": 72,
+          "best_pair_grounded": 36,
+          "grounded_and_accepted": 20
+        },
+        "automatic": {
+          "local": {
+            "total": 616,
+            "positive": 246,
+            "negative": 370,
+            "ignored": 32,
+            "correct": 506,
+            "positive_accepts": 159,
+            "false_accepts": 23,
+            "roc_auc": 0.8969567128103713,
+            "brier": 0.13050397790985857
+          },
+          "max_min_order": {
+            "forward_accept": 22,
+            "reverse_false_accept": 3,
+            "both_correct": 19,
+            "correct_ranking": 26
+          },
+          "exact_order": {
+            "forward_accept": 28,
+            "reverse_false_accept": 5,
+            "both_correct": 23,
+            "correct_ranking": 29
+          },
+          "examples": 36,
+          "localized": 59,
+          "localization_candidates": 72,
+          "best_pair_grounded": 26,
+          "grounded_and_accepted": 20
+        }
+      }
+    },
+    "cutoff": 0.65,
+    "training_clips": 77,
+    "training_windows": 449,
+    "classes": [
+      "bell_ringing",
+      "door_open_close",
+      "footsteps",
+      "keyboard_typing",
+      "keychain",
+      "light_switch",
+      "phone_ringing",
+      "running_water",
+      "toilet_flushing",
+      "wardrobe_drawer_open_close",
+      "window_open_close"
+    ],
+    "excluded_legacy_pairs": 12,
+    "native_checks": 4,
+    "train_label_counts": {
+      "bell_ringing": {
+        "1": 14,
+        "0": 434,
+        "-1": 1
+      },
+      "door_open_close": {
+        "0": 387,
+        "-1": 9,
+        "1": 53
+      },
+      "footsteps": {
+        "1": 105,
+        "0": 334,
+        "-1": 10
+      },
+      "keyboard_typing": {
+        "0": 401,
+        "1": 46,
+        "-1": 2
+      },
+      "keychain": {
+        "0": 410,
+        "1": 35,
+        "-1": 4
+      },
+      "light_switch": {
+        "0": 426,
+        "1": 23
+      },
+      "phone_ringing": {
+        "0": 412,
+        "1": 36,
+        "-1": 1
+      },
+      "running_water": {
+        "0": 396,
+        "1": 48,
+        "-1": 5
+      },
+      "toilet_flushing": {
+        "0": 415,
+        "1": 32,
+        "-1": 2
+      },
+      "wardrobe_drawer_open_close": {
+        "0": 420,
+        "1": 24,
+        "-1": 5
+      },
+      "window_open_close": {
+        "0": 424,
+        "1": 23,
+        "-1": 2
+      }
+    },
+    "training": {
+      "classes": [
+        "bell_ringing",
+        "door_open_close",
+        "footsteps",
+        "keyboard_typing",
+        "keychain",
+        "light_switch",
+        "phone_ringing",
+        "running_water",
+        "toilet_flushing",
+        "wardrobe_drawer_open_close",
+        "window_open_close"
+      ],
+      "regularization_C": 0.1,
+      "training_cv_balanced_nll": {
+        "0.1": 0.649478205366428,
+        "1.0": 1.1085763354392597,
+        "10.0": 1.72863426404991
+      },
+      "trainable_parameters": 5643,
+      "folds": 4
+    },
+    "feature_extraction_seconds": [
+      9.759884270839393,
+      5.942372424993664
+    ],
+    "test_sha256": "e3a868a703941fa011ca4d08f040f094ebc3b2ffec8aace6558ee4e0a805cddf",
+    "train_sha256": "8bf1a6344d6ac5d1054dfbd74d605e821f226f4d81200bb4859c5768cddacec4",
+    "features_sha256": "e52aa15ae391a1b2bcb6ba6df34a9a5d026f69ba140c4fe916400eb04f8eaf26"
+  },
+  "tests": 779
+}

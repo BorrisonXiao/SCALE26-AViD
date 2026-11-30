@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Adapted Qwen3-VL on 292 reviewed local visual labels. Local VideoCon accuracy increased, the separate test retained 10 of 12 correct claim pairs, and the earlier diagnostic lost two.",
+          "href": "#visual-relation-lora",
+          "label": "Visual LoRA results"
+        },
+        {
+          "text": "Trained a short-window sound event verifier from RealDESED. On sliding windows it reduced false accepts from 209 to 23 out of 370 known negatives.",
+          "href": "#trained-sound-event-verifier",
+          "label": "Trained sound event verification"
+        },
+        {
           "text": "Fitted small classifiers from separate clip-level evidence reviews and evaluated local support and claim decisions on frozen VideoCon tests.",
           "href": "#videocon-trained-visual-relations",
           "label": "VideoCon visual relation supervision"

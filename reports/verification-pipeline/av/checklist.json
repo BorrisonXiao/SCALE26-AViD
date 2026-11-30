@@ -2,9 +2,43 @@
   "updated": "2026-11-29",
   "steps": [
     {
+      "id": 107,
+      "title": "Test claim decisions and sound thresholds on separate validation data",
+      "status": "planned",
+      "items": [
+        {
+          "text": "Compare local-only visual training with an added claim-pair objective using separate training clips. Measure whether it preserves true claims and rejects edits under the fixed test protocol.",
+          "done": false
+        },
+        {
+          "text": "Choose sound thresholds on creator-disjoint validation recordings at comparable true-event recall. Measure false accepts and evidence timing with the thresholds locked.",
+          "done": false
+        },
+        {
+          "text": "Add held-out local examples with unknown evidence so we can evaluate when each verifier should withhold a decision.",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Train visual and sound verifiers with local labels",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Adapted Qwen3-VL with LoRA on 58 separate training clips and compared it under the same frames, prompts, and probabilistic logic on VideoCon and Charades.",
+          "done": true
+        },
+        {
+          "text": "Trained a sound event verifier from timed RealDESED annotations and measured true and false accepts plus evidence timing on 36 held-out order pairs.",
+          "done": true
+        }
+      ]
+    },
+    {
       "id": 105,
       "title": "Align training with claim decisions and unknown evidence",
-      "status": "planned",
+      "status": "earlier proposal",
       "items": [
         {
           "text": "Compare local supervision with a combined local and claim loss on the existing training clips to see whether improved scores preserve correct full-claim decisions.",
@@ -1940,5 +1974,6 @@
   "local_predicate_run": "exp/probabilistic_verification/binding_followup_20261129",
   "reviewed_relations_run": "exp/probabilistic_verification/relation_diagnostic_20261129",
   "motion_and_compilation_run": "exp/probabilistic_verification/motion_and_compilation_20261129",
-  "visual_relation_training_run": "exp/probabilistic_verification/relation_training_20261129"
+  "visual_relation_training_run": "exp/probabilistic_verification/relation_training_20261129",
+  "lora_and_sound_run": "exp/probabilistic_verification/lora_and_sound_20261129"
 }
