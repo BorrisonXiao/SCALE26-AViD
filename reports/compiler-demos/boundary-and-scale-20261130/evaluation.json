@@ -1,0 +1,934 @@
+{
+  "timing": {
+    "archived": {
+      "metrics": {
+        "same": {
+          "total": 26,
+          "correct": 13,
+          "ties": 0,
+          "false_above_half": 14
+        },
+        "adjacent": {
+          "total": 26,
+          "correct": 10,
+          "ties": 0,
+          "false_above_half": 28
+        },
+        "independent": {
+          "total": 26,
+          "correct": 9,
+          "ties": 0,
+          "false_above_half": 39
+        },
+        "window_claim": {
+          "total": 26,
+          "correct": 16,
+          "ties": 0
+        },
+        "original_question": {
+          "total": 26,
+          "correct": 14,
+          "ties": 0
+        }
+      },
+      "gained": 4,
+      "lost": 7,
+      "false_crossings": 14,
+      "total_distractors": 78,
+      "input_sha256": "48de87073d1daffc472ac9fb78f176a1377145242dca8d2c9f8d2458969aa6ed",
+      "scores_sha256": "17e2e042c041c20f2e78d598ebe3df09c041d28785f11817caeb122fe17f8ac2"
+    },
+    "fresh": {
+      "metrics": {
+        "same": {
+          "total": 7,
+          "correct": 5,
+          "ties": 0,
+          "false_above_half": 5
+        },
+        "adjacent": {
+          "total": 7,
+          "correct": 5,
+          "ties": 0,
+          "false_above_half": 9
+        },
+        "independent": {
+          "total": 7,
+          "correct": 3,
+          "ties": 0,
+          "false_above_half": 12
+        },
+        "window_claim": {
+          "total": 7,
+          "correct": 1,
+          "ties": 0
+        },
+        "original_question": {
+          "total": 7,
+          "correct": 5,
+          "ties": 0
+        }
+      },
+      "gained": 0,
+      "lost": 0,
+      "false_crossings": 4,
+      "total_distractors": 21,
+      "input_sha256": "1992eacd2d564780a2a3ccc20a77791954bd8f67572362191cee9815b9dc8be3",
+      "scores_sha256": "7197cabdef3d01b99f910dfbe60ed08ed39c66b4c4d5aa85535a1276868fae9e"
+    },
+    "native_checks": 48,
+    "fresh_review": {
+      "reviewed": 7,
+      "checked": 7,
+      "gap_counts": {
+        "overlap": 7
+      },
+      "metrics": {
+        "same": {
+          "total": 7,
+          "evidence": 6,
+          "answer_and_evidence": 5
+        },
+        "adjacent": {
+          "total": 7,
+          "evidence": 5,
+          "answer_and_evidence": 4
+        },
+        "independent": {
+          "total": 7,
+          "evidence": 4,
+          "answer_and_evidence": 3
+        }
+      }
+    },
+    "cutoff": 0.5,
+    "archived_boundary": {
+      "metrics": {
+        "same": {
+          "total": 3,
+          "correct": 1,
+          "ties": 0,
+          "false_above_half": 2
+        },
+        "adjacent": {
+          "total": 3,
+          "correct": 2,
+          "ties": 0,
+          "false_above_half": 5
+        },
+        "independent": {
+          "total": 3,
+          "correct": 1,
+          "ties": 0,
+          "false_above_half": 7
+        },
+        "window_claim": {
+          "total": 3,
+          "correct": 2,
+          "ties": 0
+        },
+        "original_question": {
+          "total": 3,
+          "correct": 2,
+          "ties": 0
+        }
+      },
+      "gained": 1,
+      "lost": 0,
+      "false_crossings": 3,
+      "total_distractors": 9
+    },
+    "design_sha256": "5e4eae84fc3fbc4fee9d4b1677d8c68d678c25137dedbe2b934276aa31e19d8c"
+  },
+  "sources": {
+    "visual": {
+      "train": {
+        "clips": 421,
+        "actors": 85,
+        "candidates": 523,
+        "two_annotated_directions": 102,
+        "nonoverlapping_two_direction_windows": 102,
+        "by_family": {
+          "book": 41,
+          "box": 26,
+          "closet or cabinet": 48,
+          "door": 54,
+          "laptop": 30,
+          "light": 43,
+          "posture": 95,
+          "refrigerator": 26,
+          "shoes": 38,
+          "window": 20
+        },
+        "by_positive_code": {
+          "c027": 28,
+          "c025": 22,
+          "c041": 18,
+          "c039": 14,
+          "c113": 42,
+          "c112": 27,
+          "c008": 41,
+          "c006": 32,
+          "c048": 17,
+          "c046": 16,
+          "c104": 21,
+          "c105": 23,
+          "c154": 72,
+          "c151": 51,
+          "c143": 24,
+          "c142": 15,
+          "c055": 17,
+          "c057": 21,
+          "c090": 14,
+          "c089": 8
+        },
+        "flags": {
+          "annotation extends beyond released duration": 81,
+          "window touches a clip boundary": 22,
+          "window includes time outside annotated action": 9,
+          "repeated same-class intervals": 2
+        }
+      },
+      "development": {
+        "clips": 92,
+        "actors": 21,
+        "candidates": 110,
+        "two_annotated_directions": 18,
+        "nonoverlapping_two_direction_windows": 18,
+        "by_family": {
+          "book": 8,
+          "box": 8,
+          "closet or cabinet": 11,
+          "door": 11,
+          "laptop": 3,
+          "light": 5,
+          "posture": 29,
+          "refrigerator": 7,
+          "shoes": 6,
+          "window": 4
+        },
+        "by_positive_code": {
+          "c025": 4,
+          "c027": 4,
+          "c041": 7,
+          "c039": 3,
+          "c113": 8,
+          "c112": 7,
+          "c008": 9,
+          "c006": 5,
+          "c046": 2,
+          "c048": 1,
+          "c104": 3,
+          "c105": 2,
+          "c154": 22,
+          "c151": 11,
+          "c143": 6,
+          "c142": 6,
+          "c055": 3,
+          "c057": 3,
+          "c089": 2,
+          "c090": 2
+        },
+        "flags": {
+          "annotation extends beyond released duration": 17,
+          "window includes time outside annotated action": 1,
+          "window touches a clip boundary": 3,
+          "repeated same-class intervals": 1
+        }
+      },
+      "official_splits": {
+        "train": {
+          "clips": 7985,
+          "actors": 214,
+          "action_intervals": 49809
+        },
+        "test": {
+          "clips": 1863,
+          "actors": 53,
+          "action_intervals": 16691
+        }
+      },
+      "official_train_test_actor_overlap": 0
+    },
+    "sound": {
+      "reviewed_known": {
+        "by_class": {
+          "bell_ringing": {
+            "hard_negative_windows": 1199,
+            "intervals": 79,
+            "known_creators": 50,
+            "positive_windows": 112,
+            "recordings": 65,
+            "same_recording_hard_negative_windows": 47
+          },
+          "coffee_machine": {
+            "hard_negative_windows": 762,
+            "intervals": 99,
+            "known_creators": 40,
+            "positive_windows": 116,
+            "recordings": 58,
+            "same_recording_hard_negative_windows": 25
+          },
+          "cutlery_dishes": {
+            "hard_negative_windows": 976,
+            "intervals": 607,
+            "known_creators": 120,
+            "positive_windows": 460,
+            "recordings": 244,
+            "same_recording_hard_negative_windows": 176
+          },
+          "door_open_close": {
+            "hard_negative_windows": 1525,
+            "intervals": 658,
+            "known_creators": 124,
+            "positive_windows": 584,
+            "recordings": 355,
+            "same_recording_hard_negative_windows": 579
+          },
+          "footsteps": {
+            "hard_negative_windows": 1201,
+            "intervals": 1027,
+            "known_creators": 127,
+            "positive_windows": 1071,
+            "recordings": 563,
+            "same_recording_hard_negative_windows": 675
+          },
+          "keyboard_typing": {
+            "hard_negative_windows": 1396,
+            "intervals": 359,
+            "known_creators": 122,
+            "positive_windows": 427,
+            "recordings": 217,
+            "same_recording_hard_negative_windows": 194
+          },
+          "keychain": {
+            "hard_negative_windows": 955,
+            "intervals": 406,
+            "known_creators": 115,
+            "positive_windows": 368,
+            "recordings": 196,
+            "same_recording_hard_negative_windows": 57
+          },
+          "light_switch": {
+            "hard_negative_windows": 1596,
+            "intervals": 319,
+            "known_creators": 104,
+            "positive_windows": 249,
+            "recordings": 214,
+            "same_recording_hard_negative_windows": 373
+          },
+          "microwave": {
+            "hard_negative_windows": 1121,
+            "intervals": 172,
+            "known_creators": 76,
+            "positive_windows": 215,
+            "recordings": 108,
+            "same_recording_hard_negative_windows": 62
+          },
+          "phone_ringing": {
+            "hard_negative_windows": 957,
+            "intervals": 362,
+            "known_creators": 113,
+            "positive_windows": 417,
+            "recordings": 231,
+            "same_recording_hard_negative_windows": 112
+          },
+          "running_water": {
+            "hard_negative_windows": 477,
+            "intervals": 314,
+            "known_creators": 121,
+            "positive_windows": 562,
+            "recordings": 284,
+            "same_recording_hard_negative_windows": 188
+          },
+          "toilet_flushing": {
+            "hard_negative_windows": 803,
+            "intervals": 118,
+            "known_creators": 105,
+            "positive_windows": 224,
+            "recordings": 114,
+            "same_recording_hard_negative_windows": 175
+          },
+          "vacuum_cleaner": {
+            "hard_negative_windows": 674,
+            "intervals": 102,
+            "known_creators": 76,
+            "positive_windows": 192,
+            "recordings": 96,
+            "same_recording_hard_negative_windows": 13
+          },
+          "wardrobe_drawer_open_close": {
+            "hard_negative_windows": 1526,
+            "intervals": 337,
+            "known_creators": 100,
+            "positive_windows": 286,
+            "recordings": 166,
+            "same_recording_hard_negative_windows": 205
+          },
+          "window_open_close": {
+            "hard_negative_windows": 1590,
+            "intervals": 212,
+            "known_creators": 99,
+            "positive_windows": 198,
+            "recordings": 131,
+            "same_recording_hard_negative_windows": 211
+          }
+        },
+        "known_creators": 135,
+        "recordings": 1045,
+        "totals": {
+          "hard_negative_windows": 16758,
+          "intervals": 5171,
+          "positive_windows": 5481,
+          "same_recording_hard_negative_windows": 3092
+        },
+        "unique_candidate_crops": 5798
+      },
+      "reviewed_order_10s_pilot_classes": {
+        "class_pair_counts": {
+          "bell_ringing before door_open_close": 3,
+          "bell_ringing before footsteps": 8,
+          "bell_ringing before keychain": 5,
+          "bell_ringing before light_switch": 2,
+          "door_open_close before footsteps": 14,
+          "door_open_close before keychain": 7,
+          "door_open_close before light_switch": 22,
+          "door_open_close before phone_ringing": 1,
+          "door_open_close before running_water": 1,
+          "door_open_close before toilet_flushing": 3,
+          "door_open_close before wardrobe_drawer_open_close": 2,
+          "door_open_close before window_open_close": 2,
+          "footsteps before door_open_close": 8,
+          "footsteps before keychain": 4,
+          "footsteps before light_switch": 8,
+          "footsteps before phone_ringing": 3,
+          "footsteps before running_water": 3,
+          "footsteps before toilet_flushing": 3,
+          "footsteps before wardrobe_drawer_open_close": 3,
+          "footsteps before window_open_close": 2,
+          "keyboard_typing before footsteps": 1,
+          "keyboard_typing before phone_ringing": 3,
+          "keyboard_typing before window_open_close": 2,
+          "keychain before door_open_close": 12,
+          "keychain before footsteps": 3,
+          "keychain before keyboard_typing": 2,
+          "keychain before light_switch": 3,
+          "keychain before phone_ringing": 1,
+          "light_switch before door_open_close": 13,
+          "light_switch before footsteps": 9,
+          "light_switch before keychain": 1,
+          "light_switch before running_water": 1,
+          "light_switch before toilet_flushing": 4,
+          "light_switch before wardrobe_drawer_open_close": 2,
+          "light_switch before window_open_close": 2,
+          "phone_ringing before door_open_close": 2,
+          "phone_ringing before footsteps": 5,
+          "phone_ringing before keyboard_typing": 1,
+          "phone_ringing before keychain": 1,
+          "phone_ringing before light_switch": 1,
+          "phone_ringing before wardrobe_drawer_open_close": 1,
+          "running_water before door_open_close": 6,
+          "running_water before light_switch": 2,
+          "running_water before wardrobe_drawer_open_close": 1,
+          "toilet_flushing before door_open_close": 4,
+          "toilet_flushing before footsteps": 2,
+          "toilet_flushing before light_switch": 1,
+          "toilet_flushing before running_water": 4,
+          "wardrobe_drawer_open_close before bell_ringing": 1,
+          "wardrobe_drawer_open_close before footsteps": 2,
+          "wardrobe_drawer_open_close before keyboard_typing": 1,
+          "wardrobe_drawer_open_close before keychain": 3,
+          "wardrobe_drawer_open_close before light_switch": 1,
+          "wardrobe_drawer_open_close before running_water": 2,
+          "wardrobe_drawer_open_close before window_open_close": 1,
+          "window_open_close before door_open_close": 1,
+          "window_open_close before footsteps": 2,
+          "window_open_close before keyboard_typing": 1,
+          "window_open_close before phone_ringing": 1,
+          "window_open_close before running_water": 1
+        },
+        "directional_pairs": 211,
+        "known_creators": 81,
+        "recordings": 147
+      },
+      "untouched_dev_known": {
+        "by_class": {
+          "bell_ringing": {
+            "hard_negative_windows": 835,
+            "intervals": 66,
+            "known_creators": 35,
+            "positive_windows": 75,
+            "recordings": 42,
+            "same_recording_hard_negative_windows": 29
+          },
+          "coffee_machine": {
+            "hard_negative_windows": 573,
+            "intervals": 85,
+            "known_creators": 34,
+            "positive_windows": 94,
+            "recordings": 47,
+            "same_recording_hard_negative_windows": 18
+          },
+          "cutlery_dishes": {
+            "hard_negative_windows": 693,
+            "intervals": 468,
+            "known_creators": 77,
+            "positive_windows": 306,
+            "recordings": 168,
+            "same_recording_hard_negative_windows": 127
+          },
+          "door_open_close": {
+            "hard_negative_windows": 1014,
+            "intervals": 433,
+            "known_creators": 78,
+            "positive_windows": 361,
+            "recordings": 207,
+            "same_recording_hard_negative_windows": 326
+          },
+          "footsteps": {
+            "hard_negative_windows": 835,
+            "intervals": 628,
+            "known_creators": 79,
+            "positive_windows": 660,
+            "recordings": 349,
+            "same_recording_hard_negative_windows": 429
+          },
+          "keyboard_typing": {
+            "hard_negative_windows": 913,
+            "intervals": 208,
+            "known_creators": 76,
+            "positive_windows": 249,
+            "recordings": 126,
+            "same_recording_hard_negative_windows": 73
+          },
+          "keychain": {
+            "hard_negative_windows": 677,
+            "intervals": 288,
+            "known_creators": 77,
+            "positive_windows": 246,
+            "recordings": 128,
+            "same_recording_hard_negative_windows": 41
+          },
+          "light_switch": {
+            "hard_negative_windows": 1060,
+            "intervals": 209,
+            "known_creators": 72,
+            "positive_windows": 163,
+            "recordings": 144,
+            "same_recording_hard_negative_windows": 239
+          },
+          "microwave": {
+            "hard_negative_windows": 773,
+            "intervals": 128,
+            "known_creators": 56,
+            "positive_windows": 151,
+            "recordings": 76,
+            "same_recording_hard_negative_windows": 40
+          },
+          "phone_ringing": {
+            "hard_negative_windows": 656,
+            "intervals": 267,
+            "known_creators": 76,
+            "positive_windows": 302,
+            "recordings": 165,
+            "same_recording_hard_negative_windows": 87
+          },
+          "running_water": {
+            "hard_negative_windows": 327,
+            "intervals": 242,
+            "known_creators": 80,
+            "positive_windows": 435,
+            "recordings": 222,
+            "same_recording_hard_negative_windows": 115
+          },
+          "toilet_flushing": {
+            "hard_negative_windows": 579,
+            "intervals": 80,
+            "known_creators": 69,
+            "positive_windows": 147,
+            "recordings": 74,
+            "same_recording_hard_negative_windows": 78
+          },
+          "vacuum_cleaner": {
+            "hard_negative_windows": 532,
+            "intervals": 71,
+            "known_creators": 46,
+            "positive_windows": 125,
+            "recordings": 63,
+            "same_recording_hard_negative_windows": 9
+          },
+          "wardrobe_drawer_open_close": {
+            "hard_negative_windows": 985,
+            "intervals": 268,
+            "known_creators": 72,
+            "positive_windows": 228,
+            "recordings": 128,
+            "same_recording_hard_negative_windows": 138
+          },
+          "window_open_close": {
+            "hard_negative_windows": 1076,
+            "intervals": 132,
+            "known_creators": 66,
+            "positive_windows": 133,
+            "recordings": 88,
+            "same_recording_hard_negative_windows": 159
+          }
+        },
+        "known_creators": 81,
+        "recordings": 729,
+        "totals": {
+          "hard_negative_windows": 11528,
+          "intervals": 3573,
+          "positive_windows": 3675,
+          "same_recording_hard_negative_windows": 1908
+        },
+        "unique_candidate_crops": 3886
+      },
+      "pilot_train_recordings": 77,
+      "test_recordings": 1007
+    },
+    "speech": {
+      "train": 202,
+      "calibration": 74
+    },
+    "visual_audit": {
+      "clips": 12,
+      "windows": 18,
+      "usable_windows": 13,
+      "usable_clips": 9,
+      "clips_with_two_proposals": 6,
+      "usable_both_directions_clips": 4,
+      "exact_decoded_windows": 18,
+      "labels": {
+        "supported": 13,
+        "refuted": 13,
+        "unknown": 10
+      },
+      "unknown_window_reasons": {
+        "hand blocks box flap": 2,
+        "foot and shoe out of frame": 1,
+        "window sash motion unclear": 2
+      },
+      "media_download_bytes": 20576033
+    }
+  },
+  "tables": {
+    "compiler_coverage": [
+      [
+        "Assessment",
+        "Result",
+        "Items"
+      ],
+      [
+        [
+          "Scope repair census",
+          "Semantic program generated",
+          "2358/2375"
+        ],
+        [
+          "Scope repair census",
+          "Strict checks passed",
+          "2183/2375"
+        ],
+        [
+          "Fixed fallback census",
+          "Automatic checks passed",
+          "2179/2375"
+        ],
+        [
+          "Fixed fallback census",
+          "Parsing abstentions",
+          "196/2375"
+        ],
+        [
+          "Development review",
+          "Full match",
+          "22/60"
+        ],
+        [
+          "Development review",
+          "Partial",
+          "20/60"
+        ],
+        [
+          "Development review",
+          "Incorrect",
+          "16/60"
+        ],
+        [
+          "Development review",
+          "Needs context",
+          "2/60"
+        ]
+      ]
+    ],
+    "av_speakerbench": [
+      [
+        "Method",
+        "Correct",
+        "Correct with evidence",
+        "Calls",
+        "Seconds"
+      ],
+      [
+        [
+          "Original question, full clip",
+          "14/26",
+          "--",
+          1,
+          "0.38"
+        ],
+        [
+          "Complete claims, full clip",
+          "12/26",
+          "--",
+          4,
+          "1.14"
+        ],
+        [
+          "Complete claims, matched windows",
+          "16/26",
+          "3/5",
+          24,
+          "3.42"
+        ],
+        [
+          "Independent predicate windows",
+          "9/26",
+          "--",
+          30,
+          "3.80"
+        ],
+        [
+          "Shared predicate window",
+          "13/26",
+          "2/5",
+          30,
+          "3.80"
+        ]
+      ]
+    ],
+    "sound_event_transfer": [
+      [
+        "Cohort",
+        "Verifier",
+        "True accepts",
+        "False accepts",
+        "AUC",
+        "Top window"
+      ],
+      [
+        [
+          "Original",
+          "Qwen3-Omni",
+          "183/246",
+          "141/370",
+          "0.783",
+          "62/72"
+        ],
+        [
+          "Original",
+          "Trained sound verifier",
+          "190/246",
+          "47/370",
+          "0.897",
+          "59/72"
+        ],
+        [
+          "Transfer",
+          "Qwen3-Omni",
+          "100/136",
+          "54/202",
+          "0.807",
+          "31/40"
+        ],
+        [
+          "Transfer",
+          "Trained sound verifier",
+          "94/136",
+          "23/202",
+          "0.888",
+          "34/40"
+        ]
+      ]
+    ],
+    "sound_order_transfer": [
+      [
+        "Verifier",
+        "Cutoff",
+        "Original both",
+        "Fresh both",
+        "Forward",
+        "Reverse",
+        "Grounded"
+      ],
+      [
+        [
+          "Qwen3-Omni",
+          "Fixed 0.65",
+          "4/36",
+          "3/20",
+          "19/20",
+          "16/20",
+          "2/20"
+        ],
+        [
+          "Qwen3-Omni",
+          "Event cutoff",
+          "6/36",
+          "4/20",
+          "18/20",
+          "14/20",
+          "3/20"
+        ],
+        [
+          "Qwen3-Omni",
+          "Order cutoff",
+          "7/36",
+          "6/20",
+          "16/20",
+          "10/20",
+          "6/20"
+        ],
+        [
+          "Trained sound verifier",
+          "Fixed 0.65",
+          "23/36",
+          "7/20",
+          "12/20",
+          "5/20",
+          "6/20"
+        ],
+        [
+          "Trained sound verifier",
+          "Event cutoff",
+          "19/36",
+          "9/20",
+          "14/20",
+          "5/20",
+          "8/20"
+        ],
+        [
+          "Trained sound verifier",
+          "Order cutoff",
+          "22/36",
+          "8/20",
+          "11/20",
+          "4/20",
+          "7/20"
+        ]
+      ]
+    ],
+    "partial_visual_supervision": [
+      [
+        "Verifier",
+        "Omitted correct",
+        "Log loss",
+        "Fresh local",
+        "Log loss",
+        "Fresh pairs"
+      ],
+      [
+        [
+          "Pretrained Qwen3-VL",
+          "59/92",
+          "1.028",
+          "22/24",
+          "0.656",
+          "10/12"
+        ],
+        [
+          "Available local labels",
+          "62/92",
+          "0.758",
+          "22/24",
+          "0.536",
+          "10/12"
+        ],
+        [
+          "Available labels and claim pairs",
+          "61/92",
+          "0.719",
+          "22/24",
+          "0.506",
+          "10/12"
+        ]
+      ]
+    ],
+    "speaker_boundaries": [
+      [
+        "Cohort",
+        "Constraint",
+        "Correct",
+        "Distractors above 0.50",
+        "Correct with evidence"
+      ],
+      [
+        [
+          "Archived",
+          "Same window",
+          "13/26",
+          "14/78",
+          "--"
+        ],
+        [
+          "Archived",
+          "Adjacent allowed",
+          "10/26",
+          "28/78",
+          "--"
+        ],
+        [
+          "Archived",
+          "Independent",
+          "9/26",
+          "39/78",
+          "--"
+        ],
+        [
+          "New sources",
+          "Same window",
+          "5/7",
+          "5/21",
+          "5/7"
+        ],
+        [
+          "New sources",
+          "Adjacent allowed",
+          "5/7",
+          "9/21",
+          "4/7"
+        ],
+        [
+          "New sources",
+          "Independent",
+          "3/7",
+          "12/21",
+          "3/7"
+        ],
+        [
+          "Flagged archived",
+          "Same window",
+          "1/3",
+          "2/9",
+          "--"
+        ],
+        [
+          "Flagged archived",
+          "Adjacent allowed",
+          "2/3",
+          "5/9",
+          "--"
+        ],
+        [
+          "Flagged archived",
+          "Independent",
+          "1/3",
+          "7/9",
+          "--"
+        ]
+      ]
+    ]
+  },
+  "tests": 784
+}

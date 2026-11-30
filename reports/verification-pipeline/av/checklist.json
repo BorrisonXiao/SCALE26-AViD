@@ -2,17 +2,40 @@
   "updated": "2026-11-30",
   "steps": [
     {
-      "id": 110,
-      "title": "Check window boundaries and consolidate paper results",
+      "id": 111,
+      "title": "Reserve a larger media evaluation and verify the first training batch",
       "status": "planned",
       "items": [
         {
-          "text": "Compare same-window and adjacent-window conditions on a reserved set of speech/action contrasts using the same evidence. Measure whether nearby windows recover boundary cases while rejecting speech from unrelated times.",
+          "text": "Freeze 200–300 MicroVENT claims grouped by source. Audit media availability and establish matched whole-claim and compiled baselines with abstentions counted.",
           "done": false
         },
         {
-          "text": "Draft the matched-evidence and cutoff-transfer tables from the locked runs. Distinguish compiler coverage, answer accuracy, evidence grounding, and model calls so readers can see the scope of the method.",
+          "text": "Check a fixed sample of Charades and RealDESED evidence and construct local positives and one-change negatives on separate training sources. Estimate usable data before the first larger fit.",
           "done": false
+        },
+        {
+          "text": "Reserve more independent speaker and meeting groups for speech supervision while keeping existing external test sources separate.",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "title": "Check window boundaries and consolidate paper results",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Compared same-window and neighboring-window rules on 26 archived and seven new sources. The new rule gained one of three flagged boundary questions and reduced overall archived accuracy.",
+          "done": true
+        },
+        {
+          "text": "Generated six reproducible LaTeX tables from locked results and compiled the snippets.",
+          "done": true
+        },
+        {
+          "text": "Prepared visual, sound and speech candidate inventories and checked a 12-clip sample on the exact Charades input frames.",
+          "done": true
         }
       ]
     },
@@ -2019,5 +2042,6 @@
   "lora_and_sound_run": "exp/probabilistic_verification/lora_and_sound_20261129",
   "claim_loss_and_sound_calibration_run": "exp/probabilistic_verification/claim_loss_and_sound_calibration_20261129",
   "partial_labels_and_sound_order_run": "exp/probabilistic_verification/partial_labels_and_sound_order_20261130",
-  "external_and_sound_transfer_run": "exp/probabilistic_verification/external_and_sound_transfer_20261130"
+  "external_and_sound_transfer_run": "exp/probabilistic_verification/external_and_sound_transfer_20261130",
+  "boundary_and_scale_run": "exp/probabilistic_verification/boundary_and_scale_20261130"
 }

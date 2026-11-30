@@ -7,6 +7,16 @@
       "date": "2026-11-30",
       "items": [
         {
+          "text": "Compared same-window and neighboring-window timing on locked scores. Archived accuracy fell from 13/26 to 10/26 and stayed 5/7 on seven new sources.",
+          "href": "#speaker-boundary-evaluation",
+          "label": "Timing boundary ablation"
+        },
+        {
+          "text": "Generated six paper tables from locked results and staged independent visual, sound and speech training candidates. Reviewed 18 exact Charades evidence windows.",
+          "href": "#scale-evaluation-and-training",
+          "label": "Evaluation and training scale"
+        },
+        {
           "text": "Shared windows scored 13/26 on AV-SpeakerBench, compared with 9/26 for independent windows and 16/26 for complete candidates on matched windows.",
           "href": "#external-matched-evidence",
           "label": "External matched-evidence comparison"
