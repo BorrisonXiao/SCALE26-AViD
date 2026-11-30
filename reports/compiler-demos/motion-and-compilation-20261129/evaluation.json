@@ -1,0 +1,1799 @@
+{
+  "videocon": {
+    "reviewed": {
+      "model": {
+        "model": "Qwen3-VL-8B-Instruct",
+        "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+        "versions": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "inputs_sha256": "d8bad5e2082333840c32fa3da04f53f5ad2029fe63f88587249349f8bf63ec8d",
+      "metrics": {
+        "all": {
+          "stills_6": {
+            "total": 12,
+            "ranked": 11,
+            "both": 8,
+            "reference": 12,
+            "edit_accepted": 4,
+            "categorical_correct": 17,
+            "categorical_total": 24
+          },
+          "video_6": {
+            "total": 12,
+            "ranked": 10,
+            "both": 7,
+            "reference": 9,
+            "edit_accepted": 3,
+            "categorical_correct": 14,
+            "categorical_total": 24
+          },
+          "video_12": {
+            "total": 12,
+            "ranked": 11,
+            "both": 8,
+            "reference": 12,
+            "edit_accepted": 4,
+            "categorical_correct": 17,
+            "categorical_total": 24
+          },
+          "whole": {
+            "total": 12,
+            "ranked": 11,
+            "both": 8,
+            "reference": 12,
+            "edit_accepted": 4,
+            "categorical_correct": 20,
+            "categorical_total": 24
+          },
+          "reviewed": {
+            "total": 12,
+            "ranked": 12,
+            "both": 12,
+            "reference": 12,
+            "edit_accepted": 0,
+            "categorical_correct": 19,
+            "categorical_total": 24
+          }
+        },
+        "roles": {
+          "stills_6": {
+            "total": 7,
+            "ranked": 6,
+            "both": 5,
+            "reference": 7,
+            "edit_accepted": 2,
+            "categorical_correct": 12,
+            "categorical_total": 14
+          },
+          "video_6": {
+            "total": 7,
+            "ranked": 5,
+            "both": 3,
+            "reference": 4,
+            "edit_accepted": 2,
+            "categorical_correct": 9,
+            "categorical_total": 14
+          },
+          "video_12": {
+            "total": 7,
+            "ranked": 6,
+            "both": 5,
+            "reference": 7,
+            "edit_accepted": 2,
+            "categorical_correct": 12,
+            "categorical_total": 14
+          },
+          "whole": {
+            "total": 7,
+            "ranked": 6,
+            "both": 5,
+            "reference": 7,
+            "edit_accepted": 2,
+            "categorical_correct": 12,
+            "categorical_total": 14
+          },
+          "reviewed": {
+            "total": 7,
+            "ranked": 7,
+            "both": 7,
+            "reference": 7,
+            "edit_accepted": 0,
+            "categorical_correct": 14,
+            "categorical_total": 14
+          }
+        },
+        "order": {
+          "stills_6": {
+            "total": 5,
+            "ranked": 5,
+            "both": 3,
+            "reference": 5,
+            "edit_accepted": 2,
+            "categorical_correct": 5,
+            "categorical_total": 10
+          },
+          "video_6": {
+            "total": 5,
+            "ranked": 5,
+            "both": 4,
+            "reference": 5,
+            "edit_accepted": 1,
+            "categorical_correct": 5,
+            "categorical_total": 10
+          },
+          "video_12": {
+            "total": 5,
+            "ranked": 5,
+            "both": 3,
+            "reference": 5,
+            "edit_accepted": 2,
+            "categorical_correct": 5,
+            "categorical_total": 10
+          },
+          "whole": {
+            "total": 5,
+            "ranked": 5,
+            "both": 3,
+            "reference": 5,
+            "edit_accepted": 2,
+            "categorical_correct": 8,
+            "categorical_total": 10
+          },
+          "reviewed": {
+            "total": 5,
+            "ranked": 5,
+            "both": 5,
+            "reference": 5,
+            "edit_accepted": 0,
+            "categorical_correct": 5,
+            "categorical_total": 10
+          }
+        }
+      },
+      "timing": {
+        "stills_6": {
+          "pairs": 5,
+          "events": 10,
+          "event_peaks_correct": 9,
+          "ordered_windows_correct": 4,
+          "strict_and_timed": 3
+        },
+        "video_6": {
+          "pairs": 5,
+          "events": 10,
+          "event_peaks_correct": 9,
+          "ordered_windows_correct": 4,
+          "strict_and_timed": 3
+        },
+        "video_12": {
+          "pairs": 5,
+          "events": 10,
+          "event_peaks_correct": 8,
+          "ordered_windows_correct": 3,
+          "strict_and_timed": 2
+        },
+        "reviewed": {
+          "pairs": 5,
+          "events": 10,
+          "event_peaks_correct": 10,
+          "ordered_windows_correct": 5,
+          "strict_and_timed": 5
+        }
+      },
+      "local": {
+        "stills_6": {
+          "known_correct": 38,
+          "known_total": 55,
+          "all_correct": 40,
+          "all_total": 61
+        },
+        "video_6": {
+          "known_correct": 40,
+          "known_total": 55,
+          "all_correct": 41,
+          "all_total": 61
+        },
+        "video_12": {
+          "known_correct": 43,
+          "known_total": 55,
+          "all_correct": 44,
+          "all_total": 61
+        },
+        "reviewed": {
+          "known_correct": 55,
+          "known_total": 55,
+          "all_correct": 61,
+          "all_total": 61
+        }
+      },
+      "examples": [
+        {
+          "id": "1106",
+          "results": {
+            "whole": [
+              [
+                0.999524931773072,
+                0.0003268618733273244,
+                0.00014820635360059765
+              ],
+              [
+                0.5693166103934889,
+                0.16666701740698792,
+                0.2640163721995231
+              ]
+            ],
+            "stills_6": [
+              [
+                0.6119922356099363,
+                0.0,
+                0.3880077643900628
+              ],
+              [
+                6.51741956547777e-05,
+                0.0,
+                0.9999348258043455
+              ]
+            ],
+            "video_6": [
+              [
+                0.6519602670685162,
+                0.0,
+                0.3480397329314805
+              ],
+              [
+                0.0023428555049365973,
+                0.0,
+                0.9976571444950614
+              ]
+            ],
+            "video_12": [
+              [
+                0.7515001981290276,
+                0.0,
+                0.2484998018709715
+              ],
+              [
+                0.0006885308838577725,
+                0.0,
+                0.9993114691161423
+              ]
+            ],
+            "reviewed": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "grounding": {
+            "stills_6": {
+              "best_ordered_windows": [
+                1,
+                3
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                1,
+                3
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            },
+            "video_6": {
+              "best_ordered_windows": [
+                1,
+                3
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                1,
+                3
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            },
+            "video_12": {
+              "best_ordered_windows": [
+                1,
+                3
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                1,
+                3
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            },
+            "reviewed": {
+              "best_ordered_windows": [
+                1,
+                2
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                1,
+                2
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            }
+          },
+          "reference": "A puff of smoke is visible by the face of the man on the right in the red-lined vest before he straightens up out of the close-up.",
+          "edited": "A puff of smoke is visible by the face of the man on the right in the red-lined vest after he straightens up out of the close-up."
+        }
+      ]
+    },
+    "fresh": {
+      "model": {
+        "model": "Qwen3-VL-8B-Instruct",
+        "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+        "versions": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "inputs_sha256": "4f08e0fe82bedbe1b5aa3565ecbcbbb23ba0b4b11eb8c945148206ad34f82fe1",
+      "metrics": {
+        "all": {
+          "stills_6": {
+            "total": 12,
+            "ranked": 12,
+            "both": 10,
+            "reference": 12,
+            "edit_accepted": 2,
+            "categorical_correct": 15,
+            "categorical_total": 24
+          },
+          "video_6": {
+            "total": 12,
+            "ranked": 12,
+            "both": 9,
+            "reference": 11,
+            "edit_accepted": 2,
+            "categorical_correct": 14,
+            "categorical_total": 24
+          },
+          "video_12": {
+            "total": 12,
+            "ranked": 12,
+            "both": 9,
+            "reference": 12,
+            "edit_accepted": 3,
+            "categorical_correct": 16,
+            "categorical_total": 24
+          },
+          "whole": {
+            "total": 12,
+            "ranked": 12,
+            "both": 6,
+            "reference": 12,
+            "edit_accepted": 6,
+            "categorical_correct": 17,
+            "categorical_total": 24
+          },
+          "reviewed": {
+            "total": 12,
+            "ranked": 12,
+            "both": 12,
+            "reference": 12,
+            "edit_accepted": 0,
+            "categorical_correct": 18,
+            "categorical_total": 24
+          }
+        },
+        "roles": {
+          "stills_6": {
+            "total": 6,
+            "ranked": 6,
+            "both": 4,
+            "reference": 6,
+            "edit_accepted": 2,
+            "categorical_correct": 9,
+            "categorical_total": 12
+          },
+          "video_6": {
+            "total": 6,
+            "ranked": 6,
+            "both": 4,
+            "reference": 6,
+            "edit_accepted": 2,
+            "categorical_correct": 9,
+            "categorical_total": 12
+          },
+          "video_12": {
+            "total": 6,
+            "ranked": 6,
+            "both": 4,
+            "reference": 6,
+            "edit_accepted": 2,
+            "categorical_correct": 10,
+            "categorical_total": 12
+          },
+          "whole": {
+            "total": 6,
+            "ranked": 6,
+            "both": 4,
+            "reference": 6,
+            "edit_accepted": 2,
+            "categorical_correct": 9,
+            "categorical_total": 12
+          },
+          "reviewed": {
+            "total": 6,
+            "ranked": 6,
+            "both": 6,
+            "reference": 6,
+            "edit_accepted": 0,
+            "categorical_correct": 12,
+            "categorical_total": 12
+          }
+        },
+        "order": {
+          "stills_6": {
+            "total": 6,
+            "ranked": 6,
+            "both": 6,
+            "reference": 6,
+            "edit_accepted": 0,
+            "categorical_correct": 6,
+            "categorical_total": 12
+          },
+          "video_6": {
+            "total": 6,
+            "ranked": 6,
+            "both": 5,
+            "reference": 5,
+            "edit_accepted": 0,
+            "categorical_correct": 5,
+            "categorical_total": 12
+          },
+          "video_12": {
+            "total": 6,
+            "ranked": 6,
+            "both": 5,
+            "reference": 6,
+            "edit_accepted": 1,
+            "categorical_correct": 6,
+            "categorical_total": 12
+          },
+          "whole": {
+            "total": 6,
+            "ranked": 6,
+            "both": 2,
+            "reference": 6,
+            "edit_accepted": 4,
+            "categorical_correct": 8,
+            "categorical_total": 12
+          },
+          "reviewed": {
+            "total": 6,
+            "ranked": 6,
+            "both": 6,
+            "reference": 6,
+            "edit_accepted": 0,
+            "categorical_correct": 6,
+            "categorical_total": 12
+          }
+        }
+      },
+      "timing": {
+        "stills_6": {
+          "pairs": 6,
+          "events": 12,
+          "event_peaks_correct": 12,
+          "ordered_windows_correct": 6,
+          "strict_and_timed": 6
+        },
+        "video_6": {
+          "pairs": 6,
+          "events": 12,
+          "event_peaks_correct": 11,
+          "ordered_windows_correct": 5,
+          "strict_and_timed": 5
+        },
+        "video_12": {
+          "pairs": 6,
+          "events": 12,
+          "event_peaks_correct": 12,
+          "ordered_windows_correct": 6,
+          "strict_and_timed": 5
+        },
+        "reviewed": {
+          "pairs": 6,
+          "events": 12,
+          "event_peaks_correct": 12,
+          "ordered_windows_correct": 6,
+          "strict_and_timed": 6
+        }
+      },
+      "local": {
+        "stills_6": {
+          "known_correct": 48,
+          "known_total": 62,
+          "all_correct": 49,
+          "all_total": 66
+        },
+        "video_6": {
+          "known_correct": 45,
+          "known_total": 62,
+          "all_correct": 45,
+          "all_total": 66
+        },
+        "video_12": {
+          "known_correct": 50,
+          "known_total": 62,
+          "all_correct": 51,
+          "all_total": 66
+        },
+        "reviewed": {
+          "known_correct": 62,
+          "known_total": 62,
+          "all_correct": 66,
+          "all_total": 66
+        }
+      },
+      "examples": [
+        {
+          "id": "1562",
+          "results": {
+            "whole": [
+              [
+                0.999859618121531,
+                0.00012031471591169153,
+                2.0067162557288593e-05
+              ],
+              [
+                0.6236100576368125,
+                0.2580421160499695,
+                0.11834782631321798
+              ]
+            ],
+            "stills_6": [
+              [
+                0.9999999487203093,
+                0.0,
+                5.1279692719498586e-08
+              ],
+              [
+                0.00012157539239085315,
+                0.0,
+                0.9998784246076091
+              ]
+            ],
+            "video_6": [
+              [
+                0.48473126831549984,
+                0.0,
+                0.5152687316845023
+              ],
+              [
+                0.0012681198811080757,
+                0.0,
+                0.9987318801188931
+              ]
+            ],
+            "video_12": [
+              [
+                0.9999989607048558,
+                0.0,
+                1.0392951422981671e-06
+              ],
+              [
+                0.0011818878359583127,
+                0.0,
+                0.9988181121640409
+              ]
+            ],
+            "reviewed": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ]
+          },
+          "grounding": {
+            "stills_6": {
+              "best_ordered_windows": [
+                2,
+                4
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                2,
+                4
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            },
+            "video_6": {
+              "best_ordered_windows": [
+                1,
+                3
+              ],
+              "ordered_windows_correct": false,
+              "strongest_windows": [
+                1,
+                3
+              ],
+              "peak_correct": [
+                true,
+                false
+              ]
+            },
+            "video_12": {
+              "best_ordered_windows": [
+                1,
+                4
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                1,
+                4
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            },
+            "reviewed": {
+              "best_ordered_windows": [
+                1,
+                4
+              ],
+              "ordered_windows_correct": true,
+              "strongest_windows": [
+                1,
+                4
+              ],
+              "peak_correct": [
+                true,
+                true
+              ]
+            }
+          },
+          "reference": "The field-hockey player in a green top crouches at the white line before the clip shows a player in an orange top holding a stick.",
+          "edited": "The field-hockey player in a green top crouches at the white line after the clip shows a player in an orange top holding a stick."
+        }
+      ]
+    }
+  },
+  "charades": {
+    "summary": {
+      "stills_6": {
+        "action_identity": {
+          "correct": 22,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 8,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 6,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      },
+      "video_6": {
+        "action_identity": {
+          "correct": 15,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 14,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 11,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 7,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 5,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 6,
+          "total": 12
+        }
+      },
+      "video_12": {
+        "action_identity": {
+          "correct": 18,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 15,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 13,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 8,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 6,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      }
+    },
+    "paired": {
+      "video_6_versus_stills_6": {
+        "action_identity": {
+          "gains": 0,
+          "losses": 7
+        },
+        "action_window": {
+          "gains": 2,
+          "losses": 4
+        },
+        "identity_and_window": {
+          "gains": 2,
+          "losses": 7
+        },
+        "event_order": {
+          "gains": 2,
+          "losses": 3
+        },
+        "order_and_windows": {
+          "gains": 1,
+          "losses": 2
+        },
+        "order_from_peak_windows": {
+          "gains": 1,
+          "losses": 2
+        }
+      },
+      "video_12_versus_video_6": {
+        "action_identity": {
+          "gains": 4,
+          "losses": 1
+        },
+        "action_window": {
+          "gains": 1,
+          "losses": 0
+        },
+        "identity_and_window": {
+          "gains": 2,
+          "losses": 0
+        },
+        "event_order": {
+          "gains": 2,
+          "losses": 1
+        },
+        "order_and_windows": {
+          "gains": 1,
+          "losses": 0
+        },
+        "order_from_peak_windows": {
+          "gains": 1,
+          "losses": 0
+        }
+      }
+    },
+    "costs": {
+      "stills_6": {
+        "calls": 144,
+        "frames_per_call": 6,
+        "median_seconds_per_clip": 1.2183308135718107,
+        "median_input_tokens": 613.5
+      },
+      "video_6": {
+        "calls": 144,
+        "frames_per_call": 6,
+        "median_seconds_per_clip": 0.8531222268939018,
+        "median_input_tokens": 376.0
+      },
+      "video_12": {
+        "calls": 144,
+        "frames_per_call": 12,
+        "median_seconds_per_clip": 1.3634779520798475,
+        "median_input_tokens": 655.0
+      }
+    },
+    "native_checks": 6
+  },
+  "compiler": {
+    "summary": {
+      "prior diagnostic": {
+        "items": 12,
+        "captions": 24,
+        "before_compiled": 18,
+        "after_compiled": 22,
+        "both_before": 9,
+        "both_after": 11,
+        "transitions": {
+          "unchanged successful form": 14,
+          "refused to compiled": 4,
+          "changed successful form": 4,
+          "refused to refused": 2
+        }
+      },
+      "fresh released": {
+        "items": 14,
+        "captions": 28,
+        "before_compiled": 19,
+        "after_compiled": 19,
+        "both_before": 9,
+        "both_after": 9,
+        "transitions": {
+          "refused to refused": 9,
+          "unchanged successful form": 16,
+          "changed successful form": 3
+        }
+      },
+      "authored ambiguity checks": {
+        "items": 8,
+        "captions": 8,
+        "before_compiled": 5,
+        "after_compiled": 6,
+        "both_before": 0,
+        "both_after": 0,
+        "transitions": {
+          "refused to compiled": 1,
+          "refused to refused": 2,
+          "changed successful form": 5
+        }
+      }
+    },
+    "before_sha256": "a6f0a38c9199af83042c0806c7e593ce8f3039463de15e7963958a1d077f8ff8",
+    "after_sha256": "1a03689240f85f4d6af09611182ec9c0d34e89acff4ac0a47cd694c4cea41c2c",
+    "prior_inputs_sha256": "d8bad5e2082333840c32fa3da04f53f5ad2029fe63f88587249349f8bf63ec8d",
+    "prior_compilation_sha256": "eb5c6f709beeb9581bcfe80b730acad6a6b0e99558eabc1e33d07316710946aa",
+    "reservation_sha256": "e300b91877a1a2ae05aad44a1f8e95670f7d0134e6ccda964d2520ee2e4564a7",
+    "examples": [
+      {
+        "cohort": "prior diagnostic",
+        "id": "785",
+        "family": "roles",
+        "arms": [
+          "reference",
+          "edited"
+        ],
+        "captions": [
+          "The bull runs after the horse with white wraps above its hooves, and a crowd watches from behind the barrier.",
+          "The horse with white wraps above its hooves runs after the bull, and a crowd watches from behind the barrier."
+        ],
+        "expected": null,
+        "before": {
+          "reference": {
+            "status": "refused",
+            "reason": "A temporal connective has no separately recoverable event clause."
+          },
+          "edited": {
+            "status": "refused",
+            "reason": "A temporal connective has no separately recoverable event clause."
+          }
+        },
+        "after": {
+          "reference": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p3",
+                "predicate": "run",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The bull",
+                    "token_ids": [
+                      1,
+                      2
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "after the horse",
+                    "token_ids": [
+                      4,
+                      5,
+                      6
+                    ]
+                  }
+                ],
+                "probe": "The bull runs after the horse with white wraps above its hooves.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  22
+                ]
+              },
+              {
+                "id": "p17",
+                "predicate": "watch",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "a crowd",
+                    "token_ids": [
+                      15,
+                      16
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "from behind the barrier",
+                    "token_ids": [
+                      18,
+                      19,
+                      20,
+                      21
+                    ]
+                  }
+                ],
+                "probe": "A crowd watches from behind the barrier.",
+                "token_ids": [
+                  13,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "temporal": [],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          },
+          "edited": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p9",
+                "predicate": "run",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The horse with white wraps above its hooves",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "after the bull",
+                    "token_ids": [
+                      10,
+                      11,
+                      12
+                    ]
+                  }
+                ],
+                "probe": "The horse with white wraps above its hooves runs after the bull.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  22
+                ]
+              },
+              {
+                "id": "p17",
+                "predicate": "watch",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "a crowd",
+                    "token_ids": [
+                      15,
+                      16
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "from behind the barrier",
+                    "token_ids": [
+                      18,
+                      19,
+                      20,
+                      21
+                    ]
+                  }
+                ],
+                "probe": "A crowd watches from behind the barrier.",
+                "token_ids": [
+                  13,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20,
+                  21
+                ]
+              }
+            ],
+            "temporal": [],
+            "warnings": [
+              "A non-subject pronoun stays in its clause and has no explicit cross-clause link."
+            ]
+          }
+        }
+      },
+      {
+        "cohort": "prior diagnostic",
+        "id": "1354",
+        "family": "order",
+        "arms": [
+          "reference",
+          "edited"
+        ],
+        "captions": [
+          "The child in patterned shorts holds a blue bucket upright before setting it upside down on the sand.",
+          "The child in patterned shorts holds a blue bucket upright after setting it upside down on the sand."
+        ],
+        "expected": null,
+        "before": {
+          "reference": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p6",
+                "predicate": "hold",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "a blue bucket",
+                    "token_ids": [
+                      7,
+                      8,
+                      9
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts holds a blue bucket upright.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  19
+                ]
+              },
+              {
+                "id": "p12",
+                "predicate": "set",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "it",
+                    "token_ids": [
+                      13
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on the sand",
+                    "token_ids": [
+                      16,
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts setting it upside down on the sand.",
+                "token_ids": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p6",
+                "second": "p12"
+              }
+            ],
+            "warnings": []
+          },
+          "edited": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p6",
+                "predicate": "hold",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "a blue bucket",
+                    "token_ids": [
+                      7,
+                      8,
+                      9
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts holds a blue bucket upright.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  19
+                ]
+              },
+              {
+                "id": "p12",
+                "predicate": "set",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "it",
+                    "token_ids": [
+                      13
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on the sand",
+                    "token_ids": [
+                      16,
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts setting it upside down on the sand.",
+                "token_ids": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p12",
+                "second": "p6"
+              }
+            ],
+            "warnings": []
+          }
+        },
+        "after": {
+          "reference": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p6",
+                "predicate": "hold",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "a blue bucket",
+                    "token_ids": [
+                      7,
+                      8,
+                      9
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts holds a blue bucket upright.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  19
+                ]
+              },
+              {
+                "id": "p12",
+                "predicate": "set",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "the blue bucket",
+                    "token_ids": [
+                      13
+                    ],
+                    "references": [
+                      {
+                        "pronoun": "it",
+                        "token_id": 13,
+                        "status": "resolved",
+                        "antecedent": "the blue bucket",
+                        "antecedent_token_ids": [
+                          7,
+                          8,
+                          9
+                        ]
+                      }
+                    ],
+                    "source_text": "it"
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on the sand",
+                    "token_ids": [
+                      16,
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts setting the blue bucket upside down on the sand.",
+                "token_ids": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p6",
+                "second": "p12"
+              }
+            ],
+            "warnings": []
+          },
+          "edited": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p6",
+                "predicate": "hold",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "a blue bucket",
+                    "token_ids": [
+                      7,
+                      8,
+                      9
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts holds a blue bucket upright.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  19
+                ]
+              },
+              {
+                "id": "p12",
+                "predicate": "set",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The child in patterned shorts",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "the blue bucket",
+                    "token_ids": [
+                      13
+                    ],
+                    "references": [
+                      {
+                        "pronoun": "it",
+                        "token_id": 13,
+                        "status": "resolved",
+                        "antecedent": "the blue bucket",
+                        "antecedent_token_ids": [
+                          7,
+                          8,
+                          9
+                        ]
+                      }
+                    ],
+                    "source_text": "it"
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on the sand",
+                    "token_ids": [
+                      16,
+                      17,
+                      18
+                    ]
+                  }
+                ],
+                "probe": "The child in patterned shorts setting the blue bucket upside down on the sand.",
+                "token_ids": [
+                  12,
+                  13,
+                  14,
+                  15,
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p12",
+                "second": "p6"
+              }
+            ],
+            "warnings": []
+          }
+        }
+      },
+      {
+        "cohort": "prior diagnostic",
+        "id": "498",
+        "family": "order",
+        "arms": [
+          "reference",
+          "edited"
+        ],
+        "captions": [
+          "The woman in the gray printed T-shirt opens a cookbook before she places packaged ingredients on the counter.",
+          "The woman in the gray printed T-shirt opens a cookbook after she places packaged ingredients on the counter."
+        ],
+        "expected": null,
+        "before": {
+          "reference": {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          },
+          "edited": {
+            "status": "refused",
+            "reason": "Multiple or absent antecedents for a clause subject pronoun."
+          }
+        },
+        "after": {
+          "reference": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p10",
+                "predicate": "open",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The woman in the gray printed T shirt",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      9
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "a cookbook",
+                    "token_ids": [
+                      11,
+                      12
+                    ]
+                  }
+                ],
+                "probe": "The woman in the gray printed T shirt opens a cookbook.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  21
+                ]
+              },
+              {
+                "id": "p15",
+                "predicate": "place",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The woman in the gray printed T shirt",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      9
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "packaged ingredients",
+                    "token_ids": [
+                      16,
+                      17
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on the counter",
+                    "token_ids": [
+                      18,
+                      19,
+                      20
+                    ]
+                  }
+                ],
+                "probe": "The woman in the gray printed T shirt places packaged ingredients on the counter.",
+                "token_ids": [
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p10",
+                "second": "p15"
+              }
+            ],
+            "warnings": []
+          },
+          "edited": {
+            "status": "compiled",
+            "predicates": [
+              {
+                "id": "p10",
+                "predicate": "open",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The woman in the gray printed T shirt",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      9
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "a cookbook",
+                    "token_ids": [
+                      11,
+                      12
+                    ]
+                  }
+                ],
+                "probe": "The woman in the gray printed T shirt opens a cookbook.",
+                "token_ids": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  21
+                ]
+              },
+              {
+                "id": "p15",
+                "predicate": "place",
+                "arguments": [
+                  {
+                    "role": "subject",
+                    "text": "The woman in the gray printed T shirt",
+                    "token_ids": [
+                      1,
+                      2,
+                      3,
+                      4,
+                      5,
+                      6,
+                      7,
+                      8,
+                      9
+                    ]
+                  },
+                  {
+                    "role": "object",
+                    "text": "packaged ingredients",
+                    "token_ids": [
+                      16,
+                      17
+                    ]
+                  },
+                  {
+                    "role": "oblique",
+                    "text": "on the counter",
+                    "token_ids": [
+                      18,
+                      19,
+                      20
+                    ]
+                  }
+                ],
+                "probe": "The woman in the gray printed T shirt places packaged ingredients on the counter.",
+                "token_ids": [
+                  14,
+                  15,
+                  16,
+                  17,
+                  18,
+                  19,
+                  20
+                ]
+              }
+            ],
+            "temporal": [
+              {
+                "relation": "before",
+                "first": "p15",
+                "second": "p10"
+              }
+            ],
+            "warnings": []
+          }
+        }
+      }
+    ],
+    "readings": {
+      "prior diagnostic": {
+        "before": {
+          "partial": 11,
+          "faithful": 7,
+          "refused": 6
+        },
+        "after": {
+          "partial": 10,
+          "faithful": 12,
+          "refused": 2
+        },
+        "both_faithful_before": 3,
+        "both_faithful_after": 5
+      },
+      "fresh released": {
+        "before": {
+          "refused": 9,
+          "partial": 15,
+          "faithful": 4
+        },
+        "after": {
+          "refused": 9,
+          "partial": 15,
+          "faithful": 4
+        },
+        "both_faithful_before": 1,
+        "both_faithful_after": 1
+      },
+      "authored ambiguity checks": {
+        "before": {},
+        "after": {
+          "matches expectation": 8
+        },
+        "both_faithful_before": 0,
+        "both_faithful_after": 0
+      }
+    }
+  },
+  "tests": 777
+}

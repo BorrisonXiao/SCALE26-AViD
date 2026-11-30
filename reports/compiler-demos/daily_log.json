@@ -7,6 +7,21 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Compared six still images, the same six native video frames and twelve native video frames on reviewed VideoCon and Charades clips.",
+          "href": "#charades-video-input",
+          "label": "Matched video and still inputs"
+        },
+        {
+          "text": "Scored 12 separately reviewed VideoCon contrasts with a fixed 0.50 cutoff and checked event windows.",
+          "href": "#videocon-video-input",
+          "label": "Separate VideoCon test"
+        },
+        {
+          "text": "Repaired pursuit phrases and object reference links and reviewed their effects on reserved released captions.",
+          "href": "#videocon-reference-repair",
+          "label": "Caption repair audit"
+        },
+        {
           "text": "Rescored original captions after the VideoCon compiler repair on the same sampled frames.",
           "href": "#videocon-repaired-verification",
           "label": "Repaired-caption verification"

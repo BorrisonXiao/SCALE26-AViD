@@ -2,21 +2,40 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 103,
-      "title": "Improve visual relation scores and reliable logical forms",
+      "id": 104,
+      "title": "Test relation supervision on separate clips",
       "status": "planned",
       "items": [
         {
-          "text": "Compare short video inputs and matched still frames on the reviewed cases to see whether motion cues recover missed actions and event times.",
+          "text": "Prepare source-disjoint training examples that isolate participant roles and time windows. Keep the reviewed test clips frozen.",
           "done": false
         },
         {
-          "text": "Repair lexical time cues and noun-phrase reference links, then repeat the caption audit on new source text.",
+          "text": "Fit a small relation classifier on frozen still-image features and compare strict pair decisions and evidence windows with the current frozen scorer.",
           "done": false
         },
         {
-          "text": "Test whether better local scoring improves strict claim decisions on a separate clip set without losing proof localization.",
+          "text": "Extend the compiler audit to captions with independently identified attachment or reference errors to measure which repairs transfer.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Compare motion inputs and audit repaired logical forms",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Compared matched still and video inputs inside checked VideoCon and Charades windows, with a denser video comparison.",
+          "done": true
+        },
+        {
+          "text": "Repaired pursuit expressions and object references and audited 28 separately reserved captions.",
+          "done": true
+        },
+        {
+          "text": "Ran the strict claim-pair comparison on 12 separate reviewed clips, with matching whole-claim controls and localization checks.",
+          "done": true
         }
       ]
     },
@@ -1900,5 +1919,6 @@
   "external_binding_run": "exp/probabilistic_verification/external_binding_20261129",
   "visual_context_run": "exp/probabilistic_verification/next_external_binding_20261129",
   "local_predicate_run": "exp/probabilistic_verification/binding_followup_20261129",
-  "reviewed_relations_run": "exp/probabilistic_verification/relation_diagnostic_20261129"
+  "reviewed_relations_run": "exp/probabilistic_verification/relation_diagnostic_20261129",
+  "motion_and_compilation_run": "exp/probabilistic_verification/motion_and_compilation_20261129"
 }
