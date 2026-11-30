@@ -1,18 +1,33 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "steps": [
     {
-      "id": 108,
-      "title": "Evaluate difficult visual edits and calibrate sound order",
+      "id": 109,
+      "title": "Measure end-to-end verification on separate sources",
       "status": "planned",
       "items": [
         {
-          "text": "Reserve independent spatial and role contrasts. Withhold a fixed subset of local labels in training and test whether claim labels recover relation decisions on these new clips.",
+          "text": "Freeze one compiled verification pipeline and a whole-claim baseline with identical short evidence inputs. Measure whether composition improves claim decisions and evidence grounding on an external benchmark.",
           "done": false
         },
         {
-          "text": "Reserve sound order pairs for validation and set order thresholds separately from event thresholds. Check whether false reversals decrease while retaining correct forward orders and evidence windows.",
+          "text": "Apply the sealed sound thresholds to new recordings with the same sliding-window policy. Measure threshold transfer using forward accepts, false reversals and evidence timing.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "title": "Evaluate difficult visual edits and calibrate sound order",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Compared two adapters with the same 200 local labels and 92 hidden labels. Added full-claim supervision on 31 clips in one arm. Both fitted adapters got 10 of 12 fresh pairs correct.",
+          "done": true
+        },
+        {
+          "text": "Chose sound order cutoffs from 24 separate recordings and replayed the fixed 36 pairs. Compared both rules against the event cutoff and fixed 0.65.",
+          "done": true
         }
       ]
     },
@@ -1987,5 +2002,6 @@
   "motion_and_compilation_run": "exp/probabilistic_verification/motion_and_compilation_20261129",
   "visual_relation_training_run": "exp/probabilistic_verification/relation_training_20261129",
   "lora_and_sound_run": "exp/probabilistic_verification/lora_and_sound_20261129",
-  "claim_loss_and_sound_calibration_run": "exp/probabilistic_verification/claim_loss_and_sound_calibration_20261129"
+  "claim_loss_and_sound_calibration_run": "exp/probabilistic_verification/claim_loss_and_sound_calibration_20261129",
+  "partial_labels_and_sound_order_run": "exp/probabilistic_verification/partial_labels_and_sound_order_20261130"
 }

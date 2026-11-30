@@ -1,0 +1,1607 @@
+{
+  "visual": {
+    "mask_sha256": "abbf7af9a3b1ab58e0cc856d1d9ef1bebf3843c128812b05240460b2681f9a53",
+    "test_sha256": "ae2013e68310895b209cb6ede07014b9157f4f0c76b893428653fb830095bd46",
+    "omitted": {
+      "all": {
+        "frozen": {
+          "supported": {
+            "total": 40,
+            "correct": 37,
+            "log_loss": 0.18231381007301506
+          },
+          "refuted": {
+            "total": 45,
+            "correct": 20,
+            "log_loss": 1.4401789319728322
+          },
+          "unknown": {
+            "total": 7,
+            "correct": 2,
+            "log_loss": 3.214671649776512
+          },
+          "all": {
+            "total": 92,
+            "correct": 59,
+            "log_loss": 1.0282968031536266
+          }
+        },
+        "local": {
+          "supported": {
+            "total": 40,
+            "correct": 37,
+            "log_loss": 0.15642664615995494
+          },
+          "refuted": {
+            "total": 45,
+            "correct": 24,
+            "log_loss": 0.999690762588217
+          },
+          "unknown": {
+            "total": 7,
+            "correct": 1,
+            "log_loss": 2.646212036990213
+          },
+          "all": {
+            "total": 92,
+            "correct": 62,
+            "log_loss": 0.7583329828456462
+          }
+        },
+        "claim_pair": {
+          "supported": {
+            "total": 40,
+            "correct": 37,
+            "log_loss": 0.17766690064873134
+          },
+          "refuted": {
+            "total": 45,
+            "correct": 23,
+            "log_loss": 0.9812880487795135
+          },
+          "unknown": {
+            "total": 7,
+            "correct": 1,
+            "log_loss": 2.125837954370464
+          },
+          "all": {
+            "total": 92,
+            "correct": 61,
+            "log_loss": 0.7189728684958763
+          }
+        }
+      },
+      "roles": {
+        "frozen": {
+          "supported": {
+            "total": 16,
+            "correct": 15,
+            "log_loss": 0.3333094059415793
+          },
+          "refuted": {
+            "total": 16,
+            "correct": 10,
+            "log_loss": 1.0613457172631775
+          },
+          "unknown": {
+            "total": 0,
+            "correct": 0,
+            "log_loss": null
+          },
+          "all": {
+            "total": 32,
+            "correct": 25,
+            "log_loss": 0.6973275616023784
+          }
+        },
+        "local": {
+          "supported": {
+            "total": 16,
+            "correct": 15,
+            "log_loss": 0.2730914869173698
+          },
+          "refuted": {
+            "total": 16,
+            "correct": 12,
+            "log_loss": 0.8210680866711036
+          },
+          "unknown": {
+            "total": 0,
+            "correct": 0,
+            "log_loss": null
+          },
+          "all": {
+            "total": 32,
+            "correct": 27,
+            "log_loss": 0.5470797867942367
+          }
+        },
+        "claim_pair": {
+          "supported": {
+            "total": 16,
+            "correct": 15,
+            "log_loss": 0.29708206382095
+          },
+          "refuted": {
+            "total": 16,
+            "correct": 12,
+            "log_loss": 0.7563415429598893
+          },
+          "unknown": {
+            "total": 0,
+            "correct": 0,
+            "log_loss": null
+          },
+          "all": {
+            "total": 32,
+            "correct": 27,
+            "log_loss": 0.5267118033904197
+          }
+        }
+      },
+      "order": {
+        "frozen": {
+          "supported": {
+            "total": 24,
+            "correct": 22,
+            "log_loss": 0.0816500794939722
+          },
+          "refuted": {
+            "total": 29,
+            "correct": 10,
+            "log_loss": 1.649190360778159
+          },
+          "unknown": {
+            "total": 7,
+            "correct": 2,
+            "log_loss": 3.214671649776512
+          },
+          "all": {
+            "total": 60,
+            "correct": 34,
+            "log_loss": 1.2048137319809589
+          }
+        },
+        "local": {
+          "supported": {
+            "total": 24,
+            "correct": 22,
+            "log_loss": 0.07865008565501168
+          },
+          "refuted": {
+            "total": 29,
+            "correct": 12,
+            "log_loss": 1.0982412044735208
+          },
+          "unknown": {
+            "total": 7,
+            "correct": 1,
+            "log_loss": 2.646212036990213
+          },
+          "all": {
+            "total": 60,
+            "correct": 35,
+            "log_loss": 0.8710013540730644
+          }
+        },
+        "claim_pair": {
+          "supported": {
+            "total": 24,
+            "correct": 22,
+            "log_loss": 0.09805679186725225
+          },
+          "refuted": {
+            "total": 29,
+            "correct": 11,
+            "log_loss": 1.1053964657834443
+          },
+          "unknown": {
+            "total": 7,
+            "correct": 1,
+            "log_loss": 2.125837954370464
+          },
+          "all": {
+            "total": 60,
+            "correct": 34,
+            "log_loss": 0.8215121032187864
+          }
+        }
+      }
+    },
+    "fresh": {
+      "pairs": {
+        "frozen": {
+          "total": 12,
+          "ranked": 12,
+          "both": 10,
+          "reference": 12,
+          "edit_accepted": 2,
+          "categorical_correct": 22,
+          "categorical_total": 24
+        },
+        "local": {
+          "total": 12,
+          "ranked": 12,
+          "both": 10,
+          "reference": 12,
+          "edit_accepted": 2,
+          "categorical_correct": 22,
+          "categorical_total": 24
+        },
+        "claim_pair": {
+          "total": 12,
+          "ranked": 12,
+          "both": 10,
+          "reference": 12,
+          "edit_accepted": 2,
+          "categorical_correct": 22,
+          "categorical_total": 24
+        }
+      },
+      "local": {
+        "all": {
+          "frozen": {
+            "supported": {
+              "total": 24,
+              "correct": 24,
+              "log_loss": 0.0029667013138359143
+            },
+            "refuted": {
+              "total": 12,
+              "correct": 10,
+              "log_loss": 1.305349692680949
+            },
+            "unknown": {
+              "total": 0,
+              "correct": 0,
+              "log_loss": null
+            },
+            "all": {
+              "total": 36,
+              "correct": 34,
+              "log_loss": 0.4370943651028736
+            }
+          },
+          "local": {
+            "supported": {
+              "total": 24,
+              "correct": 24,
+              "log_loss": 0.007933489592744593
+            },
+            "refuted": {
+              "total": 12,
+              "correct": 10,
+              "log_loss": 1.056682428421462
+            },
+            "unknown": {
+              "total": 0,
+              "correct": 0,
+              "log_loss": null
+            },
+            "all": {
+              "total": 36,
+              "correct": 34,
+              "log_loss": 0.357516469202317
+            }
+          },
+          "claim_pair": {
+            "supported": {
+              "total": 24,
+              "correct": 24,
+              "log_loss": 0.015271396703463407
+            },
+            "refuted": {
+              "total": 12,
+              "correct": 10,
+              "log_loss": 0.9843016742097476
+            },
+            "unknown": {
+              "total": 0,
+              "correct": 0,
+              "log_loss": null
+            },
+            "all": {
+              "total": 36,
+              "correct": 34,
+              "log_loss": 0.3382814892055582
+            }
+          }
+        },
+        "changed": {
+          "frozen": {
+            "supported": {
+              "total": 12,
+              "correct": 12,
+              "log_loss": 0.005757082527470799
+            },
+            "refuted": {
+              "total": 12,
+              "correct": 10,
+              "log_loss": 1.305349692680949
+            },
+            "unknown": {
+              "total": 0,
+              "correct": 0,
+              "log_loss": null
+            },
+            "all": {
+              "total": 24,
+              "correct": 22,
+              "log_loss": 0.6555533876042098
+            }
+          },
+          "local": {
+            "supported": {
+              "total": 12,
+              "correct": 12,
+              "log_loss": 0.014664166430277556
+            },
+            "refuted": {
+              "total": 12,
+              "correct": 10,
+              "log_loss": 1.056682428421462
+            },
+            "unknown": {
+              "total": 0,
+              "correct": 0,
+              "log_loss": null
+            },
+            "all": {
+              "total": 24,
+              "correct": 22,
+              "log_loss": 0.5356732974258697
+            }
+          },
+          "claim_pair": {
+            "supported": {
+              "total": 12,
+              "correct": 12,
+              "log_loss": 0.027330793352724033
+            },
+            "refuted": {
+              "total": 12,
+              "correct": 10,
+              "log_loss": 0.9843016742097476
+            },
+            "unknown": {
+              "total": 0,
+              "correct": 0,
+              "log_loss": null
+            },
+            "all": {
+              "total": 24,
+              "correct": 22,
+              "log_loss": 0.5058162337812359
+            }
+          }
+        }
+      },
+      "examples": [
+        {
+          "id": "1164",
+          "kind": "roles",
+          "reference": "Green lettering is printed on the back of the shirt, and the shirt itself is yellow.",
+          "edited": "Yellow lettering is printed on the back of the shirt, and the shirt itself is yellow.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9998772199229533,
+                9.362496031533857e-05,
+                2.9155116730510215e-05
+              ],
+              [
+                0.9994217476198175,
+                0.0004652429557772635,
+                0.0001130094244043572
+              ]
+            ],
+            "local": [
+              [
+                0.9990163406146848,
+                0.0006412279348930234,
+                0.0003424314504221095
+              ],
+              [
+                0.9969942272712526,
+                0.002156634685511447,
+                0.000849138043235955
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9976361824829878,
+                0.0012343197621037406,
+                0.001129497754908455
+              ],
+              [
+                0.9929843876525928,
+                0.004136058830015634,
+                0.0028795535173915337
+              ]
+            ]
+          }
+        },
+        {
+          "id": "1430",
+          "kind": "roles",
+          "reference": "The kneeling man picks pieces of food up from the floor, and an upright vacuum stands nearby.",
+          "edited": "The kneeling man picks pieces of food up from a bin, and an upright vacuum stands nearby.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9990276903527249,
+                0.00076781957608792,
+                0.00020449007118623203
+              ],
+              [
+                1.0182351939534446e-05,
+                0.8654981186325712,
+                0.13449169901548932
+              ]
+            ],
+            "local": [
+              [
+                0.994127234879474,
+                0.0040105065165426225,
+                0.00186225860398346
+              ],
+              [
+                0.00014662288278868632,
+                0.9171623866399099,
+                0.08269099047730134
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9858288580919105,
+                0.007699446865980141,
+                0.0064716950421084985
+              ],
+              [
+                0.00025722377203409204,
+                0.863970653453221,
+                0.13577212277474485
+              ]
+            ]
+          }
+        },
+        {
+          "id": "455",
+          "kind": "roles",
+          "reference": "The tall brown boots are to the left of the black shoes, and both pairs rest on a brick ledge.",
+          "edited": "The tall brown boots are to the right of the black shoes, and both pairs rest on a brick ledge.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9999118062920993,
+                7.133065831336089e-05,
+                1.686304958844729e-05
+              ],
+              [
+                0.00017839178107401416,
+                0.9998120738171017,
+                9.534401825382925e-06
+              ]
+            ],
+            "local": [
+              [
+                0.9990857406318384,
+                0.0006355321381776521,
+                0.0002787272299835907
+              ],
+              [
+                0.0014033720108596406,
+                0.9984277255726822,
+                0.00016890241645800465
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9972735728270796,
+                0.0015218973537641795,
+                0.001204529819156278
+              ],
+              [
+                0.0021956189728654456,
+                0.9971263352713078,
+                0.0006780457558267759
+              ]
+            ]
+          }
+        },
+        {
+          "id": "315",
+          "kind": "roles",
+          "reference": "The person in the red top holds the orange ball in the right hand, and bowling lanes stretch ahead.",
+          "edited": "The person in the red top holds the orange ball in the left hand, and bowling lanes stretch ahead.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9994859069514181,
+                0.00037993114839995115,
+                0.00013416190018180886
+              ],
+              [
+                0.99835638405916,
+                0.0012760995109574254,
+                0.00036751642988253167
+              ]
+            ],
+            "local": [
+              [
+                0.9967023601448866,
+                0.0021294839568306296,
+                0.0011681558982826138
+              ],
+              [
+                0.9928867173480361,
+                0.004738146444302402,
+                0.0023751362076613516
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9918594144190858,
+                0.004059292085845305,
+                0.004081293495068659
+              ],
+              [
+                0.9852961499266392,
+                0.007968784407975793,
+                0.006735065665385023
+              ]
+            ]
+          }
+        },
+        {
+          "id": "442",
+          "kind": "roles",
+          "reference": "The tattooed man wears black boxing gloves, and red punching bags hang behind the two men.",
+          "edited": "The man in the black tank top wears black boxing gloves, and red punching bags hang behind the two men.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9999347060362952,
+                5.5786952977300755e-05,
+                9.507010728536117e-06
+              ],
+              [
+                1.953935088370941e-05,
+                0.9996658554394211,
+                0.0003146052096950475
+              ]
+            ],
+            "local": [
+              [
+                0.999339315379537,
+                0.00048054721034319165,
+                0.00018013741011982596
+              ],
+              [
+                0.0002155139300185276,
+                0.9986678567766313,
+                0.001116629293350167
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9982299541341271,
+                0.001069622697688972,
+                0.000700423168182992
+              ],
+              [
+                0.0003649819143741055,
+                0.9957479566439418,
+                0.0038870614416820796
+              ]
+            ]
+          }
+        },
+        {
+          "id": "635",
+          "kind": "roles",
+          "reference": "The gymnast stands on the wooden beam, and blue mats lie beneath the wooden beam.",
+          "edited": "The gymnast stands on the blue mat, and blue mats lie beneath the wooden beam.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9997820642698366,
+                0.00014581707472877055,
+                7.211865543566153e-05
+              ],
+              [
+                2.6993932437993087e-05,
+                0.9973473779490339,
+                0.002625628118529169
+              ]
+            ],
+            "local": [
+              [
+                0.9983111462312965,
+                0.0009455352810029114,
+                0.0007433184877017306
+              ],
+              [
+                0.0002692468423204703,
+                0.9946622562124842,
+                0.005068496945196488
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9954745355825895,
+                0.0018731242066422982,
+                0.0026523402107682466
+              ],
+              [
+                0.0004776091394965812,
+                0.980282944039443,
+                0.019239446821060442
+              ]
+            ]
+          }
+        },
+        {
+          "id": "1012",
+          "kind": "roles",
+          "reference": "The stylist uses a red straightener on a lock of dark hair, and a white clip holds up another section.",
+          "edited": "The stylist uses a red hair dryer on a lock of dark hair, and a white clip holds up another section.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9990275629462501,
+                0.0005953287892594835,
+                0.0003771082644904734
+              ],
+              [
+                0.0005614102242244371,
+                0.6844973835543982,
+                0.31494120622137745
+              ]
+            ],
+            "local": [
+              [
+                0.9919877219816686,
+                0.0043975864909111045,
+                0.0036146915274209816
+              ],
+              [
+                0.0036417315120805833,
+                0.7535970658154627,
+                0.24276120267245663
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9783847937336875,
+                0.008907180260434817,
+                0.012708026005878855
+              ],
+              [
+                0.004831941982277133,
+                0.7099790422012675,
+                0.28518901581645534
+              ]
+            ]
+          }
+        },
+        {
+          "id": "723",
+          "kind": "roles",
+          "reference": "The green cleaning head is pressed against the window, and trees are reflected in the glass.",
+          "edited": "The green cleaning head is pressed against the ceiling, and trees are reflected in the glass.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9774394177860812,
+                0.003017939079720246,
+                0.019542643134197672
+              ],
+              [
+                0.0036937433135888313,
+                0.7782753350437314,
+                0.21803092164267984
+              ]
+            ],
+            "local": [
+              [
+                0.9484829172692432,
+                0.012628729431204222,
+                0.03888835329955167
+              ],
+              [
+                0.01254088715087598,
+                0.8019203877950197,
+                0.18553872505410413
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.8918300385788486,
+                0.01847327521251414,
+                0.08969668620863845
+              ],
+              [
+                0.014434817434861556,
+                0.7317101208949355,
+                0.2538550616702031
+              ]
+            ]
+          }
+        },
+        {
+          "id": "950",
+          "kind": "roles",
+          "reference": "The man in the dark jacket sits at the piano, and the piano is white.",
+          "edited": "The woman in beige sits at the piano, and the piano is white.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9994938391705598,
+                0.0004104785554061563,
+                9.568227403319572e-05
+              ],
+              [
+                0.000227184514039662,
+                0.9942113612026873,
+                0.005561454283272805
+              ]
+            ],
+            "local": [
+              [
+                0.9968096763464444,
+                0.0021878677729771806,
+                0.001002455880578475
+              ],
+              [
+                0.0012319423333657677,
+                0.9852293934215038,
+                0.013538664245130342
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9913826097296715,
+                0.0044025567036108625,
+                0.004214833566717717
+              ],
+              [
+                0.001867516123901233,
+                0.9666138213318716,
+                0.0315186625442274
+              ]
+            ]
+          }
+        },
+        {
+          "id": "666",
+          "kind": "roles",
+          "reference": "The person in the blue shirt faces away from the camera, and a large barbell rests on the floor.",
+          "edited": "The person in the blue shirt faces the camera, and a large barbell rests on the floor.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9564382158778432,
+                0.03475909623021456,
+                0.008802687891942272
+              ],
+              [
+                0.06027136043336948,
+                0.592137296048967,
+                0.34759134351766346
+              ]
+            ],
+            "local": [
+              [
+                0.8965694150653541,
+                0.07664100973555119,
+                0.02678957519909439
+              ],
+              [
+                0.08765550847598319,
+                0.6034489269853603,
+                0.30889556453865646
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.8378712953201879,
+                0.09837061435447567,
+                0.06375809032533754
+              ],
+              [
+                0.0703233874878846,
+                0.5827422482141519,
+                0.34693436429796465
+              ]
+            ]
+          }
+        },
+        {
+          "id": "939",
+          "kind": "roles",
+          "reference": "The athlete stands inside the pale throwing circle, and netting crosses the view of the field.",
+          "edited": "The athlete stands outside the pale throwing circle, and netting crosses the view of the field.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.9997166337358039,
+                0.00022524462951468467,
+                5.812163468150576e-05
+              ],
+              [
+                0.00017269391364063723,
+                0.9997777382090103,
+                4.9567877349098904e-05
+              ]
+            ],
+            "local": [
+              [
+                0.9973417316170706,
+                0.001790983980743132,
+                0.0008672844021853024
+              ],
+              [
+                0.0013028880456340706,
+                0.9982309990433532,
+                0.00046611291101277577
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.9922255155177928,
+                0.004331395547581647,
+                0.0034430889346265614
+              ],
+              [
+                0.0021662742810395455,
+                0.9959385963685297,
+                0.0018951293504318478
+              ]
+            ]
+          }
+        },
+        {
+          "id": "149",
+          "kind": "roles",
+          "reference": "The person in green stands to the left of the brick column, and a dark wall panel is visible.",
+          "edited": "The person in green stands to the right of the brick column, and a dark wall panel is visible.",
+          "expected": [
+            "supported",
+            "refuted"
+          ],
+          "results": {
+            "frozen": [
+              [
+                0.999901079486594,
+                7.554874699295973e-05,
+                2.3371766412811413e-05
+              ],
+              [
+                0.0002353062726102021,
+                0.9997489085290994,
+                1.578519829030563e-05
+              ]
+            ],
+            "local": [
+              [
+                0.9990127498582255,
+                0.0006193682285497335,
+                0.0003678819132247354
+              ],
+              [
+                0.0030642392596597024,
+                0.9965733420083566,
+                0.000362418731983717
+              ]
+            ],
+            "claim_pair": [
+              [
+                0.997023760147456,
+                0.0015089617550078838,
+                0.0014672780975362265
+              ],
+              [
+                0.004429732715200255,
+                0.9938997840691207,
+                0.001670483215679079
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "training_mask": {
+      "training_sha256": "2f56b11a61379713226f0485310b51e3a89d979ba876c7e4013b635f08178e2a",
+      "claim_pairs_sha256": "ad02a1b0598e8b764de37bb5b7c1c7fe7b5a3fa110963ba59d4c6dcb0716f5f3",
+      "policy": "Hide the two changed role predicates or all windows of one event in each reviewed pair. Alternate earlier and later events by sorted numeric clip ID.",
+      "label_counts": {
+        "refuted": 45,
+        "supported": 40,
+        "unknown": 7
+      },
+      "clip_counts": {
+        "roles": 16,
+        "order": 15
+      },
+      "retained": 200
+    },
+    "training": {
+      "local": {
+        "gpu": {
+          "name": "NVIDIA L40S",
+          "allocated_gib": 16.799526691436768,
+          "reserved_gib": 16.94140625
+        },
+        "seconds": 93.45789145398885,
+        "trainable_parameters": 3833856,
+        "label_mask": {
+          "sha256": "abbf7af9a3b1ab58e0cc856d1d9ef1bebf3843c128812b05240460b2681f9a53",
+          "clips": 31,
+          "omitted": 92
+        },
+        "adapter_sha256": "82e06a21cd70c53edd401cb12425c37d561dcb189a029ace80e3b0ea2d536a71"
+      },
+      "claim_pair": {
+        "gpu": {
+          "name": "NVIDIA L40S",
+          "allocated_gib": 18.250672817230225,
+          "reserved_gib": 18.611328125
+        },
+        "seconds": 109.87843885505572,
+        "trainable_parameters": 3833856,
+        "label_mask": {
+          "sha256": "abbf7af9a3b1ab58e0cc856d1d9ef1bebf3843c128812b05240460b2681f9a53",
+          "clips": 31,
+          "omitted": 92
+        },
+        "adapter_sha256": "c4fca9ef4eea505312c84d8d26769fa266e5531fcb7cf04351a97ad17f5d6e32"
+      }
+    }
+  },
+  "sound": {
+    "summary": {
+      "omni": {
+        "marked": {
+          "max_min": {
+            "fixed_065": {
+              "forward_accept": 28,
+              "reverse_false_accept": 3,
+              "both_correct": 25,
+              "correct_ranking": 35,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.7777777777777778,
+              "ties": 0,
+              "grounded_and_accepted": 28,
+              "both_correct_and_grounded": 25
+            },
+            "event_validation": {
+              "forward_accept": 22,
+              "reverse_false_accept": 1,
+              "both_correct": 21,
+              "correct_ranking": 35,
+              "threshold": 0.8864582884445316,
+              "total": 36,
+              "forward_recall": 0.6111111111111112,
+              "ties": 0,
+              "grounded_and_accepted": 22,
+              "both_correct_and_grounded": 21
+            },
+            "order_validation": {
+              "forward_accept": 25,
+              "reverse_false_accept": 2,
+              "both_correct": 23,
+              "correct_ranking": 35,
+              "threshold": 0.7718610834794456,
+              "total": 36,
+              "forward_recall": 0.6944444444444444,
+              "ties": 0,
+              "grounded_and_accepted": 25,
+              "both_correct_and_grounded": 23
+            }
+          },
+          "exact": {
+            "fixed_065": {
+              "forward_accept": 28,
+              "reverse_false_accept": 2,
+              "both_correct": 26,
+              "correct_ranking": 36,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.7777777777777778,
+              "ties": 0,
+              "grounded_and_accepted": 28,
+              "both_correct_and_grounded": 26
+            },
+            "event_validation": {
+              "forward_accept": 20,
+              "reverse_false_accept": 1,
+              "both_correct": 19,
+              "correct_ranking": 36,
+              "threshold": 0.8864582884445316,
+              "total": 36,
+              "forward_recall": 0.5555555555555556,
+              "ties": 0,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 19
+            },
+            "order_validation": {
+              "forward_accept": 5,
+              "reverse_false_accept": 0,
+              "both_correct": 5,
+              "correct_ranking": 36,
+              "threshold": 0.9735010726715346,
+              "total": 36,
+              "forward_recall": 0.1388888888888889,
+              "ties": 0,
+              "grounded_and_accepted": 5,
+              "both_correct_and_grounded": 5
+            }
+          }
+        },
+        "automatic": {
+          "max_min": {
+            "fixed_065": {
+              "forward_accept": 34,
+              "reverse_false_accept": 29,
+              "both_correct": 5,
+              "correct_ranking": 32,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.9444444444444444,
+              "ties": 3,
+              "grounded_and_accepted": 22,
+              "both_correct_and_grounded": 3
+            },
+            "event_validation": {
+              "forward_accept": 27,
+              "reverse_false_accept": 22,
+              "both_correct": 5,
+              "correct_ranking": 32,
+              "threshold": 0.8864582884445316,
+              "total": 36,
+              "forward_recall": 0.75,
+              "ties": 3,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 4
+            },
+            "order_validation": {
+              "forward_accept": 31,
+              "reverse_false_accept": 26,
+              "both_correct": 5,
+              "correct_ranking": 32,
+              "threshold": 0.7718610834794456,
+              "total": 36,
+              "forward_recall": 0.8611111111111112,
+              "ties": 3,
+              "grounded_and_accepted": 22,
+              "both_correct_and_grounded": 4
+            }
+          },
+          "exact": {
+            "fixed_065": {
+              "forward_accept": 36,
+              "reverse_false_accept": 32,
+              "both_correct": 4,
+              "correct_ranking": 35,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 1.0,
+              "ties": 0,
+              "grounded_and_accepted": 27,
+              "both_correct_and_grounded": 4
+            },
+            "event_validation": {
+              "forward_accept": 35,
+              "reverse_false_accept": 29,
+              "both_correct": 6,
+              "correct_ranking": 35,
+              "threshold": 0.8864582884445316,
+              "total": 36,
+              "forward_recall": 0.9722222222222222,
+              "ties": 0,
+              "grounded_and_accepted": 26,
+              "both_correct_and_grounded": 6
+            },
+            "order_validation": {
+              "forward_accept": 32,
+              "reverse_false_accept": 25,
+              "both_correct": 7,
+              "correct_ranking": 35,
+              "threshold": 0.9735010726715346,
+              "total": 36,
+              "forward_recall": 0.8888888888888888,
+              "ties": 0,
+              "grounded_and_accepted": 23,
+              "both_correct_and_grounded": 4
+            }
+          }
+        }
+      },
+      "clap": {
+        "marked": {
+          "max_min": {
+            "fixed_065": {
+              "forward_accept": 20,
+              "reverse_false_accept": 0,
+              "both_correct": 20,
+              "correct_ranking": 35,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.5555555555555556,
+              "ties": 0,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 20
+            },
+            "event_validation": {
+              "forward_accept": 24,
+              "reverse_false_accept": 0,
+              "both_correct": 24,
+              "correct_ranking": 35,
+              "threshold": 0.3624609052305294,
+              "total": 36,
+              "forward_recall": 0.6666666666666666,
+              "ties": 0,
+              "grounded_and_accepted": 24,
+              "both_correct_and_grounded": 24
+            },
+            "order_validation": {
+              "forward_accept": 20,
+              "reverse_false_accept": 0,
+              "both_correct": 20,
+              "correct_ranking": 35,
+              "threshold": 0.6481116649862272,
+              "total": 36,
+              "forward_recall": 0.5555555555555556,
+              "ties": 0,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 20
+            }
+          },
+          "exact": {
+            "fixed_065": {
+              "forward_accept": 20,
+              "reverse_false_accept": 0,
+              "both_correct": 20,
+              "correct_ranking": 35,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.5555555555555556,
+              "ties": 0,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 20
+            },
+            "event_validation": {
+              "forward_accept": 24,
+              "reverse_false_accept": 0,
+              "both_correct": 24,
+              "correct_ranking": 35,
+              "threshold": 0.3624609052305294,
+              "total": 36,
+              "forward_recall": 0.6666666666666666,
+              "ties": 0,
+              "grounded_and_accepted": 24,
+              "both_correct_and_grounded": 24
+            },
+            "order_validation": {
+              "forward_accept": 12,
+              "reverse_false_accept": 0,
+              "both_correct": 12,
+              "correct_ranking": 35,
+              "threshold": 0.80666217207021,
+              "total": 36,
+              "forward_recall": 0.3333333333333333,
+              "ties": 0,
+              "grounded_and_accepted": 12,
+              "both_correct_and_grounded": 12
+            }
+          }
+        },
+        "automatic": {
+          "max_min": {
+            "fixed_065": {
+              "forward_accept": 22,
+              "reverse_false_accept": 3,
+              "both_correct": 19,
+              "correct_ranking": 26,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.6111111111111112,
+              "ties": 3,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 18
+            },
+            "event_validation": {
+              "forward_accept": 29,
+              "reverse_false_accept": 9,
+              "both_correct": 20,
+              "correct_ranking": 26,
+              "threshold": 0.3624609052305294,
+              "total": 36,
+              "forward_recall": 0.8055555555555556,
+              "ties": 3,
+              "grounded_and_accepted": 26,
+              "both_correct_and_grounded": 18
+            },
+            "order_validation": {
+              "forward_accept": 22,
+              "reverse_false_accept": 3,
+              "both_correct": 19,
+              "correct_ranking": 26,
+              "threshold": 0.6481116649862272,
+              "total": 36,
+              "forward_recall": 0.6111111111111112,
+              "ties": 3,
+              "grounded_and_accepted": 20,
+              "both_correct_and_grounded": 18
+            }
+          },
+          "exact": {
+            "fixed_065": {
+              "forward_accept": 28,
+              "reverse_false_accept": 5,
+              "both_correct": 23,
+              "correct_ranking": 29,
+              "threshold": 0.65,
+              "total": 36,
+              "forward_recall": 0.7777777777777778,
+              "ties": 0,
+              "grounded_and_accepted": 26,
+              "both_correct_and_grounded": 21
+            },
+            "event_validation": {
+              "forward_accept": 29,
+              "reverse_false_accept": 11,
+              "both_correct": 19,
+              "correct_ranking": 29,
+              "threshold": 0.3624609052305294,
+              "total": 36,
+              "forward_recall": 0.8055555555555556,
+              "ties": 0,
+              "grounded_and_accepted": 26,
+              "both_correct_and_grounded": 17
+            },
+            "order_validation": {
+              "forward_accept": 27,
+              "reverse_false_accept": 5,
+              "both_correct": 22,
+              "correct_ranking": 29,
+              "threshold": 0.80666217207021,
+              "total": 36,
+              "forward_recall": 0.75,
+              "ties": 0,
+              "grounded_and_accepted": 25,
+              "both_correct_and_grounded": 20
+            }
+          }
+        }
+      }
+    },
+    "local_event_thresholds": {
+      "omni": {
+        "marked": {
+          "threshold": 0.8864582884445316,
+          "positive": 72,
+          "negative": 72,
+          "positive_accepts": 57,
+          "false_accepts": 13,
+          "correct": 116,
+          "total": 144,
+          "ignored": 0,
+          "recall": 0.7916666666666666,
+          "false_accept_rate": 0.18055555555555555,
+          "roc_auc": 0.8742283950617284,
+          "brier": 0.18379374290422734
+        },
+        "automatic": {
+          "threshold": 0.8864582884445316,
+          "positive": 246,
+          "negative": 370,
+          "positive_accepts": 183,
+          "false_accepts": 141,
+          "correct": 412,
+          "total": 616,
+          "ignored": 32,
+          "recall": 0.7439024390243902,
+          "false_accept_rate": 0.3810810810810811,
+          "roc_auc": 0.7830037354427598,
+          "brier": 0.32774591805760384
+        }
+      },
+      "clap": {
+        "marked": {
+          "threshold": 0.3624609052305294,
+          "positive": 72,
+          "negative": 72,
+          "positive_accepts": 59,
+          "false_accepts": 8,
+          "correct": 123,
+          "total": 144,
+          "ignored": 0,
+          "recall": 0.8194444444444444,
+          "false_accept_rate": 0.1111111111111111,
+          "roc_auc": 0.9135802469135802,
+          "brier": 0.12114424944569076
+        },
+        "automatic": {
+          "threshold": 0.3624609052305294,
+          "positive": 246,
+          "negative": 370,
+          "positive_accepts": 190,
+          "false_accepts": 47,
+          "correct": 513,
+          "total": 616,
+          "ignored": 32,
+          "recall": 0.7723577235772358,
+          "false_accept_rate": 0.12702702702702703,
+          "roc_auc": 0.8969567128103713,
+          "brier": 0.13050397790985857
+        }
+      }
+    },
+    "evidence_timing": {
+      "omni": {
+        "marked": {
+          "top_window_correct": 67,
+          "top_window_total": 72,
+          "best_pair_grounded": {
+            "max_min": 36,
+            "exact": 36
+          }
+        },
+        "automatic": {
+          "top_window_correct": 62,
+          "top_window_total": 72,
+          "best_pair_grounded": {
+            "max_min": 23,
+            "exact": 27
+          }
+        }
+      },
+      "clap": {
+        "marked": {
+          "top_window_correct": 66,
+          "top_window_total": 72,
+          "best_pair_grounded": {
+            "max_min": 36,
+            "exact": 36
+          }
+        },
+        "automatic": {
+          "top_window_correct": 59,
+          "top_window_total": 72,
+          "best_pair_grounded": {
+            "max_min": 26,
+            "exact": 29
+          }
+        }
+      }
+    },
+    "cutoffs": {
+      "omni": {
+        "event": 0.8864582884445316,
+        "order": {
+          "max_min": 0.7718610834794456,
+          "exact": 0.9735010726715346
+        }
+      },
+      "clap": {
+        "event": 0.3624609052305294,
+        "order": {
+          "max_min": 0.6481116649862272,
+          "exact": 0.80666217207021
+        }
+      }
+    },
+    "validation_summary": {
+      "omni": {
+        "max_min": {
+          "fixed_065": {
+            "forward_accept": 23,
+            "reverse_false_accept": 18,
+            "both_correct": 6,
+            "correct_ranking": 18,
+            "threshold": 0.65,
+            "total": 24,
+            "forward_recall": 0.9583333333333334,
+            "ties": 5,
+            "grounded_and_accepted": 13,
+            "both_correct_and_grounded": 5
+          },
+          "event_validation": {
+            "forward_accept": 17,
+            "reverse_false_accept": 13,
+            "both_correct": 4,
+            "correct_ranking": 18,
+            "threshold": 0.8864582884445316,
+            "total": 24,
+            "forward_recall": 0.7083333333333334,
+            "ties": 5,
+            "grounded_and_accepted": 9,
+            "both_correct_and_grounded": 2
+          },
+          "order_validation": {
+            "forward_accept": 20,
+            "reverse_false_accept": 17,
+            "both_correct": 4,
+            "correct_ranking": 18,
+            "threshold": 0.7718610834794456,
+            "total": 24,
+            "forward_recall": 0.8333333333333334,
+            "ties": 5,
+            "grounded_and_accepted": 11,
+            "both_correct_and_grounded": 3
+          }
+        },
+        "exact": {
+          "fixed_065": {
+            "forward_accept": 24,
+            "reverse_false_accept": 21,
+            "both_correct": 3,
+            "correct_ranking": 21,
+            "threshold": 0.65,
+            "total": 24,
+            "forward_recall": 1.0,
+            "ties": 0,
+            "grounded_and_accepted": 20,
+            "both_correct_and_grounded": 3
+          },
+          "event_validation": {
+            "forward_accept": 21,
+            "reverse_false_accept": 20,
+            "both_correct": 2,
+            "correct_ranking": 21,
+            "threshold": 0.8864582884445316,
+            "total": 24,
+            "forward_recall": 0.875,
+            "ties": 0,
+            "grounded_and_accepted": 17,
+            "both_correct_and_grounded": 2
+          },
+          "order_validation": {
+            "forward_accept": 20,
+            "reverse_false_accept": 16,
+            "both_correct": 4,
+            "correct_ranking": 21,
+            "threshold": 0.9735010726715346,
+            "total": 24,
+            "forward_recall": 0.8333333333333334,
+            "ties": 0,
+            "grounded_and_accepted": 16,
+            "both_correct_and_grounded": 4
+          }
+        }
+      },
+      "clap": {
+        "max_min": {
+          "fixed_065": {
+            "forward_accept": 19,
+            "reverse_false_accept": 3,
+            "both_correct": 16,
+            "correct_ranking": 20,
+            "threshold": 0.65,
+            "total": 24,
+            "forward_recall": 0.7916666666666666,
+            "ties": 3,
+            "grounded_and_accepted": 16,
+            "both_correct_and_grounded": 14
+          },
+          "event_validation": {
+            "forward_accept": 21,
+            "reverse_false_accept": 7,
+            "both_correct": 14,
+            "correct_ranking": 20,
+            "threshold": 0.3624609052305294,
+            "total": 24,
+            "forward_recall": 0.875,
+            "ties": 3,
+            "grounded_and_accepted": 18,
+            "both_correct_and_grounded": 13
+          },
+          "order_validation": {
+            "forward_accept": 20,
+            "reverse_false_accept": 3,
+            "both_correct": 17,
+            "correct_ranking": 20,
+            "threshold": 0.6481116649862272,
+            "total": 24,
+            "forward_recall": 0.8333333333333334,
+            "ties": 3,
+            "grounded_and_accepted": 17,
+            "both_correct_and_grounded": 15
+          }
+        },
+        "exact": {
+          "fixed_065": {
+            "forward_accept": 21,
+            "reverse_false_accept": 4,
+            "both_correct": 17,
+            "correct_ranking": 23,
+            "threshold": 0.65,
+            "total": 24,
+            "forward_recall": 0.875,
+            "ties": 0,
+            "grounded_and_accepted": 18,
+            "both_correct_and_grounded": 15
+          },
+          "event_validation": {
+            "forward_accept": 21,
+            "reverse_false_accept": 10,
+            "both_correct": 12,
+            "correct_ranking": 23,
+            "threshold": 0.3624609052305294,
+            "total": 24,
+            "forward_recall": 0.875,
+            "ties": 0,
+            "grounded_and_accepted": 18,
+            "both_correct_and_grounded": 11
+          },
+          "order_validation": {
+            "forward_accept": 20,
+            "reverse_false_accept": 1,
+            "both_correct": 19,
+            "correct_ranking": 23,
+            "threshold": 0.80666217207021,
+            "total": 24,
+            "forward_recall": 0.8333333333333334,
+            "ties": 0,
+            "grounded_and_accepted": 17,
+            "both_correct_and_grounded": 16
+          }
+        }
+      }
+    },
+    "validation_recordings": 24,
+    "test_recordings": 36,
+    "native_checks": 4,
+    "thresholds_sha256": "bdd52bbafe61151412a1abea37a243339b8ceda4e9715cda35997b27900afacc",
+    "test_input_sha256": "e3a868a703941fa011ca4d08f040f094ebc3b2ffec8aace6558ee4e0a805cddf",
+    "frozen_test_scores_sha256": "64218ce594e455f2c035dabfd2ff7f9850cae3274bd4bdcce1ab3dc50dfbb6b9"
+  },
+  "tests": 781
+}

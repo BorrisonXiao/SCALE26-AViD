@@ -1,8 +1,23 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "text": "Withheld 92 local labels from both visual training runs. Claim supervision changed local log loss and left all decisions on 12 new pairs the same.",
+          "href": "#visual-partial-labels",
+          "label": "Visual training with missing labels"
+        },
+        {
+          "text": "Selected separate cutoff values for each sound order rule on 24 validation recordings. The trained verifier had fewer false reversals at the new probabilistic cutoff, while fixed 0.65 led on correct pairs.",
+          "href": "#sound-order-thresholds",
+          "label": "Sound order cutoffs"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "items": [
