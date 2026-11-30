@@ -2,17 +2,32 @@
   "updated": "2026-11-30",
   "steps": [
     {
-      "id": 109,
-      "title": "Measure end-to-end verification on separate sources",
+      "id": 110,
+      "title": "Check window boundaries and consolidate paper results",
       "status": "planned",
       "items": [
         {
-          "text": "Freeze one compiled verification pipeline and a whole-claim baseline with identical short evidence inputs. Measure whether composition improves claim decisions and evidence grounding on an external benchmark.",
+          "text": "Compare same-window and adjacent-window conditions on a reserved set of speech/action contrasts using the same evidence. Measure whether nearby windows recover boundary cases while rejecting speech from unrelated times.",
           "done": false
         },
         {
-          "text": "Apply the sealed sound thresholds to new recordings with the same sliding-window policy. Measure threshold transfer using forward accepts, false reversals and evidence timing.",
+          "text": "Draft the matched-evidence and cutoff-transfer tables from the locked runs. Distinguish compiler coverage, answer accuracy, evidence grounding, and model calls so readers can see the scope of the method.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "title": "Measure end-to-end verification on separate sources",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Shared windows scored 13/26 on AV-SpeakerBench, compared with 9/26 for independent windows and 16/26 for complete candidates on matched windows.",
+          "done": true
+        },
+        {
+          "text": "Replayed the saved sound cutoffs on 20 new RealDESED recordings. Probabilistic inference with the trained verifier got 7, 9, and 8 pairs right at fixed 0.65, the event cutoff, and the order cutoff.",
+          "done": true
         }
       ]
     },
@@ -2003,5 +2018,6 @@
   "visual_relation_training_run": "exp/probabilistic_verification/relation_training_20261129",
   "lora_and_sound_run": "exp/probabilistic_verification/lora_and_sound_20261129",
   "claim_loss_and_sound_calibration_run": "exp/probabilistic_verification/claim_loss_and_sound_calibration_20261129",
-  "partial_labels_and_sound_order_run": "exp/probabilistic_verification/partial_labels_and_sound_order_20261130"
+  "partial_labels_and_sound_order_run": "exp/probabilistic_verification/partial_labels_and_sound_order_20261130",
+  "external_and_sound_transfer_run": "exp/probabilistic_verification/external_and_sound_transfer_20261130"
 }
