@@ -7,6 +7,21 @@
       "date": "2026-11-30",
       "items": [
         {
+          "text": "Scored 250 reserved MicroVENT claims on 54 annotated supporting clips. Whole-claim support was 162/250 and compiled support was 19/250. All abstentions remain in the comparison.",
+          "href": "#microvent-reserved-media",
+          "label": "MicroVENT media comparison"
+        },
+        {
+          "text": "Fit a visual relation head using 60 reviewed Charades clips. Local accuracy improved on development and fell from 36/48 to 22/48 on the fixed known windows.",
+          "href": "#larger-visual-relation-training",
+          "label": "Larger visual training"
+        },
+        {
+          "text": "Fit the RealDESED sound head on 297 recordings and repeated the fit on 77 with the same labeling rules. The 297-recording fit improved strict ordering on the newer test and regressed on the original test.",
+          "href": "#larger-sound-relation-training",
+          "label": "Larger sound training"
+        },
+        {
           "text": "Compared same-window and neighboring-window timing on locked scores. Archived accuracy fell from 13/26 to 10/26 and stayed 5/7 on seven new sources.",
           "href": "#speaker-boundary-evaluation",
           "label": "Timing boundary ablation"

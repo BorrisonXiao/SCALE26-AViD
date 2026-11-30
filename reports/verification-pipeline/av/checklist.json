@@ -2,17 +2,28 @@
   "updated": "2026-11-30",
   "steps": [
     {
-      "id": 111,
-      "title": "Reserve a larger media evaluation and verify the first training batch",
+      "id": 112,
+      "title": "Improve local verification and measure false accepts",
       "status": "planned",
       "items": [
+        "Review short, same-source reference and one-change claims. Label refutation separately from insufficient evidence. Goal is to measure false accepts as well as positive recall.",
+        "Compare readable local questions to the current compiler rendering on a separate development set. Fold present-tense wording into the same observation when it describes on-screen text. Goal is to separate local perception errors from the extra confidence loss after combining scores.",
+        "Match window duration and label mix for the visual fit. Calibrate each sound head on unused validation collectors and compare at the same local recall. Goal is to test whether either replacement transfers to a fresh held-out set.",
+        "Use the newer released chunk links for the next MicroVENT expansion after fixing the local baseline. Goal is to broaden source coverage without collecting evidence from long recordings."
+      ]
+    },
+    {
+      "id": 111,
+      "title": "Reserve a larger media evaluation and verify the first training batch",
+      "status": "evaluations run",
+      "items": [
         {
-          "text": "Freeze 200–300 MicroVENT claims grouped by source. Audit media availability and establish matched whole-claim and compiled baselines with abstentions counted.",
-          "done": false
+          "text": "Reserved 250 positive MicroVENT claims across 54 source clips and ran both methods. The whole-claim baseline supported 162/250 and the compiled verifier supported 19/250. The compiler had 9 parse abstentions and media decoding had 0.",
+          "done": true
         },
         {
-          "text": "Check a fixed sample of Charades and RealDESED evidence and construct local positives and one-change negatives on separate training sources. Estimate usable data before the first larger fit.",
-          "done": false
+          "text": "Reviewed the exact six-frame windows for 60 Charades training clips and checked annotation and waveform bounds for sampled RealDESED labels. Both frozen-feature heads were fit and replayed on the fixed held-out comparisons.",
+          "done": true
         },
         {
           "text": "Reserve more independent speaker and meeting groups for speech supervision while keeping existing external test sources separate.",
@@ -2043,5 +2054,6 @@
   "claim_loss_and_sound_calibration_run": "exp/probabilistic_verification/claim_loss_and_sound_calibration_20261129",
   "partial_labels_and_sound_order_run": "exp/probabilistic_verification/partial_labels_and_sound_order_20261130",
   "external_and_sound_transfer_run": "exp/probabilistic_verification/external_and_sound_transfer_20261130",
-  "boundary_and_scale_run": "exp/probabilistic_verification/boundary_and_scale_20261130"
+  "boundary_and_scale_run": "exp/probabilistic_verification/boundary_and_scale_20261130",
+  "larger_eval_and_training_run": "exp/probabilistic_verification/larger_eval_and_training_20261130"
 }
