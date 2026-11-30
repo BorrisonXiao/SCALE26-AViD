@@ -7,6 +7,21 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Fitted small classifiers from separate clip-level evidence reviews and evaluated local support and claim decisions on frozen VideoCon tests.",
+          "href": "#videocon-trained-visual-relations",
+          "label": "VideoCon visual relation supervision"
+        },
+        {
+          "text": "Compared frozen scores, calibration, and feature supervision on checked Charades action windows.",
+          "href": "#charades-trained-action-scores",
+          "label": "Charades timing supervision"
+        },
+        {
+          "text": "Reviewed 36 unseen source captions for preserved references and attachment before and after the compiler repair.",
+          "href": "#independent-reference-attachment-audit",
+          "label": "Reference and attachment audit"
+        },
+        {
           "text": "Compared six still images, the same six native video frames and twelve native video frames on reviewed VideoCon and Charades clips.",
           "href": "#charades-video-input",
           "label": "Matched video and still inputs"

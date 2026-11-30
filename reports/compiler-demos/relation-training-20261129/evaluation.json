@@ -1,0 +1,1125 @@
+{
+  "videocon": {
+    "training": {
+      "training": {
+        "model": {
+          "model": "Qwen3-VL-8B-Instruct",
+          "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+          "versions": {
+            "torch": "2.10.0+cu128",
+            "transformers": "4.57.6"
+          }
+        },
+        "inputs_sha256": "1c963621c9526a1e6ada786d0574bcd7ef93d2c2e82218ad50d29cba972ef191",
+        "feature_dimension": 4096,
+        "prompt": "Do the supplied frames support this statement?",
+        "answer_order": "average of A/B swaps"
+      },
+      "clips": 19,
+      "group_ids": [
+        "659",
+        "925",
+        "874",
+        "973",
+        "1368",
+        "515",
+        "177",
+        "1523",
+        "273",
+        "512",
+        "235",
+        "406",
+        "298",
+        "1463",
+        "1428",
+        "1342",
+        "664",
+        "204",
+        "1510"
+      ],
+      "labels": {
+        "supported": 46,
+        "refuted": 48,
+        "unknown": 8
+      },
+      "heads": {
+        "calibration": {
+          "scale": 0.3289545312421304,
+          "bias": [
+            0.062125515059716585,
+            0.9721917785342445,
+            -1.0343172935939597
+          ],
+          "regularization": 0.01,
+          "parameters": 4,
+          "validation_nll": {
+            "0.01": 0.5268325293709649,
+            "0.1": 0.546632353528349,
+            "1.0": 0.7051208093461504
+          },
+          "validation_folds": 4
+        },
+        "features": {
+          "scale": 0.3709564244734212,
+          "bias": [
+            -0.11184020091063938,
+            0.5019703914713349,
+            -0.39013019056069553
+          ],
+          "regularization": 0.1,
+          "parameters": 52,
+          "validation_nll": {
+            "0.01": 0.9210031032649116,
+            "0.1": 0.6121251919246632,
+            "1.0": 0.6922555724130421
+          },
+          "validation_folds": 4
+        }
+      }
+    },
+    "tests": {
+      "reviewed": {
+        "metadata": {
+          "model": {
+            "model": "Qwen3-VL-8B-Instruct",
+            "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+            "versions": {
+              "torch": "2.10.0+cu128",
+              "transformers": "4.57.6"
+            }
+          },
+          "inputs_sha256": "d8bad5e2082333840c32fa3da04f53f5ad2029fe63f88587249349f8bf63ec8d",
+          "feature_dimension": 4096,
+          "prompt": "Do the supplied frames support this statement?",
+          "answer_order": "average of A/B swaps"
+        },
+        "prior_score_max_abs_delta": 0.0,
+        "metrics": {
+          "all": {
+            "frozen": {
+              "total": 12,
+              "ranked": 11,
+              "both": 8,
+              "reference": 12,
+              "edit_accepted": 4,
+              "categorical_correct": 17,
+              "categorical_total": 24
+            },
+            "calibration": {
+              "total": 12,
+              "ranked": 11,
+              "both": 7,
+              "reference": 11,
+              "edit_accepted": 4,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "features": {
+              "total": 12,
+              "ranked": 11,
+              "both": 5,
+              "reference": 9,
+              "edit_accepted": 4,
+              "categorical_correct": 15,
+              "categorical_total": 24
+            },
+            "whole": {
+              "total": 12,
+              "ranked": 11,
+              "both": 8,
+              "reference": 12,
+              "edit_accepted": 4,
+              "categorical_correct": 20,
+              "categorical_total": 24
+            },
+            "reviewed": {
+              "total": 12,
+              "ranked": 12,
+              "both": 12,
+              "reference": 12,
+              "edit_accepted": 0,
+              "categorical_correct": 19,
+              "categorical_total": 24
+            }
+          },
+          "roles": {
+            "frozen": {
+              "total": 7,
+              "ranked": 6,
+              "both": 5,
+              "reference": 7,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "calibration": {
+              "total": 7,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 11,
+              "categorical_total": 14
+            },
+            "features": {
+              "total": 7,
+              "ranked": 6,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 11,
+              "categorical_total": 14
+            },
+            "whole": {
+              "total": 7,
+              "ranked": 6,
+              "both": 5,
+              "reference": 7,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "reviewed": {
+              "total": 7,
+              "ranked": 7,
+              "both": 7,
+              "reference": 7,
+              "edit_accepted": 0,
+              "categorical_correct": 14,
+              "categorical_total": 14
+            }
+          },
+          "order": {
+            "frozen": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 5,
+              "categorical_total": 10
+            },
+            "calibration": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 5,
+              "categorical_total": 10
+            },
+            "features": {
+              "total": 5,
+              "ranked": 5,
+              "both": 2,
+              "reference": 4,
+              "edit_accepted": 2,
+              "categorical_correct": 4,
+              "categorical_total": 10
+            },
+            "whole": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 8,
+              "categorical_total": 10
+            },
+            "reviewed": {
+              "total": 5,
+              "ranked": 5,
+              "both": 5,
+              "reference": 5,
+              "edit_accepted": 0,
+              "categorical_correct": 5,
+              "categorical_total": 10
+            }
+          }
+        },
+        "local": {
+          "frozen": {
+            "supported": {
+              "total": 29,
+              "correct": 27
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 11
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 2
+            },
+            "all": {
+              "total": 61,
+              "correct": 40
+            }
+          },
+          "calibration": {
+            "supported": {
+              "total": 29,
+              "correct": 25
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 22
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 0
+            },
+            "all": {
+              "total": 61,
+              "correct": 47
+            }
+          },
+          "features": {
+            "supported": {
+              "total": 29,
+              "correct": 26
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 21
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 0
+            },
+            "all": {
+              "total": 61,
+              "correct": 47
+            }
+          },
+          "reviewed": {
+            "supported": {
+              "total": 29,
+              "correct": 29
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 26
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 6
+            },
+            "all": {
+              "total": 61,
+              "correct": 61
+            }
+          }
+        },
+        "timing": {
+          "frozen": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 3
+          },
+          "calibration": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 3
+          },
+          "features": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 8,
+            "both_windows": 3,
+            "strict_and_timed": 1
+          },
+          "reviewed": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 10,
+            "both_windows": 5,
+            "strict_and_timed": 5
+          }
+        },
+        "example": {
+          "id": "995",
+          "results": {
+            "whole": [
+              [
+                0.9992141121249758,
+                0.0004690946909193031,
+                0.00031679318410498945
+              ],
+              [
+                0.19023177588149864,
+                0.7499066867860409,
+                0.059861537332460475
+              ]
+            ],
+            "frozen": [
+              [
+                0.9634412922267465,
+                0.01162090810039601,
+                0.024937799672856528
+              ],
+              [
+                4.472126174755989e-05,
+                0.9965077143364212,
+                0.0034475644018301375
+              ]
+            ],
+            "calibration": [
+              [
+                0.5148463697529291,
+                0.42268976658232893,
+                0.06246386366474198
+              ],
+              [
+                0.012469944015878616,
+                0.9695623839390236,
+                0.01796767204509678
+              ]
+            ],
+            "features": [
+              [
+                0.48658301705920276,
+                0.36362899955594147,
+                0.14978798338485672
+              ],
+              [
+                0.017268826947416806,
+                0.9257179936825609,
+                0.05701317937002126
+              ]
+            ],
+            "reviewed": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "grounding": {},
+          "reference": "A woman with brown hair stands in the foreground, and the man in a dark jacket beside the woman has gray hair.",
+          "edited": "A woman with brown hair stands in the foreground, and the man in a dark jacket beside the woman has brown hair."
+        }
+      },
+      "fresh": {
+        "metadata": {
+          "model": {
+            "model": "Qwen3-VL-8B-Instruct",
+            "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+            "versions": {
+              "torch": "2.10.0+cu128",
+              "transformers": "4.57.6"
+            }
+          },
+          "inputs_sha256": "4f08e0fe82bedbe1b5aa3565ecbcbbb23ba0b4b11eb8c945148206ad34f82fe1",
+          "feature_dimension": 4096,
+          "prompt": "Do the supplied frames support this statement?",
+          "answer_order": "average of A/B swaps"
+        },
+        "prior_score_max_abs_delta": 0.0,
+        "metrics": {
+          "all": {
+            "frozen": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 15,
+              "categorical_total": 24
+            },
+            "calibration": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 11,
+              "edit_accepted": 1,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "features": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "whole": {
+              "total": 12,
+              "ranked": 12,
+              "both": 6,
+              "reference": 12,
+              "edit_accepted": 6,
+              "categorical_correct": 17,
+              "categorical_total": 24
+            },
+            "reviewed": {
+              "total": 12,
+              "ranked": 12,
+              "both": 12,
+              "reference": 12,
+              "edit_accepted": 0,
+              "categorical_correct": 18,
+              "categorical_total": 24
+            }
+          },
+          "roles": {
+            "frozen": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            },
+            "calibration": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 5,
+              "edit_accepted": 1,
+              "categorical_correct": 10,
+              "categorical_total": 12
+            },
+            "features": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 10,
+              "categorical_total": 12
+            },
+            "whole": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            },
+            "reviewed": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 12,
+              "categorical_total": 12
+            }
+          },
+          "order": {
+            "frozen": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "calibration": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "features": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "whole": {
+              "total": 6,
+              "ranked": 6,
+              "both": 2,
+              "reference": 6,
+              "edit_accepted": 4,
+              "categorical_correct": 8,
+              "categorical_total": 12
+            },
+            "reviewed": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            }
+          }
+        },
+        "local": {
+          "frozen": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 17
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 1
+            },
+            "all": {
+              "total": 66,
+              "correct": 49
+            }
+          },
+          "calibration": {
+            "supported": {
+              "total": 31,
+              "correct": 30
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 28
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 0
+            },
+            "all": {
+              "total": 66,
+              "correct": 58
+            }
+          },
+          "features": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 27
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 0
+            },
+            "all": {
+              "total": 66,
+              "correct": 58
+            }
+          },
+          "reviewed": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 31
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 4
+            },
+            "all": {
+              "total": 66,
+              "correct": 66
+            }
+          }
+        },
+        "timing": {
+          "frozen": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          },
+          "calibration": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          },
+          "features": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          },
+          "reviewed": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          }
+        },
+        "example": {
+          "id": "1572",
+          "results": {
+            "whole": [
+              [
+                0.9994418535115208,
+                0.00040846418641167693,
+                0.00014968230206736325
+              ],
+              [
+                0.9990105098211819,
+                0.0007625175143622517,
+                0.00022697266445594443
+              ]
+            ],
+            "frozen": [
+              [
+                0.9677398283161465,
+                0.019761666077947992,
+                0.012498505605906518
+              ],
+              [
+                0.9615983472029151,
+                0.024617238201209608,
+                0.013784414595876256
+              ]
+            ],
+            "calibration": [
+              [
+                0.4554809335824947,
+                0.4981996512756212,
+                0.04631941514188411
+              ],
+              [
+                0.37996970898666743,
+                0.5733180456524783,
+                0.04671224536085429
+              ]
+            ],
+            "features": [
+              [
+                0.6889585094464202,
+                0.23852058916611293,
+                0.07252090138746677
+              ],
+              [
+                0.5387768462918077,
+                0.3873151302547949,
+                0.07390802345339634
+              ]
+            ],
+            "reviewed": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ]
+            ]
+          },
+          "grounding": {},
+          "reference": "The passerby in the pale shirt crosses in front of the table, and two players stay beside it.",
+          "edited": "The passerby in the pale shirt crosses behind the table, and two players stay beside it."
+        }
+      }
+    }
+  },
+  "charades": {
+    "summary": {
+      "frozen": {
+        "action_identity": {
+          "correct": 22,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 8,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 6,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      },
+      "calibration": {
+        "action_identity": {
+          "correct": 21,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 9,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 7,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 8,
+          "total": 12
+        }
+      },
+      "features": {
+        "action_identity": {
+          "correct": 20,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 18,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 15,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 8,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 7,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      }
+    },
+    "known_window_classification": {
+      "frozen": {
+        "total": 48,
+        "correct": 36,
+        "mean_nll": 0.9101832099792709,
+        "mean_brier": 0.3837476722159486,
+        "unknown_predictions": 1
+      },
+      "calibration": {
+        "total": 48,
+        "correct": 33,
+        "mean_nll": 0.7529888329290632,
+        "mean_brier": 0.43002633235538873,
+        "unknown_predictions": 5
+      },
+      "features": {
+        "total": 48,
+        "correct": 37,
+        "mean_nll": 0.6711261695662172,
+        "mean_brier": 0.3743845534311621,
+        "unknown_predictions": 6
+      }
+    },
+    "paired": {
+      "calibration_versus_frozen": {
+        "action_identity": {
+          "gains": 0,
+          "losses": 1
+        },
+        "action_window": {
+          "gains": 1,
+          "losses": 1
+        },
+        "identity_and_window": {
+          "gains": 1,
+          "losses": 1
+        },
+        "event_order": {
+          "gains": 1,
+          "losses": 0
+        },
+        "order_and_windows": {
+          "gains": 1,
+          "losses": 0
+        },
+        "order_from_peak_windows": {
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "features_versus_frozen": {
+        "action_identity": {
+          "gains": 0,
+          "losses": 2
+        },
+        "action_window": {
+          "gains": 4,
+          "losses": 2
+        },
+        "identity_and_window": {
+          "gains": 3,
+          "losses": 4
+        },
+        "event_order": {
+          "gains": 1,
+          "losses": 1
+        },
+        "order_and_windows": {
+          "gains": 2,
+          "losses": 1
+        },
+        "order_from_peak_windows": {
+          "gains": 2,
+          "losses": 2
+        }
+      },
+      "features_versus_calibration": {
+        "action_identity": {
+          "gains": 1,
+          "losses": 2
+        },
+        "action_window": {
+          "gains": 5,
+          "losses": 3
+        },
+        "identity_and_window": {
+          "gains": 4,
+          "losses": 5
+        },
+        "event_order": {
+          "gains": 1,
+          "losses": 2
+        },
+        "order_and_windows": {
+          "gains": 2,
+          "losses": 2
+        },
+        "order_from_peak_windows": {
+          "gains": 2,
+          "losses": 3
+        }
+      }
+    },
+    "heads": {
+      "calibration": {
+        "scale": 0.2658462920579509,
+        "bias": [
+          -0.043943854167294835,
+          -0.18614586033484834,
+          0.23008971450214324
+        ],
+        "regularization": 0.1,
+        "parameters": 4,
+        "validation_nll": {
+          "0.01": 0.9920602337264877,
+          "0.1": 0.9793864486556971,
+          "1.0": 1.028189875775685
+        },
+        "validation_folds": 4
+      },
+      "features": {
+        "scale": 0.3010940493232422,
+        "bias": [
+          0.07318559940334289,
+          -0.21602680980409295,
+          0.1428412104007501
+        ],
+        "regularization": 0.1,
+        "parameters": 52,
+        "validation_nll": {
+          "0.01": 1.2201608428228918,
+          "0.1": 0.8877145088875485,
+          "1.0": 0.9678692905296877
+        },
+        "validation_folds": 4
+      }
+    },
+    "training_clips": 15,
+    "training_labels": {
+      "supported": 26,
+      "refuted": 26,
+      "unknown": 20
+    },
+    "test_clips": 12,
+    "native_checks": 6,
+    "training_input_sha256": "f4f0524b37935c2200bbabbff3b8daa6d80c2514b943b202f8219cac193b2c76",
+    "test_input_sha256": "0893f030d95e71eb4dbb2bcd10992cb39d8a24ee8c3d7a81f55ac8cfaf17efd2",
+    "feature_sha256": "d8fa42ba49503f6482f48a6b70a4640bdb0584176bcefe2ae7f3a57ebc41de57",
+    "historical_test_max_probability_difference": 0.0
+  },
+  "compiler": {
+    "summary": {
+      "all": {
+        "pairs": 18,
+        "captions": 36,
+        "accepted_before": 34,
+        "accepted_after": 34,
+        "both_accepted_before": 16,
+        "both_accepted_after": 16,
+        "already_accepted_exact": 25,
+        "accepted_changed": 9,
+        "recovered": 0,
+        "lost": 0,
+        "persistent_abstentions": 2,
+        "strict_before": {
+          "partial": 22,
+          "abstained": 2,
+          "faithful": 12
+        },
+        "strict_after": {
+          "faithful": 15,
+          "partial": 19,
+          "abstained": 2
+        },
+        "judgment_transitions": {
+          "partial → faithful": 3,
+          "partial → partial": 19,
+          "abstained → abstained": 2,
+          "faithful → faithful": 12
+        },
+        "after_actionable_issues": {
+          "overinclusive_reference_candidates": 1,
+          "unresolved_clause_subject": 2,
+          "reference_inside_complement": 1,
+          "embedded_events_not_extracted": 5,
+          "unlinked_oblique_reference": 7,
+          "same_clause_possessor": 1,
+          "missing_typed_arguments": 6,
+          "unmarked_attachment_ambiguity": 4,
+          "participant_modifier_detached": 1,
+          "wrong_argument_attachment": 1
+        },
+        "both_faithful_before": 5,
+        "both_faithful_after": 6
+      },
+      "reference": {
+        "pairs": 7,
+        "captions": 14,
+        "accepted_before": 12,
+        "accepted_after": 12,
+        "both_accepted_before": 5,
+        "both_accepted_after": 5,
+        "already_accepted_exact": 3,
+        "accepted_changed": 9,
+        "recovered": 0,
+        "lost": 0,
+        "persistent_abstentions": 2,
+        "strict_before": {
+          "partial": 11,
+          "abstained": 2,
+          "faithful": 1
+        },
+        "strict_after": {
+          "faithful": 4,
+          "partial": 8,
+          "abstained": 2
+        },
+        "judgment_transitions": {
+          "partial → faithful": 3,
+          "partial → partial": 8,
+          "abstained → abstained": 2,
+          "faithful → faithful": 1
+        },
+        "after_actionable_issues": {
+          "overinclusive_reference_candidates": 1,
+          "unresolved_clause_subject": 2,
+          "reference_inside_complement": 1,
+          "embedded_events_not_extracted": 2,
+          "unlinked_oblique_reference": 6,
+          "same_clause_possessor": 1
+        },
+        "both_faithful_before": 0,
+        "both_faithful_after": 1
+      },
+      "attachment": {
+        "pairs": 7,
+        "captions": 14,
+        "accepted_before": 14,
+        "accepted_after": 14,
+        "both_accepted_before": 7,
+        "both_accepted_after": 7,
+        "already_accepted_exact": 14,
+        "accepted_changed": 0,
+        "recovered": 0,
+        "lost": 0,
+        "persistent_abstentions": 0,
+        "strict_before": {
+          "partial": 11,
+          "faithful": 3
+        },
+        "strict_after": {
+          "partial": 11,
+          "faithful": 3
+        },
+        "judgment_transitions": {
+          "partial → partial": 11,
+          "faithful → faithful": 3
+        },
+        "after_actionable_issues": {
+          "missing_typed_arguments": 6,
+          "unmarked_attachment_ambiguity": 4,
+          "participant_modifier_detached": 1,
+          "wrong_argument_attachment": 1,
+          "embedded_events_not_extracted": 3,
+          "unlinked_oblique_reference": 1
+        },
+        "both_faithful_before": 1,
+        "both_faithful_after": 1
+      },
+      "control": {
+        "pairs": 4,
+        "captions": 8,
+        "accepted_before": 8,
+        "accepted_after": 8,
+        "both_accepted_before": 4,
+        "both_accepted_after": 4,
+        "already_accepted_exact": 8,
+        "accepted_changed": 0,
+        "recovered": 0,
+        "lost": 0,
+        "persistent_abstentions": 0,
+        "strict_before": {
+          "faithful": 8
+        },
+        "strict_after": {
+          "faithful": 8
+        },
+        "judgment_transitions": {
+          "faithful → faithful": 8
+        },
+        "after_actionable_issues": {},
+        "both_faithful_before": 4,
+        "both_faithful_after": 4
+      }
+    }
+  },
+  "tests": 777
+}

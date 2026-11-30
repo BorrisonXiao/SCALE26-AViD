@@ -2,21 +2,40 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 104,
-      "title": "Test relation supervision on separate clips",
+      "id": 105,
+      "title": "Align training with claim decisions and unknown evidence",
       "status": "planned",
       "items": [
         {
-          "text": "Prepare source-disjoint training examples that isolate participant roles and time windows. Keep the reviewed test clips frozen.",
+          "text": "Compare local supervision with a combined local and claim loss on the existing training clips to see whether improved scores preserve correct full-claim decisions.",
           "done": false
         },
         {
-          "text": "Fit a small relation classifier on frozen still-image features and compare strict pair decisions and evidence windows with the current frozen scorer.",
+          "text": "Collect more checked unknown evidence and test tri-state prediction on separate clips to see whether the model learns when to withhold judgment.",
           "done": false
         },
         {
-          "text": "Extend the compiler audit to captions with independently identified attachment or reference errors to measure which repairs transfer.",
+          "text": "Target missing argument attachments and explicit ambiguity in the compiler, then review fidelity on fresh captions.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Fit local classifiers and evaluate separately reviewed clips",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Prepared 19 separate VideoCon training clips and 15 original Charades training clips with reviewed relation labels.",
+          "done": true
+        },
+        {
+          "text": "Compared the frozen scorer, score calibration, and a small feature head under the same logic and held-out evidence windows.",
+          "done": true
+        },
+        {
+          "text": "Reviewed 36 fresh caption texts for reference and attachment preservation before running both compilers.",
+          "done": true
         }
       ]
     },
@@ -1920,5 +1939,6 @@
   "visual_context_run": "exp/probabilistic_verification/next_external_binding_20261129",
   "local_predicate_run": "exp/probabilistic_verification/binding_followup_20261129",
   "reviewed_relations_run": "exp/probabilistic_verification/relation_diagnostic_20261129",
-  "motion_and_compilation_run": "exp/probabilistic_verification/motion_and_compilation_20261129"
+  "motion_and_compilation_run": "exp/probabilistic_verification/motion_and_compilation_20261129",
+  "visual_relation_training_run": "exp/probabilistic_verification/relation_training_20261129"
 }
