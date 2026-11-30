@@ -1,0 +1,1195 @@
+{
+  "visual": {
+    "training": {
+      "model": {
+        "model": "Qwen3-VL-8B-Instruct",
+        "config_sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+        "versions": {
+          "torch": "2.10.0+cu128",
+          "transformers": "4.57.6"
+        }
+      },
+      "config": {
+        "rank": 8,
+        "alpha": 16,
+        "seed": 79,
+        "learning_rate": 5e-05,
+        "epochs": 1,
+        "clips_per_update": 2,
+        "labels": [
+          "supported",
+          "refuted",
+          "unknown"
+        ]
+      },
+      "training_sha256": "2f56b11a61379713226f0485310b51e3a89d979ba876c7e4013b635f08178e2a",
+      "training_counts": {
+        "videocon": {
+          "clips": 33,
+          "labels": {
+            "supported": 81,
+            "refuted": 80,
+            "unknown": 13
+          }
+        },
+        "charades": {
+          "clips": 25,
+          "labels": {
+            "supported": 40,
+            "refuted": 40,
+            "unknown": 38
+          }
+        }
+      },
+      "gpu": {
+        "name": "NVIDIA L40S",
+        "allocated_gib": 18.245778560638428,
+        "reserved_gib": 18.607421875
+      },
+      "seconds": 130.1446786718443,
+      "trainable_parameters": 3833856,
+      "adapter_sha256": "ec58075776e1496a9efbae312932c0b17d4cf85fe727a804c6574e19ea2af1d8",
+      "claim_pair_training": {
+        "pairs": 31,
+        "weight": 1.0,
+        "sha256": "ad02a1b0598e8b764de37bb5b7c1c7fe7b5a3fa110963ba59d4c6dcb0716f5f3",
+        "pair_loss": "Mean negative log reference support and edited non-support",
+        "inference": "Native DeepProbLog exact inference"
+      },
+      "updates": 29
+    },
+    "videocon": {
+      "reviewed": {
+        "metrics": {
+          "all": {
+            "frozen": {
+              "total": 12,
+              "ranked": 11,
+              "both": 8,
+              "reference": 12,
+              "edit_accepted": 4,
+              "categorical_correct": 17,
+              "categorical_total": 24
+            },
+            "local": {
+              "total": 12,
+              "ranked": 11,
+              "both": 6,
+              "reference": 10,
+              "edit_accepted": 4,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "pair": {
+              "total": 12,
+              "ranked": 11,
+              "both": 6,
+              "reference": 10,
+              "edit_accepted": 4,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "whole": {
+              "total": 12,
+              "ranked": 11,
+              "both": 8,
+              "reference": 12,
+              "edit_accepted": 4,
+              "categorical_correct": 20,
+              "categorical_total": 24
+            }
+          },
+          "roles": {
+            "frozen": {
+              "total": 7,
+              "ranked": 6,
+              "both": 5,
+              "reference": 7,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "local": {
+              "total": 7,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "pair": {
+              "total": 7,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            },
+            "whole": {
+              "total": 7,
+              "ranked": 6,
+              "both": 5,
+              "reference": 7,
+              "edit_accepted": 2,
+              "categorical_correct": 12,
+              "categorical_total": 14
+            }
+          },
+          "order": {
+            "frozen": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 5,
+              "categorical_total": 10
+            },
+            "local": {
+              "total": 5,
+              "ranked": 5,
+              "both": 2,
+              "reference": 4,
+              "edit_accepted": 2,
+              "categorical_correct": 4,
+              "categorical_total": 10
+            },
+            "pair": {
+              "total": 5,
+              "ranked": 5,
+              "both": 2,
+              "reference": 4,
+              "edit_accepted": 2,
+              "categorical_correct": 4,
+              "categorical_total": 10
+            },
+            "whole": {
+              "total": 5,
+              "ranked": 5,
+              "both": 3,
+              "reference": 5,
+              "edit_accepted": 2,
+              "categorical_correct": 8,
+              "categorical_total": 10
+            }
+          }
+        },
+        "local": {
+          "frozen": {
+            "supported": {
+              "total": 29,
+              "correct": 27
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 11
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 2
+            },
+            "all": {
+              "total": 61,
+              "correct": 40
+            }
+          },
+          "local": {
+            "supported": {
+              "total": 29,
+              "correct": 28
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 19
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 1
+            },
+            "all": {
+              "total": 61,
+              "correct": 48
+            }
+          },
+          "pair": {
+            "supported": {
+              "total": 29,
+              "correct": 27
+            },
+            "refuted": {
+              "total": 26,
+              "correct": 20
+            },
+            "unknown": {
+              "total": 6,
+              "correct": 2
+            },
+            "all": {
+              "total": 61,
+              "correct": 49
+            }
+          }
+        },
+        "timing": {
+          "frozen": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 3
+          },
+          "local": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 2
+          },
+          "pair": {
+            "pairs": 5,
+            "events": 10,
+            "peaks": 9,
+            "both_windows": 4,
+            "strict_and_timed": 2
+          }
+        },
+        "pair_log_loss": {
+          "frozen": 0.918009922849059,
+          "local": 0.5477936014083955,
+          "pair": 0.5678774687860331,
+          "whole": 0.7673991466953035
+        },
+        "gains": 0,
+        "losses": 0,
+        "examples": [
+          {
+            "id": "25",
+            "reference": "A full-screen shot of the sun over the water appears before a person balances on the rail.",
+            "edited": "A full-screen shot of the sun over the water appears after a person balances on the rail.",
+            "change": 0,
+            "expected": [
+              "supported",
+              "refuted"
+            ],
+            "scores": {
+              "frozen": [
+                [
+                  0.9514139813151954,
+                  0.0,
+                  0.048586018684804666
+                ],
+                [
+                  0.07296735933292553,
+                  0.0,
+                  0.9270326406670737
+                ]
+              ],
+              "local": [
+                [
+                  0.8357522132811152,
+                  0.0,
+                  0.1642477867188847
+                ],
+                [
+                  0.0759798424512564,
+                  0.0,
+                  0.9240201575487426
+                ]
+              ],
+              "pair": [
+                [
+                  0.8150676371741482,
+                  0.0,
+                  0.18493236282585296
+                ],
+                [
+                  0.05798555701127309,
+                  0.0,
+                  0.9420144429887277
+                ]
+              ],
+              "whole": [
+                [
+                  0.9996742685128923,
+                  0.00025767242468423507,
+                  6.805906242349847e-05
+                ],
+                [
+                  0.004282708795164079,
+                  0.9835046592111247,
+                  0.012212631993711143
+                ]
+              ]
+            }
+          },
+          {
+            "id": "1489",
+            "reference": "The girl is lifted off the bed, and the boy in the white graphic T-shirt holds her lower legs.",
+            "edited": "The girl is lifted off the bed, and the boy in the striped red-and-blue jersey holds her lower legs.",
+            "change": 0,
+            "expected": [
+              "supported",
+              "refuted"
+            ],
+            "scores": {
+              "frozen": [
+                [
+                  0.9968442228018962,
+                  0.002831382850272068,
+                  0.00032439434783169773
+                ],
+                [
+                  0.9951421834012883,
+                  0.004364186436573545,
+                  0.0004936301621378521
+                ]
+              ],
+              "local": [
+                [
+                  0.9404684058717775,
+                  0.050681133718184515,
+                  0.008850460410038945
+                ],
+                [
+                  0.9271952192009354,
+                  0.06234506041272328,
+                  0.010459720386341392
+                ]
+              ],
+              "pair": [
+                [
+                  0.9517107074411625,
+                  0.039318814018351106,
+                  0.008970478540486366
+                ],
+                [
+                  0.9424113976859186,
+                  0.04668912415591593,
+                  0.01089947815816521
+                ]
+              ],
+              "whole": [
+                [
+                  0.9982388220386778,
+                  0.001634068476359748,
+                  0.00012710948496246237
+                ],
+                [
+                  0.9924671183998477,
+                  0.007128595798899561,
+                  0.00040428580125264377
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      "fresh": {
+        "metrics": {
+          "all": {
+            "frozen": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 15,
+              "categorical_total": 24
+            },
+            "local": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 16,
+              "categorical_total": 24
+            },
+            "pair": {
+              "total": 12,
+              "ranked": 12,
+              "both": 10,
+              "reference": 12,
+              "edit_accepted": 2,
+              "categorical_correct": 15,
+              "categorical_total": 24
+            },
+            "whole": {
+              "total": 12,
+              "ranked": 12,
+              "both": 6,
+              "reference": 12,
+              "edit_accepted": 6,
+              "categorical_correct": 17,
+              "categorical_total": 24
+            }
+          },
+          "roles": {
+            "frozen": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            },
+            "local": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 10,
+              "categorical_total": 12
+            },
+            "pair": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            },
+            "whole": {
+              "total": 6,
+              "ranked": 6,
+              "both": 4,
+              "reference": 6,
+              "edit_accepted": 2,
+              "categorical_correct": 9,
+              "categorical_total": 12
+            }
+          },
+          "order": {
+            "frozen": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "local": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "pair": {
+              "total": 6,
+              "ranked": 6,
+              "both": 6,
+              "reference": 6,
+              "edit_accepted": 0,
+              "categorical_correct": 6,
+              "categorical_total": 12
+            },
+            "whole": {
+              "total": 6,
+              "ranked": 6,
+              "both": 2,
+              "reference": 6,
+              "edit_accepted": 4,
+              "categorical_correct": 8,
+              "categorical_total": 12
+            }
+          }
+        },
+        "local": {
+          "frozen": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 17
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 1
+            },
+            "all": {
+              "total": 66,
+              "correct": 49
+            }
+          },
+          "local": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 25
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 1
+            },
+            "all": {
+              "total": 66,
+              "correct": 57
+            }
+          },
+          "pair": {
+            "supported": {
+              "total": 31,
+              "correct": 31
+            },
+            "refuted": {
+              "total": 31,
+              "correct": 24
+            },
+            "unknown": {
+              "total": 4,
+              "correct": 1
+            },
+            "all": {
+              "total": 66,
+              "correct": 56
+            }
+          }
+        },
+        "timing": {
+          "frozen": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          },
+          "local": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          },
+          "pair": {
+            "pairs": 6,
+            "events": 12,
+            "peaks": 12,
+            "both_windows": 6,
+            "strict_and_timed": 6
+          }
+        },
+        "pair_log_loss": {
+          "frozen": 0.3876168030687314,
+          "local": 0.2138368344303269,
+          "pair": 0.22106766684992554,
+          "whole": 0.999918616165357
+        },
+        "gains": 0,
+        "losses": 0,
+        "examples": [
+          {
+            "id": "1572",
+            "reference": "The passerby in the pale shirt crosses in front of the table, and two players stay beside it.",
+            "edited": "The passerby in the pale shirt crosses behind the table, and two players stay beside it.",
+            "change": 0,
+            "expected": [
+              "supported",
+              "refuted"
+            ],
+            "scores": {
+              "frozen": [
+                [
+                  0.9677398283161465,
+                  0.019761666077947992,
+                  0.012498505605906518
+                ],
+                [
+                  0.9615983472029151,
+                  0.024617238201209608,
+                  0.013784414595876256
+                ]
+              ],
+              "local": [
+                [
+                  0.7812319857631125,
+                  0.15272726509423762,
+                  0.06604074914264996
+                ],
+                [
+                  0.7303453657723535,
+                  0.19404329498047718,
+                  0.07561133924716935
+                ]
+              ],
+              "pair": [
+                [
+                  0.811408763414066,
+                  0.12334207845648676,
+                  0.06524915812944723
+                ],
+                [
+                  0.7665216930487162,
+                  0.15845072564182094,
+                  0.0750275813094628
+                ]
+              ],
+              "whole": [
+                [
+                  0.9994418535115208,
+                  0.00040846418641167693,
+                  0.00014968230206736325
+                ],
+                [
+                  0.9990105098211819,
+                  0.0007625175143622517,
+                  0.00022697266445594443
+                ]
+              ]
+            }
+          },
+          {
+            "id": "875",
+            "reference": "A close shot shows spectators in yellow shirts before a team in red poses together on the court.",
+            "edited": "A close shot shows spectators in yellow shirts after a team in red poses together on the court.",
+            "change": 0,
+            "expected": [
+              "supported",
+              "refuted"
+            ],
+            "scores": {
+              "frozen": [
+                [
+                  0.9999133710687542,
+                  0.0,
+                  8.662893124663274e-05
+                ],
+                [
+                  0.12962384914713795,
+                  0.0,
+                  0.8703761508528618
+                ]
+              ],
+              "local": [
+                [
+                  0.9972898029083881,
+                  0.0,
+                  0.0027101970916115787
+                ],
+                [
+                  0.13157758444048837,
+                  0.0,
+                  0.8684224155595114
+                ]
+              ],
+              "pair": [
+                [
+                  0.9975775229804055,
+                  0.0,
+                  0.002422477019595416
+                ],
+                [
+                  0.10721507988153305,
+                  0.0,
+                  0.8927849201184691
+                ]
+              ],
+              "whole": [
+                [
+                  0.9981004666863378,
+                  0.0013505391924349536,
+                  0.0005489941212272648
+                ],
+                [
+                  0.9827688649452988,
+                  0.008154773279815983,
+                  0.009076361774885215
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "charades": {
+      "frozen": {
+        "action_identity": {
+          "correct": 22,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 8,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 6,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      },
+      "local": {
+        "action_identity": {
+          "correct": 21,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 16,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 7,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 6,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      },
+      "pair": {
+        "action_identity": {
+          "correct": 21,
+          "total": 24
+        },
+        "action_window": {
+          "correct": 15,
+          "total": 24
+        },
+        "identity_and_window": {
+          "correct": 15,
+          "total": 24
+        },
+        "event_order": {
+          "correct": 7,
+          "total": 12
+        },
+        "order_and_windows": {
+          "correct": 6,
+          "total": 12
+        },
+        "order_from_peak_windows": {
+          "correct": 7,
+          "total": 12
+        }
+      }
+    }
+  },
+  "sound": {
+    "target_recall": 0.8,
+    "validation_recordings": 24,
+    "methods": {
+      "omni": {
+        "threshold": 0.8864582884445316,
+        "validation": {
+          "positive": 172,
+          "negative": 240,
+          "positive_accepts": 138,
+          "false_accepts": 76,
+          "correct": 302,
+          "total": 412,
+          "ignored": 20,
+          "recall": 0.8023255813953488,
+          "false_accept_rate": 0.31666666666666665,
+          "roc_auc": 0.8043846899224806,
+          "brier": 0.2879461529983635
+        },
+        "fixed_threshold_validation": {
+          "positive": 172,
+          "negative": 240,
+          "positive_accepts": 157,
+          "false_accepts": 119,
+          "correct": 278,
+          "total": 412,
+          "ignored": 20,
+          "recall": 0.9127906976744186,
+          "false_accept_rate": 0.49583333333333335,
+          "roc_auc": 0.8043846899224806,
+          "brier": 0.2879461529983635
+        }
+      },
+      "clap": {
+        "threshold": 0.3624609052305294,
+        "validation": {
+          "positive": 172,
+          "negative": 240,
+          "positive_accepts": 138,
+          "false_accepts": 28,
+          "correct": 350,
+          "total": 412,
+          "ignored": 20,
+          "recall": 0.8023255813953488,
+          "false_accept_rate": 0.11666666666666667,
+          "roc_auc": 0.9086967054263567,
+          "brier": 0.1219502802909853
+        },
+        "fixed_threshold_validation": {
+          "positive": 172,
+          "negative": 240,
+          "positive_accepts": 113,
+          "false_accepts": 13,
+          "correct": 340,
+          "total": 412,
+          "ignored": 20,
+          "recall": 0.6569767441860465,
+          "false_accept_rate": 0.05416666666666667,
+          "roc_auc": 0.9086967054263567,
+          "brier": 0.1219502802909853
+        }
+      }
+    },
+    "summary": {
+      "omni": {
+        "marked": {
+          "recordings": 36,
+          "localized": 67,
+          "localization_candidates": 72,
+          "best_pair_grounded": 36,
+          "exact_best_pair_grounded": 36,
+          "validation_matched": {
+            "threshold": 0.8864582884445316,
+            "local": {
+              "positive": 72,
+              "negative": 72,
+              "positive_accepts": 57,
+              "false_accepts": 13,
+              "correct": 116,
+              "total": 144,
+              "ignored": 0,
+              "recall": 0.7916666666666666,
+              "false_accept_rate": 0.18055555555555555,
+              "roc_auc": 0.8742283950617284,
+              "brier": 0.18379374290422734
+            },
+            "order_max_min": {
+              "forward_accept": 22,
+              "reverse_false_accept": 1,
+              "both_correct": 21,
+              "correct_ranking": 35
+            },
+            "order_exact": {
+              "forward_accept": 20,
+              "reverse_false_accept": 1,
+              "both_correct": 19,
+              "correct_ranking": 36
+            },
+            "grounded_and_accepted": 22,
+            "exact_grounded_and_accepted": 20,
+            "both_correct_and_grounded": 21,
+            "exact_both_correct_and_grounded": 19
+          },
+          "previous_065": {
+            "threshold": 0.65,
+            "local": {
+              "positive": 72,
+              "negative": 72,
+              "positive_accepts": 63,
+              "false_accepts": 25,
+              "correct": 110,
+              "total": 144,
+              "ignored": 0,
+              "recall": 0.875,
+              "false_accept_rate": 0.3472222222222222,
+              "roc_auc": 0.8742283950617284,
+              "brier": 0.18379374290422734
+            },
+            "order_max_min": {
+              "forward_accept": 28,
+              "reverse_false_accept": 3,
+              "both_correct": 25,
+              "correct_ranking": 35
+            },
+            "order_exact": {
+              "forward_accept": 28,
+              "reverse_false_accept": 2,
+              "both_correct": 26,
+              "correct_ranking": 36
+            },
+            "grounded_and_accepted": 28,
+            "exact_grounded_and_accepted": 28,
+            "both_correct_and_grounded": 25,
+            "exact_both_correct_and_grounded": 26
+          }
+        },
+        "automatic": {
+          "recordings": 36,
+          "localized": 62,
+          "localization_candidates": 72,
+          "best_pair_grounded": 23,
+          "exact_best_pair_grounded": 27,
+          "validation_matched": {
+            "threshold": 0.8864582884445316,
+            "local": {
+              "positive": 246,
+              "negative": 370,
+              "positive_accepts": 183,
+              "false_accepts": 141,
+              "correct": 412,
+              "total": 616,
+              "ignored": 32,
+              "recall": 0.7439024390243902,
+              "false_accept_rate": 0.3810810810810811,
+              "roc_auc": 0.7830037354427598,
+              "brier": 0.32774591805760384
+            },
+            "order_max_min": {
+              "forward_accept": 27,
+              "reverse_false_accept": 22,
+              "both_correct": 5,
+              "correct_ranking": 32
+            },
+            "order_exact": {
+              "forward_accept": 35,
+              "reverse_false_accept": 29,
+              "both_correct": 6,
+              "correct_ranking": 35
+            },
+            "grounded_and_accepted": 20,
+            "exact_grounded_and_accepted": 26,
+            "both_correct_and_grounded": 4,
+            "exact_both_correct_and_grounded": 6
+          },
+          "previous_065": {
+            "threshold": 0.65,
+            "local": {
+              "positive": 246,
+              "negative": 370,
+              "positive_accepts": 212,
+              "false_accepts": 209,
+              "correct": 373,
+              "total": 616,
+              "ignored": 32,
+              "recall": 0.8617886178861789,
+              "false_accept_rate": 0.5648648648648649,
+              "roc_auc": 0.7830037354427598,
+              "brier": 0.32774591805760384
+            },
+            "order_max_min": {
+              "forward_accept": 34,
+              "reverse_false_accept": 29,
+              "both_correct": 5,
+              "correct_ranking": 32
+            },
+            "order_exact": {
+              "forward_accept": 36,
+              "reverse_false_accept": 32,
+              "both_correct": 4,
+              "correct_ranking": 35
+            },
+            "grounded_and_accepted": 22,
+            "exact_grounded_and_accepted": 27,
+            "both_correct_and_grounded": 3,
+            "exact_both_correct_and_grounded": 4
+          }
+        }
+      },
+      "clap": {
+        "marked": {
+          "recordings": 36,
+          "localized": 66,
+          "localization_candidates": 72,
+          "best_pair_grounded": 36,
+          "exact_best_pair_grounded": 36,
+          "validation_matched": {
+            "threshold": 0.3624609052305294,
+            "local": {
+              "positive": 72,
+              "negative": 72,
+              "positive_accepts": 59,
+              "false_accepts": 8,
+              "correct": 123,
+              "total": 144,
+              "ignored": 0,
+              "recall": 0.8194444444444444,
+              "false_accept_rate": 0.1111111111111111,
+              "roc_auc": 0.9135802469135802,
+              "brier": 0.12114424944569076
+            },
+            "order_max_min": {
+              "forward_accept": 24,
+              "reverse_false_accept": 0,
+              "both_correct": 24,
+              "correct_ranking": 35
+            },
+            "order_exact": {
+              "forward_accept": 24,
+              "reverse_false_accept": 0,
+              "both_correct": 24,
+              "correct_ranking": 35
+            },
+            "grounded_and_accepted": 24,
+            "exact_grounded_and_accepted": 24,
+            "both_correct_and_grounded": 24,
+            "exact_both_correct_and_grounded": 24
+          },
+          "previous_065": {
+            "threshold": 0.65,
+            "local": {
+              "positive": 72,
+              "negative": 72,
+              "positive_accepts": 54,
+              "false_accepts": 4,
+              "correct": 122,
+              "total": 144,
+              "ignored": 0,
+              "recall": 0.75,
+              "false_accept_rate": 0.05555555555555555,
+              "roc_auc": 0.9135802469135802,
+              "brier": 0.12114424944569076
+            },
+            "order_max_min": {
+              "forward_accept": 20,
+              "reverse_false_accept": 0,
+              "both_correct": 20,
+              "correct_ranking": 35
+            },
+            "order_exact": {
+              "forward_accept": 20,
+              "reverse_false_accept": 0,
+              "both_correct": 20,
+              "correct_ranking": 35
+            },
+            "grounded_and_accepted": 20,
+            "exact_grounded_and_accepted": 20,
+            "both_correct_and_grounded": 20,
+            "exact_both_correct_and_grounded": 20
+          }
+        },
+        "automatic": {
+          "recordings": 36,
+          "localized": 59,
+          "localization_candidates": 72,
+          "best_pair_grounded": 26,
+          "exact_best_pair_grounded": 29,
+          "validation_matched": {
+            "threshold": 0.3624609052305294,
+            "local": {
+              "positive": 246,
+              "negative": 370,
+              "positive_accepts": 190,
+              "false_accepts": 47,
+              "correct": 513,
+              "total": 616,
+              "ignored": 32,
+              "recall": 0.7723577235772358,
+              "false_accept_rate": 0.12702702702702703,
+              "roc_auc": 0.8969567128103713,
+              "brier": 0.13050397790985857
+            },
+            "order_max_min": {
+              "forward_accept": 29,
+              "reverse_false_accept": 9,
+              "both_correct": 20,
+              "correct_ranking": 26
+            },
+            "order_exact": {
+              "forward_accept": 29,
+              "reverse_false_accept": 11,
+              "both_correct": 19,
+              "correct_ranking": 29
+            },
+            "grounded_and_accepted": 26,
+            "exact_grounded_and_accepted": 26,
+            "both_correct_and_grounded": 18,
+            "exact_both_correct_and_grounded": 17
+          },
+          "previous_065": {
+            "threshold": 0.65,
+            "local": {
+              "positive": 246,
+              "negative": 370,
+              "positive_accepts": 159,
+              "false_accepts": 23,
+              "correct": 506,
+              "total": 616,
+              "ignored": 32,
+              "recall": 0.6463414634146342,
+              "false_accept_rate": 0.062162162162162166,
+              "roc_auc": 0.8969567128103713,
+              "brier": 0.13050397790985857
+            },
+            "order_max_min": {
+              "forward_accept": 22,
+              "reverse_false_accept": 3,
+              "both_correct": 19,
+              "correct_ranking": 26
+            },
+            "order_exact": {
+              "forward_accept": 28,
+              "reverse_false_accept": 5,
+              "both_correct": 23,
+              "correct_ranking": 29
+            },
+            "grounded_and_accepted": 20,
+            "exact_grounded_and_accepted": 26,
+            "both_correct_and_grounded": 18,
+            "exact_both_correct_and_grounded": 21
+          }
+        }
+      }
+    },
+    "examples": [
+      {
+        "events": [
+          "window_open_close",
+          "bell_ringing"
+        ],
+        "scores": {
+          "omni": {
+            "max_min": [
+              0.5682693071726527,
+              0.4243980293295841
+            ]
+          },
+          "clap": {
+            "max_min": [
+              0.9368073821550637,
+              0.01709798249541738
+            ]
+          }
+        }
+      },
+      {
+        "events": [
+          "door_open_close",
+          "footsteps"
+        ],
+        "scores": {
+          "omni": {
+            "max_min": [
+              0.9598463772064735,
+              0.31407205832030843
+            ]
+          },
+          "clap": {
+            "max_min": [
+              0.8154562534788646,
+              0.9690579844755787
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "tests": 780
+}

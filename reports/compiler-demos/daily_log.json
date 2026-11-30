@@ -7,6 +7,16 @@
       "date": "2026-11-29",
       "items": [
         {
+          "text": "Trained the visual adapter with an exact DeepProbLog claim-pair loss. The two fitted adapters made identical decisions on all 24 VideoCon pairs.",
+          "href": "#visual-claim-pair-loss",
+          "label": "Visual claim-pair supervision"
+        },
+        {
+          "text": "Locked separate sound thresholds at 80% validation recall. On the test, Omni and the trained verifier accepted 141 and 47 of 370 negative windows.",
+          "href": "#sound-matched-recall",
+          "label": "Sound thresholds and held-out recall"
+        },
+        {
           "text": "Adapted Qwen3-VL on 292 reviewed local visual labels. Local VideoCon accuracy increased, the separate test retained 10 of 12 correct claim pairs, and the earlier diagnostic lost two.",
           "href": "#visual-relation-lora",
           "label": "Visual LoRA results"

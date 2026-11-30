@@ -2,21 +2,32 @@
   "updated": "2026-11-29",
   "steps": [
     {
-      "id": 107,
-      "title": "Test claim decisions and sound thresholds on separate validation data",
+      "id": 108,
+      "title": "Evaluate difficult visual edits and calibrate sound order",
       "status": "planned",
       "items": [
         {
-          "text": "Compare local-only visual training with an added claim-pair objective using separate training clips. Measure whether it preserves true claims and rejects edits under the fixed test protocol.",
+          "text": "Reserve independent spatial and role contrasts. Withhold a fixed subset of local labels in training and test whether claim labels recover relation decisions on these new clips.",
           "done": false
         },
         {
-          "text": "Choose sound thresholds on creator-disjoint validation recordings at comparable true-event recall. Measure false accepts and evidence timing with the thresholds locked.",
+          "text": "Reserve sound order pairs for validation and set order thresholds separately from event thresholds. Check whether false reversals decrease while retaining correct forward orders and evidence windows.",
           "done": false
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "title": "Compare claim-pair training and set sound thresholds",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Compared local-only training with local plus claim-pair supervision. Both adapters make the same pair decisions across the 24 held-out VideoCon pairs.",
+          "done": true
         },
         {
-          "text": "Add held-out local examples with unknown evidence so we can evaluate when each verifier should withhold a decision.",
-          "done": false
+          "text": "Locked the two sound thresholds at comparable positive-window recall on separate recordings. Measured test recall, false accepts, event order and evidence windows.",
+          "done": true
         }
       ]
     },
@@ -1975,5 +1986,6 @@
   "reviewed_relations_run": "exp/probabilistic_verification/relation_diagnostic_20261129",
   "motion_and_compilation_run": "exp/probabilistic_verification/motion_and_compilation_20261129",
   "visual_relation_training_run": "exp/probabilistic_verification/relation_training_20261129",
-  "lora_and_sound_run": "exp/probabilistic_verification/lora_and_sound_20261129"
+  "lora_and_sound_run": "exp/probabilistic_verification/lora_and_sound_20261129",
+  "claim_loss_and_sound_calibration_run": "exp/probabilistic_verification/claim_loss_and_sound_calibration_20261129"
 }
