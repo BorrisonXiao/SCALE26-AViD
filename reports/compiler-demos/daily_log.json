@@ -1,8 +1,23 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "text": "Audited all 250 known-support MicroVENT cases. 126 of 139 whole-claim-only conjunctions have a below-cutoff local question. The minimum local score clears the cutoff on 32 of 238 conjunctions.",
+          "href": "#microvent-support-review",
+          "label": "MicroVENT support audit"
+        },
+        {
+          "text": "Ran same-model wording and channel controls on 32 clips, no-media controls on all 250 claims, and twenty manually checked reading contrasts.",
+          "href": "#microvent-prompt-controls",
+          "label": "Matched controls"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "items": [

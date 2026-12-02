@@ -1,13 +1,30 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "steps": [
+    {
+      "id": 113,
+      "title": "Preserve the evidence target in local questions",
+      "status": "planned",
+      "items": [
+        "Resolve linked clauses and mentions in the rendered question. Goal is to retain the named participant, attributed proposition, and meaningful time constraint.",
+        "Compile a text-surface reading and an attributed utterance to one bound evidence question when they refer to one observation. Goal is to preserve binding and avoid multiplying redundant judgments.",
+        "Freeze same-source refutations and insufficient-evidence examples on fresh source groups. Compare support recall at the same false-accept rate and test media against no-media controls. Goal is to measure grounded discrimination.",
+        "Compare high-resolution OCR, translation-aware matching, and timestamped ASR on reviewed spans. Goal is to isolate extraction failures before scaling."
+      ]
+    },
     {
       "id": 112,
       "title": "Improve local verification and measure false accepts",
-      "status": "planned",
+      "status": "diagnostics run",
       "items": [
-        "Review short, same-source reference and one-change claims. Label refutation separately from insufficient evidence. Goal is to measure false accepts as well as positive recall.",
-        "Compare readable local questions to the current compiler rendering on a separate development set. Fold present-tense wording into the same observation when it describes on-screen text. Goal is to separate local perception errors from the extra confidence loss after combining scores.",
+        {
+          "text": "Audited all 250 saved traces and exactly replayed the conjunction calculation. 126 of 139 whole-claim-only cases with conjunctions have a below-cutoff local score.",
+          "done": true
+        },
+        {
+          "text": "Ran matched wording and channel controls on 32 source-grouped claims, no-media controls on all 250, and 20 reviewed reading contrasts on nine clips.",
+          "done": true
+        },
         "Match window duration and label mix for the visual fit. Calibrate each sound head on unused validation collectors and compare at the same local recall. Goal is to test whether either replacement transfers to a fresh held-out set.",
         "Use the newer released chunk links for the next MicroVENT expansion after fixing the local baseline. Goal is to broaden source coverage without collecting evidence from long recordings."
       ]
@@ -2055,5 +2072,6 @@
   "partial_labels_and_sound_order_run": "exp/probabilistic_verification/partial_labels_and_sound_order_20261130",
   "external_and_sound_transfer_run": "exp/probabilistic_verification/external_and_sound_transfer_20261130",
   "boundary_and_scale_run": "exp/probabilistic_verification/boundary_and_scale_20261130",
-  "larger_eval_and_training_run": "exp/probabilistic_verification/larger_eval_and_training_20261130"
+  "larger_eval_and_training_run": "exp/probabilistic_verification/larger_eval_and_training_20261130",
+  "microvent_support_review_run": "exp/probabilistic_verification/microvent_support_review_20261202"
 }

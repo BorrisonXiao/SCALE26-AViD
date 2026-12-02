@@ -1,0 +1,397 @@
+{
+  "audit": {
+    "groups": {
+      "whole_supported": 162,
+      "compiled_supported": 19,
+      "conjunctions": 238,
+      "whole_only_conjunctions": 139,
+      "whole_only_below_local_cutoff": 126,
+      "whole_only_below_after_combination": 13,
+      "parse_abstentions": 9,
+      "other_expressions": 3
+    },
+    "types": {
+      "entity": {
+        "observations": 686,
+        "observations_under_cutoff": 232,
+        "whole_only_observations": 405,
+        "whole_only_observations_under_cutoff": 110,
+        "whole_only_claims_with_category": 139,
+        "whole_only_claims_with_weak_category": 70
+      },
+      "group": {
+        "observations": 6,
+        "observations_under_cutoff": 6,
+        "whole_only_observations": 3,
+        "whole_only_observations_under_cutoff": 3,
+        "whole_only_claims_with_category": 1,
+        "whole_only_claims_with_weak_category": 1
+      },
+      "property": {
+        "observations": 338,
+        "observations_under_cutoff": 212,
+        "whole_only_observations": 201,
+        "whole_only_observations_under_cutoff": 111,
+        "whole_only_claims_with_category": 112,
+        "whole_only_claims_with_weak_category": 77
+      },
+      "quantity": {
+        "observations": 8,
+        "observations_under_cutoff": 4,
+        "whole_only_observations": 7,
+        "whole_only_observations_under_cutoff": 3,
+        "whole_only_claims_with_category": 7,
+        "whole_only_claims_with_weak_category": 3
+      },
+      "reference": {
+        "observations": 72,
+        "observations_under_cutoff": 46,
+        "whole_only_observations": 50,
+        "whole_only_observations_under_cutoff": 28,
+        "whole_only_claims_with_category": 38,
+        "whole_only_claims_with_weak_category": 24
+      },
+      "relation": {
+        "observations": 493,
+        "observations_under_cutoff": 315,
+        "whole_only_observations": 295,
+        "whole_only_observations_under_cutoff": 157,
+        "whole_only_claims_with_category": 136,
+        "whole_only_claims_with_weak_category": 88
+      },
+      "scope": {
+        "observations": 112,
+        "observations_under_cutoff": 100,
+        "whole_only_observations": 75,
+        "whole_only_observations_under_cutoff": 65,
+        "whole_only_claims_with_category": 52,
+        "whole_only_claims_with_weak_category": 50
+      },
+      "source": {
+        "observations": 15,
+        "observations_under_cutoff": 11,
+        "whole_only_observations": 7,
+        "whole_only_observations_under_cutoff": 5,
+        "whole_only_claims_with_category": 5,
+        "whole_only_claims_with_weak_category": 3
+      },
+      "temporal": {
+        "observations": 247,
+        "observations_under_cutoff": 150,
+        "whole_only_observations": 154,
+        "whole_only_observations_under_cutoff": 80,
+        "whole_only_claims_with_category": 120,
+        "whole_only_claims_with_weak_category": 67
+      }
+    },
+    "sensitivity": {
+      "temporal": 23,
+      "reference": 19,
+      "entity_and_temporal": 28,
+      "minimum_support": 32
+    },
+    "sensitivity_denominator": 238
+  },
+  "diagnostic": {
+    "whole_only_with_compiled_result": 141,
+    "whole_only_trace_patterns": {
+      "routed": 23,
+      "weak_linked_clause": 42,
+      "weak_linked_mention": 15,
+      "repeated_prompt": 10
+    },
+    "baseline_modalities": {
+      "mixed": {
+        "methods": {
+          "whole": {
+            "total": 17,
+            "scored": 17,
+            "abstentions": 0,
+            "supports": 7,
+            "argmax": {
+              "supported": 8,
+              "refuted": 0,
+              "unknown": 9
+            }
+          },
+          "compiled": {
+            "total": 17,
+            "scored": 17,
+            "abstentions": 0,
+            "supports": 1,
+            "argmax": {
+              "supported": 1,
+              "refuted": 8,
+              "unknown": 8
+            }
+          }
+        },
+        "parse_abstentions": 0,
+        "media_abstentions": 0,
+        "compiled_errors": {},
+        "complete_pairs": 17,
+        "sources": 9
+      },
+      "video-text": {
+        "methods": {
+          "whole": {
+            "total": 46,
+            "scored": 46,
+            "abstentions": 0,
+            "supports": 37,
+            "argmax": {
+              "supported": 37,
+              "refuted": 0,
+              "unknown": 9
+            }
+          },
+          "compiled": {
+            "total": 46,
+            "scored": 45,
+            "abstentions": 1,
+            "supports": 8,
+            "argmax": {
+              "supported": 8,
+              "refuted": 7,
+              "unknown": 30
+            }
+          }
+        },
+        "parse_abstentions": 1,
+        "media_abstentions": 0,
+        "compiled_errors": {
+          "parsing_abstention": 1
+        },
+        "complete_pairs": 45,
+        "sources": 18
+      },
+      "video-non-text": {
+        "methods": {
+          "whole": {
+            "total": 92,
+            "scored": 92,
+            "abstentions": 0,
+            "supports": 60,
+            "argmax": {
+              "supported": 62,
+              "refuted": 1,
+              "unknown": 29
+            }
+          },
+          "compiled": {
+            "total": 92,
+            "scored": 91,
+            "abstentions": 1,
+            "supports": 7,
+            "argmax": {
+              "supported": 7,
+              "refuted": 42,
+              "unknown": 42
+            }
+          }
+        },
+        "parse_abstentions": 1,
+        "media_abstentions": 0,
+        "compiled_errors": {
+          "parsing_abstention": 1
+        },
+        "complete_pairs": 91,
+        "sources": 33
+      },
+      "audio-speech": {
+        "methods": {
+          "whole": {
+            "total": 9,
+            "scored": 9,
+            "abstentions": 0,
+            "supports": 4,
+            "argmax": {
+              "supported": 4,
+              "refuted": 0,
+              "unknown": 5
+            }
+          },
+          "compiled": {
+            "total": 9,
+            "scored": 8,
+            "abstentions": 1,
+            "supports": 0,
+            "argmax": {
+              "supported": 0,
+              "refuted": 5,
+              "unknown": 3
+            }
+          }
+        },
+        "parse_abstentions": 1,
+        "media_abstentions": 0,
+        "compiled_errors": {
+          "parsing_abstention": 1
+        },
+        "complete_pairs": 8,
+        "sources": 7
+      },
+      "audio-non-speech": {
+        "methods": {
+          "whole": {
+            "total": 5,
+            "scored": 5,
+            "abstentions": 0,
+            "supports": 5,
+            "argmax": {
+              "supported": 5,
+              "refuted": 0,
+              "unknown": 0
+            }
+          },
+          "compiled": {
+            "total": 5,
+            "scored": 5,
+            "abstentions": 0,
+            "supports": 1,
+            "argmax": {
+              "supported": 1,
+              "refuted": 1,
+              "unknown": 3
+            }
+          }
+        },
+        "parse_abstentions": 0,
+        "media_abstentions": 0,
+        "compiled_errors": {},
+        "complete_pairs": 5,
+        "sources": 5
+      },
+      "unspecified": {
+        "methods": {
+          "whole": {
+            "total": 81,
+            "scored": 81,
+            "abstentions": 0,
+            "supports": 49,
+            "argmax": {
+              "supported": 49,
+              "refuted": 0,
+              "unknown": 32
+            }
+          },
+          "compiled": {
+            "total": 81,
+            "scored": 75,
+            "abstentions": 6,
+            "supports": 2,
+            "argmax": {
+              "supported": 2,
+              "refuted": 27,
+              "unknown": 46
+            }
+          }
+        },
+        "parse_abstentions": 6,
+        "media_abstentions": 0,
+        "compiled_errors": {
+          "parsing_abstention": 6
+        },
+        "complete_pairs": 75,
+        "sources": 14
+      }
+    },
+    "support_scores": {
+      "whole": {
+        "median": 0.9245568997851855,
+        "under_point_one": 54,
+        "above_point_zero_five": 215
+      },
+      "compiled": {
+        "median": 0.002937559067137893,
+        "under_point_one": 193,
+        "above_point_zero_five": 66
+      }
+    }
+  },
+  "pilot": {
+    "local_counts": {
+      "whole": 21,
+      "old": 5,
+      "with_context": 12,
+      "all_channels": 5
+    },
+    "local_flips": {
+      "with_context": {
+        "gains": 7,
+        "losses": 0
+      },
+      "all_channels": {
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "local_mean": {
+      "old": 0.13996096292613341,
+      "with_context": 0.37489953879190246,
+      "all_channels": 0.140297970956142
+    },
+    "text_only": {
+      "media_accepts": 162,
+      "text_accepts": 6,
+      "both": 4,
+      "text_only": 2
+    },
+    "ocr_counts": {
+      "whole": {
+        "supported": {
+          "count": 9,
+          "accepts": 8
+        },
+        "refuted": {
+          "count": 9,
+          "accepts": 1
+        },
+        "unknown": {
+          "count": 2,
+          "accepts": 1
+        }
+      },
+      "legacy": {
+        "supported": {
+          "count": 9,
+          "accepts": 5
+        },
+        "refuted": {
+          "count": 9,
+          "accepts": 1
+        },
+        "unknown": {
+          "count": 2,
+          "accepts": 0
+        }
+      },
+      "grouped": {
+        "supported": {
+          "count": 9,
+          "accepts": 9
+        },
+        "refuted": {
+          "count": 9,
+          "accepts": 2
+        },
+        "unknown": {
+          "count": 2,
+          "accepts": 2
+        }
+      }
+    }
+  },
+  "ocr_examples": {
+    "bottom_title": {
+      "whole": 0.9934699774181869,
+      "legacy": 0.5883927241553567,
+      "grouped": 0.994915977040172
+    },
+    "hidden_surface": {
+      "whole": 0.7892241894019792,
+      "legacy": 0.23862655824004825,
+      "grouped": 0.9757856928366369
+    }
+  }
+}
