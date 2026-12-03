@@ -21,6 +21,7 @@ input,select,button{font:inherit;color:inherit}
 input,select{background:var(--panel);border:1px solid var(--line);border-radius:.45rem;padding:.45rem .55rem;max-width:100%}
 #case-filter,#mv-predicate{width:100%}
 label{display:block;font-weight:650;margin-bottom:.2rem}
+.case-run-filter{display:flex;gap:.35rem;align-items:baseline;margin-top:.55rem;font-size:.88rem;font-weight:500}
 button{background:var(--panel);border:1px solid var(--line);border-radius:.45rem;padding:.4rem .65rem;cursor:pointer}
 button:disabled{opacity:.48;cursor:default}
 button[aria-pressed=true],a[aria-current=true]{background:var(--selected);color:var(--accent);border-color:var(--accent)}
@@ -44,6 +45,7 @@ h4{margin:.7rem 0 .25rem}
 #review-prompt{scroll-margin-top:1rem}
 #mv-results-link{margin:.2rem 0 .65rem}
 #mv-results-link:empty{display:none}
+#mv-run-availability{margin:.2rem 0 .65rem}
 #mv-response-modes{margin:.65rem 0}
 .segmented{display:flex;gap:.38rem;flex-wrap:wrap;margin:.45rem 0}
 .segmented button{font-size:.86rem}
@@ -82,6 +84,10 @@ pre{margin:.25rem 0 .65rem;background:var(--code);border-radius:.45rem;padding:.
   <aside aria-label="Claim list" class="rail">
     <label for="case-filter">Find a claim</label>
     <input id="case-filter" type="search" placeholder="Filter by wording or ID" autocomplete="off">
+    <label for="mv-structured-only" class="case-run-filter">
+      <input id="mv-structured-only" type="checkbox">
+      <span>Structured questions only<span id="mv-structured-count"></span></span>
+    </label>
     <p id="mv-count" class="quiet" aria-live="polite"></p>
     <div id="review-list" class="case-list"></div>
   </aside>
@@ -111,6 +117,7 @@ pre{margin:.25rem 0 .65rem;background:var(--code);border-radius:.45rem;padding:.
     <section id="review-prompt" aria-labelledby="mv-questions-heading">
       <h3 id="mv-questions-heading">Relationship questions</h3>
       <p class="quiet" id="mv-results-link"><a href="compiler-history.html#microvent-structured-relationships">32-case comparison</a></p>
+      <p class="quiet" id="mv-run-availability" aria-live="polite"></p>
       <div id="mv-relations" class="relation-list"></div>
       <label for="mv-predicate">Choose any predicate</label>
       <select id="mv-predicate"></select>
@@ -134,6 +141,7 @@ const node = (tag, text, cls) => {
 };
 const add = (parent, ...children) => parent.append(...children);
 const cases = data.cases;
+const structuredCases = new Set(cases.filter(item => getObservations(item).some(obs => obs.structured)).map(item => item.id));
 let position = 0;
 let selected = "";
 let callMode = "rewritten";
@@ -189,12 +197,24 @@ function getObservations(item) {
   return Object.values(item.atoms).flatMap(atom => atom.observations);
 }
 
+function matchesRunFilter(item) {
+  return !get("mv-structured-only").checked || structuredCases.has(item.id);
+}
+
+function adjacentCase(step) {
+  for (let index = position + step; index >= 0 && index < cases.length; index += step) {
+    if (matchesRunFilter(cases[index])) return index;
+  }
+  return -1;
+}
+
 function drawCases() {
   const list = get("review-list");
   list.replaceChildren();
   const q = get("case-filter").value.trim().toLowerCase();
   let count = 0;
   for (const [index,item] of cases.entries()) {
+    if (!matchesRunFilter(item)) continue;
     if (q && !item.text.toLowerCase().includes(q) && !item.id.toLowerCase().includes(q)) continue;
     const link = node("a", item.text);
     link.href = caseHash(item.id);
@@ -203,6 +223,8 @@ function drawCases() {
     count++;
   }
   get("mv-count").textContent = count === cases.length ? "32 claims" : count + " of 32 claims";
+  get("mv-prev").disabled = adjacentCase(-1) < 0;
+  get("mv-next").disabled = adjacentCase(1) < 0;
 }
 
 function decimal(p) { return p.toFixed(3); }
@@ -212,8 +234,6 @@ function drawCase() {
   get("mv-position").textContent = "Claim " + (position + 1) + " of 32 · " + item.id;
   get("mv-claim").textContent = item.text;
   get("review-status").textContent = "Showing claim " + (position + 1);
-  get("mv-prev").disabled = position === 0;
-  get("mv-next").disabled = position === cases.length - 1;
   get("mv-summary").replaceChildren();
   const observations = getObservations(item);
   const summaries = {
@@ -364,8 +384,10 @@ function drawQuestions() {
   const observations=getObservations(item);
   const focus=observations.find(obs=>obs.observation===selected);
   const relations=get("mv-relations");
+  const questions=observations.filter(obs=>obs.type==="Relation");
+  const structuredCount=questions.filter(obs=>obs.structured).length;
   relations.replaceChildren();
-  for (const obs of observations.filter(obs=>obs.type==="Relation")) {
+  for (const obs of questions) {
     const structured=obs.structured;
     const b=button(relations,structured?.question || obs.question || obs.local_text,
                    () => setPredicate(obs.observation),obs.observation===selected);
@@ -374,7 +396,16 @@ function drawQuestions() {
     const ocr = structured?.ocr ? " · " + decimal(structured.ocr.scores.supported) + " + OCR" : "";
     add(b,node("span",score+ocr,"score"));
   }
-  if (!relations.childElementCount) add(relations,node("p","This logical form contains no relation predicate.","quiet"));
+  const availability = get("mv-run-availability");
+  if (!questions.length) {
+    availability.textContent = "The compiled claim has no relationship predicate.";
+  } else if (!structuredCount) {
+    availability.textContent = "This claim uses the previous runs. Its relationships had no usable structured question.";
+  } else {
+    const summary = `Structured runs for ${structuredCount} of ${questions.length} relationship questions.`;
+    availability.textContent = focus?.structured ? summary :
+      summary + " The selected predicate uses the previous runs.";
+  }
   const select=get("mv-predicate");
   select.replaceChildren();
   for (const obs of observations) {
@@ -493,9 +524,11 @@ function drawTranscript(item,obs) {
 }
 
 if (!followArchive()) {
+  get("mv-structured-count").textContent = ` (${structuredCases.size})`;
   get("case-filter").addEventListener("input",drawCases);
-  get("mv-prev").addEventListener("click",()=>chooseCase(position-1));
-  get("mv-next").addEventListener("click",()=>chooseCase(position+1));
+  get("mv-structured-only").addEventListener("change",drawCases);
+  get("mv-prev").addEventListener("click",()=>chooseCase(adjacentCase(-1)));
+  get("mv-next").addEventListener("click",()=>chooseCase(adjacentCase(1)));
   get("mv-predicate").addEventListener("change",event=>setPredicate(event.target.value));
   window.addEventListener("hashchange",selectFromHash);
   selectFromHash();
