@@ -7,6 +7,11 @@
       "date": "2026-12-02",
       "items": [
         {
+          "text": "Compared three question methods on 36 same-clip examples and two methods on 32 original MicroVENT claims. The matched MicroVENT counts were 5/32 with templates and 5/32 with rewrites.",
+          "href": "#local-question-rewrite",
+          "label": "LLM question comparison"
+        },
+        {
           "text": "Audited all 250 known-support MicroVENT cases. 126 of 139 whole-claim-only conjunctions have a below-cutoff local question. The minimum local score clears the cutoff on 32 of 238 conjunctions.",
           "href": "#microvent-support-review",
           "label": "MicroVENT support audit"

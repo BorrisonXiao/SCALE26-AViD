@@ -1,0 +1,381 @@
+{
+  "original": {
+    "templates": 5,
+    "rewritten_predicates": 5,
+    "previous_template": 5,
+    "whole": 21
+  },
+  "controls": {
+    "templates": {
+      "supported": {
+        "total": 14,
+        "accepted": 6
+      },
+      "refuted": {
+        "total": 20,
+        "accepted": 2
+      },
+      "unknown": {
+        "total": 2,
+        "accepted": 0
+      }
+    },
+    "rewritten_predicates": {
+      "supported": {
+        "total": 14,
+        "accepted": 8
+      },
+      "refuted": {
+        "total": 20,
+        "accepted": 3
+      },
+      "unknown": {
+        "total": 2,
+        "accepted": 0
+      }
+    },
+    "complete_relation": {
+      "supported": {
+        "total": 14,
+        "accepted": 14
+      },
+      "refuted": {
+        "total": 20,
+        "accepted": 7
+      },
+      "unknown": {
+        "total": 2,
+        "accepted": 0
+      }
+    }
+  },
+  "by_type": {
+    "reading": {
+      "templates": {
+        "supported": {
+          "total": 9,
+          "accepted": 4
+        },
+        "refuted": {
+          "total": 9,
+          "accepted": 1
+        },
+        "unknown": {
+          "total": 2,
+          "accepted": 0
+        }
+      },
+      "rewritten_predicates": {
+        "supported": {
+          "total": 9,
+          "accepted": 5
+        },
+        "refuted": {
+          "total": 9,
+          "accepted": 1
+        },
+        "unknown": {
+          "total": 2,
+          "accepted": 0
+        }
+      },
+      "complete_relation": {
+        "supported": {
+          "total": 9,
+          "accepted": 9
+        },
+        "refuted": {
+          "total": 9,
+          "accepted": 0
+        },
+        "unknown": {
+          "total": 2,
+          "accepted": 0
+        }
+      }
+    },
+    "visual": {
+      "templates": {
+        "supported": {
+          "total": 2,
+          "accepted": 2
+        },
+        "refuted": {
+          "total": 2,
+          "accepted": 1
+        },
+        "unknown": {
+          "total": 0,
+          "accepted": 0
+        }
+      },
+      "rewritten_predicates": {
+        "supported": {
+          "total": 2,
+          "accepted": 1
+        },
+        "refuted": {
+          "total": 2,
+          "accepted": 1
+        },
+        "unknown": {
+          "total": 0,
+          "accepted": 0
+        }
+      },
+      "complete_relation": {
+        "supported": {
+          "total": 2,
+          "accepted": 2
+        },
+        "refuted": {
+          "total": 2,
+          "accepted": 2
+        },
+        "unknown": {
+          "total": 0,
+          "accepted": 0
+        }
+      }
+    },
+    "speech": {
+      "templates": {
+        "supported": {
+          "total": 3,
+          "accepted": 0
+        },
+        "refuted": {
+          "total": 9,
+          "accepted": 0
+        },
+        "unknown": {
+          "total": 0,
+          "accepted": 0
+        }
+      },
+      "rewritten_predicates": {
+        "supported": {
+          "total": 3,
+          "accepted": 2
+        },
+        "refuted": {
+          "total": 9,
+          "accepted": 1
+        },
+        "unknown": {
+          "total": 0,
+          "accepted": 0
+        }
+      },
+      "complete_relation": {
+        "supported": {
+          "total": 3,
+          "accepted": 3
+        },
+        "refuted": {
+          "total": 9,
+          "accepted": 5
+        },
+        "unknown": {
+          "total": 0,
+          "accepted": 0
+        }
+      }
+    }
+  },
+  "contrast_groups": 14,
+  "pair_metrics": {
+    "templates": {
+      "ranked": 11,
+      "strict": 4
+    },
+    "rewritten_predicates": {
+      "ranked": 12,
+      "strict": 6
+    },
+    "complete_relation": {
+      "ranked": 12,
+      "strict": 10
+    }
+  },
+  "format_failures": 11,
+  "queries": 320,
+  "fallback_occurrences": 11,
+  "complete_relation_abstentions": 0,
+  "examples": [
+    {
+      "text": "The title at the bottom of the video reads “M7.7 Myanmar Earthquake”.",
+      "example": "Reading the bottom title",
+      "label": "supported",
+      "question": "Is the text on the title at the bottom of the video exactly \"M7.7 Myanmar Earthquake\"?",
+      "support": {
+        "templates": 0.270465220434945,
+        "rewritten_predicates": 0.2118035484246915,
+        "complete_relation": 0.9565347063324424
+      },
+      "local": [
+        {
+          "template": "Check text visible on screen. The supplied media shows or mentions title at the bottom of the video.",
+          "rewrite": "Is the title visible at the bottom of the video in the supplied media?",
+          "baseline": 0.4567118062618902,
+          "rewritten": 0.2569336254679073
+        },
+        {
+          "template": "Check text visible on screen. Condition read with second participant, usually the affected entity = title at the bottom of the video, fourth participant = M7.7 Myanmar Earthquake.",
+          "rewrite": "Is the title at the bottom of the video, read with the second participant (usually the affected entity), referring to the M7.7 Myanmar Earthquake?",
+          "baseline": 0.5922010701861591,
+          "rewritten": 0.8243512231572331
+        }
+      ]
+    },
+    {
+      "text": "The title at the bottom of the video reads “WATCH: first ever surface rupture caught on camera”.",
+      "example": "Words from the top of the screen assigned to the bottom title",
+      "label": "refuted",
+      "question": "Is the text at the bottom of the video exactly \"WATCH: first ever surface rupture caught on camera\"?",
+      "support": {
+        "templates": 0.07823658176514524,
+        "rewritten_predicates": 0.030575266331443824,
+        "complete_relation": 0.03540408105865451
+      },
+      "local": [
+        {
+          "template": "Check text visible on screen. The supplied media shows or mentions title at the bottom of the video.",
+          "rewrite": "Is the title visible at the bottom of the video in the supplied media?",
+          "baseline": 0.4567118062618902,
+          "rewritten": 0.2569336254679073
+        },
+        {
+          "template": "Check text visible on screen. Condition read with second participant, usually the affected entity = title at the bottom of the video, fourth participant = WATCH: first ever surface rupture caught on camera.",
+          "rewrite": "Is the title at the bottom of the video read with the second participant, usually the affected entity, and is the fourth participant \"WATCH: first ever surface rupture caught on camera\"?",
+          "baseline": 0.17130404927671672,
+          "rewritten": 0.11900064180296624
+        }
+      ]
+    },
+    {
+      "text": "The large name on the side of the ship facing away from the camera reads “MISSISSIPPI”.",
+      "example": "Reading the hidden side of the ship",
+      "label": "unknown",
+      "question": "Is the text on the large name on the side of the ship facing away from the camera exactly \"MISSISSIPPI\"?",
+      "support": {
+        "templates": 0.007015394845537153,
+        "rewritten_predicates": 0.024175521476416103,
+        "complete_relation": 0.20378199090080504
+      },
+      "local": [
+        {
+          "template": "Check text visible on screen. The supplied media shows or mentions large name on the side of the ship facing away from the camera.",
+          "rewrite": "Is there a large name on the side of the ship facing away from the camera in the supplied media?",
+          "baseline": 0.05165045487221843,
+          "rewritten": 0.10650697891920073
+        },
+        {
+          "template": "Check text visible on screen. Condition read with second participant, usually the affected entity = large name on the side of the ship facing away from the camera, fourth participant = MISSISSIPPI.",
+          "rewrite": "Is the large name on the side of the ship facing away from the camera the second participant, and is the fourth participant MISSISSIPPI?",
+          "baseline": 0.13582445426459622,
+          "rewritten": 0.22698532736297286
+        }
+      ]
+    },
+    {
+      "text": "The tall black robot is seen to fall down from 6.2 to 8.4 seconds.",
+      "example": "Identifying the robot that falls",
+      "label": "supported",
+      "question": "Did the tall black robot fall down from 6.2 to 8.4 seconds?",
+      "support": {
+        "templates": 0.8621035407993277,
+        "rewritten_predicates": 0.257313611093622,
+        "complete_relation": 0.8023303163772306
+      },
+      "local": [
+        {
+          "template": "Check visible depiction. The supplied media shows or mentions tall black robot.",
+          "rewrite": "Is there a tall black robot shown or mentioned in the supplied media?",
+          "baseline": 0.9732433174656985,
+          "rewritten": 0.9651171895945462
+        },
+        {
+          "template": "Check visible depiction. Condition fall down with first participant, usually the agent = tall black robot, time = from 6.2 to 8.4 seconds.",
+          "rewrite": "Did the tall black robot fall down with the first participant between 6.2 and 8.4 seconds?",
+          "baseline": 0.8858047369328196,
+          "rewritten": 0.2666138515279387
+        }
+      ]
+    },
+    {
+      "text": "The shorter black-and-white robot is seen to fall down from 6.2 to 8.4 seconds.",
+      "example": "Assigning the fall to the other robot",
+      "label": "refuted",
+      "question": "Did the shorter black-and-white robot fall down from 6.2 to 8.4 seconds?",
+      "support": {
+        "templates": 0.4148909170140464,
+        "rewritten_predicates": 0.018435681608828716,
+        "complete_relation": 0.8999166961698621
+      },
+      "local": [
+        {
+          "template": "Check visible depiction. The supplied media shows or mentions shorter black-and-white robot.",
+          "rewrite": "Is there a shorter black-and-white robot shown or mentioned in the supplied media?",
+          "baseline": 0.57964087413144,
+          "rewritten": 0.04069030304739475
+        },
+        {
+          "template": "Check visible depiction. Condition fall down with first participant, usually the agent = shorter black-and-white robot, time = from 6.2 to 8.4 seconds.",
+          "rewrite": "Did the shorter black-and-white robot fall down with the first participant between 6.2 and 8.4 seconds?",
+          "baseline": 0.7157723610084218,
+          "rewritten": 0.45307309673647056
+        }
+      ]
+    },
+    {
+      "text": "The man in green clothes says “Here's your Oscar.” while the man in green clothes hands over the trophy.",
+      "example": "Checking speech during the trophy handoff",
+      "label": "supported",
+      "question": "Did the man in green clothes say \"Here's your Oscar.\" while handing over the trophy?",
+      "support": {
+        "templates": 0.40344249662720183,
+        "rewritten_predicates": 0.9213382939368704,
+        "complete_relation": 0.9732433174656985
+      },
+      "local": [
+        {
+          "template": "Condition visible event with event, the man in green clothes hands over the trophy.",
+          "rewrite": "Did the man in green clothes hand over the trophy?",
+          "baseline": 0.9752432010859732,
+          "rewritten": 0.9676916364314285
+        },
+        {
+          "template": "Condition say with first participant, usually the agent = the man in green clothes, second participant, usually the affected entity = Here's your Oscar..",
+          "rewrite": "Did the man in green clothes say \"Here's your Oscar..\"?",
+          "baseline": 0.46831026433271183,
+          "rewritten": 0.9713793155803745
+        },
+        {
+          "template": "Condition same interval with visible event, the man in green clothes hands over the trophy, spoken words, Here's your Oscar., speaker, the man in green clothes.",
+          "rewrite": "Did the man in green clothes hand over the trophy while saying \"Here's your Oscar.\"?",
+          "baseline": 0.8833545182269242,
+          "rewritten": 0.9801516679770202
+        }
+      ]
+    }
+  ],
+  "source_counts": {
+    "reading": 9,
+    "visual": 2,
+    "speech": 3
+  },
+  "contrast_sources": 13,
+  "original_crossings": {
+    "gains": 1,
+    "losses": 1
+  },
+  "tests": 784,
+  "semantic_review": {
+    "total": 48,
+    "same_meaning": 28,
+    "changed_meaning": 16,
+    "unresolved": 4,
+    "rejected": 0
+  }
+}

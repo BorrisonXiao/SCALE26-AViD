@@ -2,6 +2,23 @@
   "updated": "2026-12-02",
   "steps": [
     {
+      "id": 114,
+      "title": "Compare LLM-written local queries",
+      "status": "evaluations run",
+      "items": [
+        {
+          "text": "Compared the template and LLM rewriting on 32 original MicroVENT positives using the same logical forms. Support was 5/32 and 5/32.",
+          "done": true
+        },
+        {
+          "text": "Compared three methods on 36 labeled text-reading, visual-role and speech-during-action cases. Reviewed 48 generated questions for meaning preservation.",
+          "done": true
+        },
+        "Preserve quoted text, translation direction, and the target location or speaker during rewriting. Goal is to prevent a fluent question from changing the condition.",
+        "Resolve required clause links before writing questions and verify specific evidence on fresh same-clip contrasts. Goal is to improve grounded recall at the same false-accept rate."
+      ]
+    },
+    {
       "id": 113,
       "title": "Preserve the evidence target in local questions",
       "status": "planned",
@@ -2073,5 +2090,6 @@
   "external_and_sound_transfer_run": "exp/probabilistic_verification/external_and_sound_transfer_20261130",
   "boundary_and_scale_run": "exp/probabilistic_verification/boundary_and_scale_20261130",
   "larger_eval_and_training_run": "exp/probabilistic_verification/larger_eval_and_training_20261130",
-  "microvent_support_review_run": "exp/probabilistic_verification/microvent_support_review_20261202"
+  "microvent_support_review_run": "exp/probabilistic_verification/microvent_support_review_20261202",
+  "local_question_rewrite_run": "exp/probabilistic_verification/local_question_rewrite_20261202"
 }
