@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chosen paper direction: probabilistic parsing for multimodal claim verification, using frozen media models, small learned relation classifiers, and probabilistic logic inference.">
-  <title>SCALE 2026 · AViD — Audio-Visual claim Disentanglement</title>
+  <meta name="description" content="AViD research on multimodal claim verification.">
+  <title>SCALE 2026 · AViD</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -18,59 +18,18 @@
       </div>
     </div>
   </nav>
-
   <main>
     <header class="hero">
       <div class="container">
-        <p class="eyebrow">SCALE 2026 · AViD</p>
-        <h1>Probabilistic parsing for multimodal claim verification</h1>
-        <p class="lede">Compile claims into probabilistic logic and check them against video and audio evidence.</p>
-        <nav class="project-links" aria-labelledby="project-links-heading">
-          <h2 id="project-links-heading">Project navigation</h2>
-          <div class="button-row">
-            <a class="button primary" href="reports/compiler-demos.html#daily-progress">Daily log</a>
-            <a class="button" href="reports/compiler-demos.html#current-work">Compiler overview</a>
-            <a class="button" href="reports/compiler-demos.html#walkthroughs">Examples</a>
-            <a class="button" href="reports/compiler-demos.html#outputs">All claims</a>
-            <a class="button" href="reports/compiler-demos.html#history">History</a>
-            <a class="button" href="reports/verification-pipeline.html">Verification pipeline</a>
-            <a class="button" href="reports/verification-pipeline.html#next-steps">Project checklist</a>
-            <a class="button" href="proposals/probabilistic-verification.html">Paper direction</a>
-          </div>
-        </nav>
+        <h1>Multimodal claim verification</h1>
+        <p class="lede">Inspect how AViD compiles a claim, checks its predicates against video and audio, and combines the scores.</p>
+        <div class="button-row">
+          <a class="button primary" href="reports/compiler-demos.html">Review 32 MicroVENT claims</a>
+          <a class="button" href="proposals/probabilistic-verification.html">Paper design</a>
+          <a class="button" href="reports/compiler-history.html">Experiment archive</a>
+        </div>
       </div>
     </header>
-
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">The idea in one paragraph</p>
-        <h2>Represent the claim, score the relations, and infer support</h2>
-        <p class="section-intro">Dependency parsing and semantic role labeling identify the claim's predicates and arguments. A compiler preserves their roles, shared variables, and logical scope in a probabilistic program. Fixed functions or small learned classifiers produce evidence probabilities from cached media-model outputs. Inference considers alternative evidence assignments and returns supported, refuted, or insufficient-evidence probabilities. Existing systems such as DeepProbLog can provide the inference and learning backend.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <p class="eyebrow">The working picture</p>
-        <h2>Historical tree-CRF pilot results</h2>
-        <p class="section-intro">These figures reproduce the earlier pilot report. Generated edits carry distant labels, and entity replacements are not a clean test of binding between present participants. They do not validate the new probabilistic-program design; see the dated research review for the independent audit.</p>
-        <div class="stat-grid">
-          <div class="stat"><strong>84.0%</strong><span>Tree-CRF detection of false-by-construction claims (flat baseline: 63.3%)</span></div>
-          <div class="stat"><strong>+20.7 pts</strong><span>Over a flat whole-claim verifier, on 5,556 perturbed claims</span></div>
-          <div class="stat"><strong>16.6%</strong><span>Of claim parts are grounded by audio alone — hidden by whole-claim verdicts</span></div>
-          <div class="stat"><strong>2,375</strong><span>Real claims decomposed: 56.5% supported · 27.5% partial · 16.0% unsupported</span></div>
-        </div>
-        <div class="callout">
-          <strong>Earlier reported comparison</strong>
-          <p>The earlier report lists negation 88.1% vs 84.4%, entity-swap 93.0% vs 75.5%, and argument-removal 71.1% vs 31.1%. Label validity, paired eligibility, and unequal negation handling limit interpretation. These numbers alone do not establish a binding mechanism or explain the source of the difference.</p>
-        </div>
-        <p><a href="reports/tree-crf.html">Tree-CRF method note</a> · <a href="reports/interior-emissions.html">Analysis of interior-node probes</a></p>
-      </div>
-    </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container">SCALE 2026 · AViD — multimodal claim verification</div>
-  </footer>
 </body>
 </html>
