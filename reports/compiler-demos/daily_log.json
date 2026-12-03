@@ -7,6 +7,11 @@
       "date": "2026-12-02",
       "items": [
         {
+          "text": "Compared predicate prompts on 233 development and 80 held-out cases across four datasets. Tested name reading, attribution, and a bounded OCR tool loop.",
+          "href": "#predicate-prompt-sweep",
+          "label": "Predicate prompt sweep"
+        },
+        {
           "text": "Made the 32 original MicroVENT claims the main review, with complete model messages and workspace media. Moved older work to the archive.",
           "href": "compiler-demos.html#microvent-review",
           "label": "32-claim review"
