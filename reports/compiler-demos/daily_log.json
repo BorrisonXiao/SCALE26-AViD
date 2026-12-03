@@ -7,9 +7,9 @@
       "date": "2026-12-03",
       "items": [
         {
-          "text": "Rescored all 32 review clips using Qwen3-VL for video and Qwen3-Omni for audio or audiovisual evidence. Exact claim replay supported 5/32 without OCR and 5/32 with OCR.",
+          "text": "Reran all 222 predicates and 32 direct claims using Qwen3-VL. The visual-only replay supported 8/32 without OCR and 6/32 with OCR. Tested a combined question about Morgan’s opening-footage attribution.",
           "href": "compiler-demos.html#overall-stats",
-          "label": "Overall stats on 32 claims"
+          "label": "Visual-only results and modifier example"
         },
         {
           "text": "Scored 52 questions with and without OCR on all 32 MicroVENT clips. The compiled pipeline supported 5/32 with the structured questions and 5/32 with OCR. Earlier scores were retained for 13 diagnostic checks.",
