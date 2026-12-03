@@ -7,7 +7,7 @@
       "date": "2026-12-03",
       "items": [
         {
-          "text": "Added 20 structured questions to the 32-claim review. Known-positive support was 5/32 with the previous questions, 5/32 with the structured questions, and 6/32 with automatic OCR.",
+          "text": "Scored 52 questions with and without OCR on all 32 MicroVENT clips. The compiled pipeline supported 5/32 with the structured questions and 5/32 with OCR. Earlier scores were retained for 13 diagnostic checks.",
           "href": "#microvent-structured-relationships",
           "label": "Structured relationship questions"
         }
