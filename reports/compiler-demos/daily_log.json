@@ -7,6 +7,11 @@
       "date": "2026-12-08",
       "items": [
         {
+          "text": "Added explicit time anchors and ran a paired compiler check on 2,375 claims. Replayed the same 32 clips with the frozen visual verifier. With generated questions and tense handling, support rose from 8 to 11 claims without OCR and from 6 to 10 with OCR.",
+          "href": "compiler-demos.html?view=stats#mv-temporal-replay",
+          "label": "Time anchors and replay"
+        },
+        {
           "text": "Compared local question-generation prompts. The selected temporal setup preserved 22 of 26 challenge cases. Generated a question plan for all 222 predicates in the 32-claim review.",
           "href": "compiler-demos.html?view=stats#mv-question-generation",
           "label": "Question generation results"
