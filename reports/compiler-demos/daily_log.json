@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-08",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "text": "Compared local question-generation prompts. The selected temporal setup preserved 22 of 26 challenge cases. Generated a question plan for all 222 predicates in the 32-claim review.",
+          "href": "compiler-demos.html?view=stats#mv-question-generation",
+          "label": "Question generation results"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
