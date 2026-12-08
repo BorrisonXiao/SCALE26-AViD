@@ -194,9 +194,9 @@ pre{margin:.25rem 0 .65rem;background:var(--code);border-radius:.45rem;padding:.
 <div class="table-wrap"><table id="mv-temporal-replay-table">
 <caption>Table 4. Claims with support scores at or above 0.50. The cohort has 32 annotated supported claims.</caption>
 <thead><tr><th scope="col">Setup</th><th scope="col">Without OCR</th><th scope="col">With OCR</th></tr></thead>
-<tbody><tr><th scope="row">Earlier review questions</th><td>8/32</td><td>6/32</td></tr><tr><th scope="row">Generated questions</th><td>8/32</td><td>8/32</td></tr><tr><th scope="row">Generated questions with tense tags handled in compilation</th><td>11/32</td><td>10/32</td></tr><tr><th scope="row">Generated questions with explicit time anchors</th><td>11/32</td><td>10/32</td></tr></tbody>
+<tbody><tr><th scope="row">Earlier review questions</th><td>8/32</td><td>6/32</td></tr><tr><th scope="row">Generated questions</th><td>8/32</td><td>8/32</td></tr><tr><th scope="row">Generated questions with tense tags handled in compilation</th><td>11/32</td><td>10/32</td></tr><tr><th scope="row">Tense handling plus explicit time anchors</th><td>11/32</td><td>10/32</td></tr></tbody>
 </table></div>
-<p>For the dust storm claim, the revised compiler checks low visibility and its timing separately. With OCR, claim support changed from 0.998 with the generated questions and tense handling to 0.998 with the new time predicate. For Morgan with OCR, support was 0.432 in the earlier replay, 0.391 with new wording, and 0.834 after the tense tag was handled in compilation.</p>
+<p>For the dust storm claim, the revised compiler checks low visibility and its timing separately. With OCR, claim support changed from 0.9983 with the generated questions and tense handling to 0.9978 with the new time predicate. For Morgan with OCR, support was 0.432 in the earlier replay, 0.391 with new wording, and 0.834 after the tense tag was handled in compilation.</p>
 <p>The compiler added explicit time predicates to 1 of the 32 review graphs. The replay mainly tests question wording and tense handling. Visual results leave conditions requiring audio uncertain. Refuted predictions rose from 4 to 6 without OCR and from 2 to 4 with OCR.</p>
 </section>
 
