@@ -276,7 +276,8 @@ function selectFromHash() {
   const index = cases.findIndex(item => item.id === key);
   position = index < 0 ? 0 : index;
   const item = cases[position];
-  const stats = location.hash === "#overall-stats" || params.get("view") === "stats";
+  const stats = location.hash === "#overall-stats" || params.get("view") === "stats" ||
+    (!key && new URLSearchParams(location.search).get("view") === "stats");
   const claimsTab = get("mv-claims-tab");
   const statsTab = get("mv-stats-tab");
   const claimTarget = caseHash(item.id);
@@ -291,6 +292,10 @@ function selectFromHash() {
   if (stats) {
     mediaRequest?.abort();
     get("mv-media").querySelector("video, audio")?.pause();
+    const anchor = get(location.hash.slice(1));
+    if (anchor && get("overall-stats").contains(anchor)) {
+      anchor.scrollIntoView();
+    }
     return;
   }
   const observations = getObservations(item);
