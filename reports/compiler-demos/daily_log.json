@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "text": "Made the checked-question replay the default for individual claims. Kenneth’s “broader” predicate shows the missing comparison reference, and the earlier question is labeled when used as a fallback.",
+          "href": "compiler-demos.html?view=stats#mv-checked-replay",
+          "label": "Checked-question case views"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
