@@ -7,6 +7,11 @@
       "date": "2026-12-08",
       "items": [
         {
+          "text": "Compared target spans against full-claim context on 205 predicate questions from the 32-claim review. After feedback the checker flagged extra content in 2 target-only and 24 full-claim questions. The report includes both outputs and the manual audit.",
+          "href": "compiler-demos.html?view=stats#mv-question-scope",
+          "label": "Question scope comparison"
+        },
+        {
           "text": "Made the current replay the default in all 32 claim views. Morgan shows 0.530 support without OCR and 0.834 with OCR. The earlier predicate and claim scores remain selectable.",
           "href": "compiler-demos.html?view=stats#mv-temporal-replay",
           "label": "Current claim replay"
