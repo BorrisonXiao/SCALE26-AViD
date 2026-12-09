@@ -7,6 +7,11 @@
       "date": "2026-12-08",
       "items": [
         {
+          "text": "Replayed the 32 claims with checked questions and conditional relationship prompts. Conditional wording kept the same support counts and improved both labels correct on the real matched pairs from 4/11 to 7/11.",
+          "href": "compiler-demos.html?view=stats#mv-checked-replay",
+          "label": "Checked-question replay and matched controls"
+        },
+        {
           "text": "Tightened the question checks and tested conditional verification on matched regional bulletins. All methods got the explicit pairs right. An explicit answer rule improved insufficient-evidence decisions when the status was missing.",
           "href": "compiler-demos.html?view=stats#mv-conditional-verification",
           "label": "Question checks and conditional verification"
