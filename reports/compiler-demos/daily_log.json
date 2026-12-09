@@ -7,6 +7,11 @@
       "date": "2026-12-08",
       "items": [
         {
+          "text": "Made the current replay the default in all 32 claim views. Morgan shows 0.530 support without OCR and 0.834 with OCR. The earlier predicate and claim scores remain selectable.",
+          "href": "compiler-demos.html?view=stats#mv-temporal-replay",
+          "label": "Current claim replay"
+        },
+        {
           "text": "Fixed both failed playback interval parses. On matched timing pairs Qwen3-VL got both labels right on 4/5 event-order pairs, 2/4 playback interval pairs, 0/4 exact-offset pairs, and 4/4 clear clock pairs.",
           "href": "compiler-demos.html?view=stats#mv-matched-temporal",
           "label": "Matched timing claims"
