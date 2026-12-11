@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "text": "Tested the participant rule and four question-plan fixes on a new held-out sample. Support at the 0.50 cutoff rose from 7/37 to 13/37 without OCR, against 18/37 for the whole-claim question. On minimally edited false claims, the program and the whole-claim question rank true claims above edited ones about equally well (AUC 0.65 and 0.64). The whole-claim question accepts 40 of 103 edited claims and the program 18, and the program's verdict always agrees with its own checks.",
+          "href": "compiler-demos.html?view=stats#mv-false-claims",
+          "label": "Participant rule and a false-claim test"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "items": [
