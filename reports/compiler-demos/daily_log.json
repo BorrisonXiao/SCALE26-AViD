@@ -1,8 +1,18 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "timezone": "America/New_York",
   "note": "Recent work is listed first. Earlier dates cover selected milestones reconstructed from saved reports and project notes; they are not a complete activity history.",
   "days": [
+    {
+      "date": "2026-12-10",
+      "items": [
+        {
+          "text": "The question plan now covers clause links, function words, same-entity links and the content of clauses a claim does not assert with one linked check. Support at the 0.50 cutoff rose from 5/32 to 10/32 on the review claims and from 4/36 to 8/36 on a fresh sample from unused source videos, without OCR. Presence questions for participants now cause most of the remaining losses.",
+          "href": "compiler-demos.html?view=stats#mv-linked-coverage",
+          "label": "Linked checks and a fresh sample"
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "items": [
