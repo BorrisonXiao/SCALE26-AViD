@@ -20,11 +20,14 @@ The tree-CRF reports describe the earlier implementation and remain comparisons.
   design page. Includes diagrams, exact scores/programs, compiler failures, and
   downloadable source/cached inputs under `reports/verification-pipeline/`.
   Build with `python scripts/build_verification_pipeline_report.py`.
-- `reports/relation-classifier-demos.html` — 28 December before-and-after examples
-  of the relation classifiers for on-screen text (rendered images) and non-speech
-  sound (AudioSet), grouped by what training changed, with four MicroVENT on-screen
-  text claim pairs. Build with
-  `python scripts/build_relation_classifier_demos.py --site` from the AViD root.
+- `reports/relation-classifier-demos.html` — the 29 December update first (phrase
+  repairs of the question plan, a clause-level fallback check and one statement
+  frame for every check and training item, with MicroVENT claim results by
+  configuration), then the 28 December before-and-after examples of the relation
+  classifiers for on-screen text (rendered images) and non-speech sound (AudioSet),
+  grouped by what training changed, with four MicroVENT on-screen text claim pairs.
+  Build with `python scripts/build_relation_classifier_demos.py --site` from the
+  AViD root.
 - `reports/verification-pilot.html` — completed 15 October local-model generation,
   prompt revisions, assistant sample inspection, full-resolution checks, and
   initial baselines. Development labels are not independent human gold. Build
