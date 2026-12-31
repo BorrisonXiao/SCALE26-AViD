@@ -20,7 +20,11 @@ The tree-CRF reports describe the earlier implementation and remain comparisons.
   design page. Includes diagrams, exact scores/programs, compiler failures, and
   downloadable source/cached inputs under `reports/verification-pipeline/`.
   Build with `python scripts/build_verification_pipeline_report.py`.
-- `reports/relation-classifier-demos.html` — the 29 December update first (phrase
+- `reports/relation-classifier-demos.html` — the 30 December update first (the
+  text-only statement writer and checker on Qwen4-35B-A3B, the claim data by split,
+  backoff designs, MicroVENT claim results before and after training with example
+  pairs, and the sound heads before and after training; page data from
+  `python scripts/statement_checks_v2_page.py`), then the 29 December update (phrase
   repairs of the question plan, a clause-level fallback check and one statement
   frame for every check and training item, with MicroVENT claim results by
   configuration), then the 28 December before-and-after examples of the relation
