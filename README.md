@@ -23,15 +23,18 @@ The tree-CRF reports describe the earlier implementation and remain comparisons.
 - `reports/relation-classifier-demos.html` — the 30 December update first (the
   text-only statement writer and checker on Qwen4-35B-A3B, the claim data by split,
   backoff designs, MicroVENT claim results before and after training with example
-  pairs, and the sound heads before and after training; page data from
-  `python scripts/statement_checks_v2_page.py`), then the 29 December update (phrase
-  repairs of the question plan, a clause-level fallback check and one statement
-  frame for every check and training item, with MicroVENT claim results by
-  configuration), then the 28 December before-and-after examples of the relation
-  classifiers for on-screen text (rendered images) and non-speech sound (AudioSet),
-  grouped by what training changed, with four MicroVENT on-screen text claim pairs.
-  Build with `python scripts/build_relation_classifier_demos.py --site` from the
-  AViD root.
+  pairs, the sound heads before and after training and the MicroVENT sound test;
+  page data from `python scripts/statement_checks_v2_page.py`), then the 29 December
+  update (phrase repairs of the question plan, a clause-level fallback check and one
+  statement frame for every check and training item, with MicroVENT claim results by
+  configuration), then before-and-after examples of the relation classifiers for
+  on-screen text (rendered images) and non-speech sound (AudioSet), grouped by what
+  training changed, with four MicroVENT on-screen text claim pairs. The example
+  sections show the statement-frame runs since 2 January 2027 (first published on
+  28 December with data version 1 as yes/no questions; their counts stay in the
+  table). Build with `python scripts/build_relation_classifier_demos.py --site` from
+  the AViD root, after `--cards` once on a CPU node (MicroVENT card data, about
+  7 GB).
 - `reports/verification-pilot.html` — completed 15 October local-model generation,
   prompt revisions, assistant sample inspection, full-resolution checks, and
   initial baselines. Development labels are not independent human gold. Build
